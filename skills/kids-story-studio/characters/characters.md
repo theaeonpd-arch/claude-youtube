@@ -20,8 +20,8 @@ image as a generation reference, so no text leaks into scenes.
 - Catchphrase: "Huggle hugs make it better!"
 - LOCKED LOOK: Huggle, a small chubby brown bear cub with fluffy textured fur, a dark brown curly tuft on top of his head, round ears with pink insides, a light tan muzzle with a small dark nose, small dark eyes with expressive brows, rosy pink cheeks, wearing short light-blue overalls with two dark-blue buttons and a pink heart patch on the bib, and a small round tail.
 - Voice: ElevenLabs "Huggleberry ★ Huggle (Teddy Twinkle)" — library cartoon-boy voice; settings stability 0.3, similarity 0.8, style 0.45, speaker boost on. Avoid voices that imitate known characters.
-- Reference images: characters/images/huggle-turnaround.webp, characters/images/huggle-expressions.webp
-- Higgsfield character sheet / media ids: (to be added)
+- Reference images: characters/images/huggle-turnaround.webp (v2, corrected 2026-11-22: true 3/4 view), characters/images/huggle-expressions.webp
+- Higgsfield character sheet / media ids: 0b764e7a-7d5b-47a3-a601-7dbdc0d29e34 (v2 turnaround, labels cropped). Old v1 ref 918bf517-24b7-43de-814e-bfabc4f17073 is retired.
 
 ## Pip
 - Role: little sibling (star of courage episodes)
