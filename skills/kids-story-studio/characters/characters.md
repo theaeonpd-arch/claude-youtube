@@ -31,7 +31,7 @@ image as a generation reference, so no text leaks into scenes.
 - Catchphrase: "I can try!"
 - LOCKED LOOK: Pip, a tiny baby hedgehog with a big rounded mane of soft, fluffy orange-brown spikes framing his whole body, a light golden-tan face and body, a cream belly, round ears with pink insides, big dark eyes, a small brown nose, rosy cheeks, always wearing a small open coral-red vest.
 - Distinguish from Huggle: Pip is smaller, lighter golden-tan, has the spiky mane and the coral-red vest; never draw Pip in overalls or Huggle with a vest.
-- Voice: small child, soft, a little hesitant
+- Voice: ElevenLabs "Huggleberry ★ Pip (Cooper)" (GsfuR3Wo2BACoxELWyEF) — soft, timid, androgynous library character voice; default settings
 - Reference images: characters/images/pip-turnaround.webp, characters/images/pip-expressions.webp
 - Higgsfield character sheet / media ids: (to be added)
 
