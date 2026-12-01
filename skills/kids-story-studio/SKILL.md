@@ -102,6 +102,16 @@ Only if Higgsfield tools are available (load via ToolSearch "Higgsfield").
    reference media ids stored in `characters/characters.md` for consistency.
 4. Record every job id / media id / URL in `assets.json` in the episode folder.
 5. If a scene fails QA (Step 7), regenerate only that scene, after re-confirming cost.
+6. Video model routing (decided after the EP1 comparison; tell the user at the start of
+   every new episode that we work this way):
+   - Close-ups, dialogue, emotion and any face-heavy shot → `seedance_2_5`
+     (omni_reference: start_image = keyframe, image_references = character sheets,
+     end_image when the next shot must match). About 7 credits/s.
+   - Wide, calm, low-motion shots (establishing, walking, tabletop) → `kling3_0` std
+     (start/end image). About 1.5 credits/s.
+   - Keep one continuous scene on one model; switch models only at a real cut.
+     Every clip starts from a keyframe in the same locked style, then run one colour
+     match pass over the whole edit.
 If Higgsfield is unavailable, deliver the prompts only and say so.
 
 ### Step 6 — Upload package
@@ -139,3 +149,5 @@ episodes/
   (no "to the tune of ..." of copyrighted works; public-domain nursery melodies are fine).
 - No fake "educational" claims; the value is social-emotional, not medical.
 - Never auto-publish. Uploading stays a human step.
+- All channel content is English only: on-screen text, captions, voices, posts and
+  promos (including WhatsApp/Instagram material). No Turkish text in any asset.
