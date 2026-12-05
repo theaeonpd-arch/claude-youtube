@@ -40,5 +40,31 @@
   "model": "wan2_7 8s 1080p",
   "credits_quoted": 20
  },
- "style_decision": "photoreal cinematic (user: 'tamam, devam edelim' after recommendation)"
+ "style_decision": "photoreal live-action cinematic 2.39:1 with Element 'Claura Ardolf (gerçek)' 10a096d9 + moodboard refs (2026-12-05, after user rejected earlier tests)",
+ "keyframe_tests_v2_2026-12-05": [
+  {
+   "moment": "A acilis - pastel cayir, uzakta alay",
+   "refs": "mb13 mb01 mb02",
+   "job_id": "596b74ca-cc69-4d9b-8712-af66c75ac43b",
+   "credits": 2
+  },
+  {
+   "moment": "B dans - hus ormani, cember",
+   "refs": "mb03 mb10 mb09",
+   "job_id": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+   "credits": 2
+  },
+  {
+   "moment": "C ates - kaos, gece",
+   "refs": "mb06 mb03 mb05",
+   "job_id": "6a36ea08-990f-4232-b8f0-7c891f118545",
+   "credits": 2
+  },
+  {
+   "moment": "D final - gozler, teslimiyet",
+   "refs": "mb08 + dataset 15",
+   "job_id": "3bd0dea8-f119-4713-a1f1-83b6c70dfd1d",
+   "credits": 2
+  }
+ ]
 }
