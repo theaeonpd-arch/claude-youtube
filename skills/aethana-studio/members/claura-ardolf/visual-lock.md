@@ -14,6 +14,19 @@ beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre
 Her iki karakter de bu klasördeki aynı ilham görselleriyle oluşturuldu (kullanıcı onayı);
 yani tarif, görseller ve Higgsfield kimliği aynı kaynaktan geliyor.
 
+### Gerçek insan (live-action) Claura — MV için ana kimlik (onaylı 2026-12-05)
+Kullanıcı fotogerçekçi yüzü onayladı (portre `c0ad066e-90ec-4f6d-868b-6ed1595af437`,
+"1. yüz"). Bu yüzden 16 karelik tutarlı veri seti üretildi (`images/real-dataset/`,
+job ID'leri `jobs.txt`). MV ve tüm live-action işler bu kimlikle yapılır.
+
+| Tür | Ad | ID | Hangi modellerle |
+|---|---|---|---|
+| Element (`character`) | Claura Ardolf (gerçek) | `10a096d9-d21f-4502-be7e-36c68ace4297` | Nano Banana Pro/2, Cinema Studio Image/Video, Seedance 2.0, Kling 3.0; prompt'ta `<<<10a096d9-d21f-4502-be7e-36c68ace4297>>>` |
+| Soul Cinema (`soul_cinematic`) | — | henüz eğitilmedi (onay bekliyor) | `soul_cinematic` |
+
+Veri setinden 03 ve 04 (gülümseyen kareler) yüzde hafif sapma gösterdiği için Element'e
+ve eğitime alınmadı. Element'te: 00, 01, 02, 07, 08, 10, 15 + onaylı portre.
+
 Kural: Claura'nın yüzü için önce bu iki karakter kullanılır. Tek kişilik portre/still →
 Soul (en sadık kimlik). Birden fazla üyenin aynı karede olduğu sahneler ve video →
 Element. Referans görseller yalnızca ek stil/kostüm ilhamı olarak eklenir.
