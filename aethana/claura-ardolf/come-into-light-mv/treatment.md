@@ -22,7 +22,7 @@ aldığı bir bakışla kameraya dönüyor.
 - Pastel mavi yalnız Claura'da ve giderek azalıyor (kostüm 1 → şakak örgüsündeki kurdele →
   yok). Bir nesneyi bırakma sahnesi yok.
 - Claura kameraya **yalnızca son karede** bakıyor (49).
-- Lip-sync önerisi: yalnız 3-4 yakın planda (4, 9, 34 ve 48 civarı), fısıltı gibi. Klip
+- Lip-sync: yok ya da 2-3 yakın planda fısıltı gibi (önceki test başarısızdı). Klip
   bir performans videosu değil, anlatı videosu.
 
 ## Yapı: sakinden kaosa, kaostan teslimiyete
@@ -46,6 +46,34 @@ aldığı bir bakışla kameraya dönüyor.
   (hangi üye olacağına göre). Bu, kanalın her klibinde tekrarlanan bir imza olabilir.
 - Logo animasyonu için logo dosyaları gerekli (`skills/aethana-studio/brand/logos/`).
 
+## Görsel dil v2 ve maske motifi (kullanıcı onayı, 2026-12-05)
+Stil kesinleşti: **canlı çekim hissi veren foto-gerçekçi sinema**, 2.39:1 anamorfik,
+35 mm film greni. Claura'nın yüzü Element "Claura Ardolf (gerçek)" ile kilitli
+(`visual-lock.md`), atmosfer için her karede moodboard görselleri referans verilir.
+
+**Maske:** Kaosa girerken Claura hariç herkes aynı maskeyi takıyor. El yapımı, hasır ve
+sert keten; **ağzı yok**, yalnız iki göz deliği. Hatları kabaca **Claura'nın kendi
+yüzüne** benziyor: kimliği kalabalığa dağıtılmış, çoğaltılmış. Hayvan maskesi ya da hazır
+korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
+(dokuma keten yüz, örgülü hasır taç); her maskeli karede referans olarak verilir.
+- Kurulum: Perde 1'de tek bir maske huş dalında kurdeleyle asılı (açılış detayı);
+  Perde 2'de birkaç kişinin elinde, belinde; bridge'de (~3:12–3:39) herkes takıyor.
+- **Sessizlik vuruşu (~3:39):** Şarkıdaki boşlukta bütün maskeler aynı anda kameraya
+  dönüyor; hareket ve ses birlikte duruyor. Sonra büyük harfli nakarat patlıyor.
+- "Smile when we smile" (43): maskelerin ağzı yok, gülümseyen tek kişi Claura.
+- **Final (47–49):** Son göz makrosunu Claura'nın kendi taktığı maskenin göz
+  deliklerinden görüyoruz. Bakıştaki teslimiyetin nedeni maskeyi kendisinin takmış olması.
+
+**Diğer kararlar:**
+- Dans = kimlik kaybı: başta Claura kendi ritminde ve kalabalıktan ayrı; perde perde
+  adımları eşleşiyor, Perde 4'te tamamen senkron.
+- Mavi yalnız onda ve soluyor: pudra mavisi → soluk mavi → kaosta neredeyse beyaz →
+  finalde beyaz.
+- Saçındaki çiçekler büyüyor: tomurcuk → birkaç çiçek → kaosta taşan çiçekler → finalde
+  maskenin hasırından çıkan tek çiçek.
+- Kaos bölümü (≈4:09–4:42 doruk) kesmesiz tek plan hissiyle: kamera Claura'nın etrafında
+  dönüyor, maskeler ve ateş arasında kayboluyor. Kesme yok, kaçış yok.
+
 ## Kilit anlar
 - **10 — "the whole room cried with me":** Claura ağlıyor, bütün masa aynı anda sessizce
   ağlıyor. Kuralı ilk kez gördüğümüz an.
@@ -53,10 +81,11 @@ aldığı bir bakışla kameraya dönüyor.
   Claura acıyı kendi bedeninde hissediyor (şaşkınlık mimiği).
 - **33-35:** Çember kapanıyor, Claura beyaz sırtların arkasında kayboluyor. Uzun sessizlik.
   Tam gülümseme: önce dudak köşesi, sonra yanak, sonra göz.
-- **43 — "Smile when we smile":** Herkes aynı anda kameraya dönüp aynı şekilde gülümsüyor.
-  Klibin en ürkütücü karesi.
-- **47-49:** Her şey duruyor. Yüzden göze yavaş yaklaşma. İristeki ateş yansıması sönüyor,
-  bakış teslimiyete oturuyor ve kameraya dönüyor. Siyaha kesme.
+- **~3:39 sessizlik:** Bütün maskeler aynı anda kameraya dönüyor. Klibin en ürkütücü karesi.
+- **43 — "Smile when we smile":** Ağızsız maskeler arasında gülümseyen tek kişi Claura.
+- **47-49:** Her şey duruyor. Claura maskeyi kendisi takıyor. Göz deliklerinden irislere
+  yavaş yaklaşma; ateş yansıması sönüyor, bakış teslimiyete oturuyor, kameraya bakıyor.
+  Siyaha kesme.
 
 ## Kostüm
 1. Geliş (1-18): uzun siyah, uzun kollu elbise, üzerinde saydam pastel mavi organze
@@ -80,7 +109,8 @@ dedi. Bizim şarkımız daha karanlık. Bilinçli farklar:
 - Midsommar filmi de yalnız ton referansı (bkz. `moodboard.md` sınırı).
 
 ## Üretim notları
-- Claura'nın yüzü: tek kişilik planlarda Soul V2 (`soul_id`), kalabalık planlarda Element.
+- Claura'nın yüzü: Element "Claura Ardolf (gerçek)" `10a096d9-d21f-4502-be7e-36c68ace4297`
+  (görsel + video). Eski illüstrasyon Soul/Element bu klipte kullanılmaz.
   Bkz. `shotlist.json` → `claura_ref`, `image_model`, `video_model`.
 - Önce **keyframe'ler** (50 kare), onaydan sonra video. Yakın plan ve yüz ağırlıklı
   çekimler Seedance 2.0, geniş ve sakin çekimler Kling 3.0 (başlangıç karesiyle).
@@ -88,7 +118,8 @@ dedi. Bizim şarkımız daha karanlık. Bilinçli farklar:
 - YouTube "altered or synthetic content" beyanı işaretlenecek.
 
 ## Açık konular
-- Görsel stil: sinematik foto-gerçekçi (moodboard'un çoğu bu yönde; şu anki prompt'lar
-  böyle yazıldı) mı, yoksa Claura referanslarındaki yarı gerçekçi illüstrasyon mu?
+- Kostüm 1: eski plan siyah elbise + mavi organze; v2 testlerinde pudra mavisi keten.
+  Mavi solma fikriyle keten daha uygun; kesinleştirilecek.
+- `shotlist.json` prompt'ları v2 diline göre yeniden yazılacak.
 - Lip-sync miktarı.
 - Zamanların kesinleştirilmesi (söz zamanlaması).

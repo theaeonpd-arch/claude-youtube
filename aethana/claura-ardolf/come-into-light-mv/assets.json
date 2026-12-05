@@ -66,5 +66,41 @@
    "job_id": "3bd0dea8-f119-4713-a1f1-83b6c70dfd1d",
    "credits": 2
   }
+ ],
+ "mask_design_ref": {
+  "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
+  "note": "onayli maske tasarimi: dokuma keten yuz, orgulu hasir tac, agizsiz, badem goz delikleri. Tum maskeli karelerde image_reference olarak verilir."
+ },
+ "mask_tests_2026-12-05": [
+  {
+   "moment": "acilis - dalda asili maske",
+   "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
+   "status": "iyi"
+  },
+  {
+   "moment": "~3:39 sessizlik - maskeler kameraya donuk",
+   "job_id": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+   "status": "iyi (v2)"
+  },
+  {
+   "moment": "ates/kaos - maskeli dansçilar",
+   "job_id": "6ee7cb12-cbe9-4be2-b1d3-e23aff13f0f7",
+   "status": "iyi (v2)"
+  },
+  {
+   "moment": "final - maskenin goz deliklerinden",
+   "job_id": "696aa61a-bc2f-40a4-8641-d8aacfb53a16",
+   "status": "iyi"
+  },
+  {
+   "moment": "ates v1",
+   "job_id": "db6111f8-d6c3-4aab-a65c-adfa4bb6163c",
+   "status": "red: yuz kaydi, maske farkli"
+  },
+  {
+   "moment": "sessizlik v1",
+   "job_id": "e835594c-fd52-4c49-a812-b92e4456478d",
+   "status": "red: col mekan, maskeler kameraya donuk degil"
+  }
  ]
 }
