@@ -2,7 +2,7 @@
 
 Kaynak: kullanıcının yüklediği 20 referans görsel (`images/README.md`). Görseller
 **ilham** görselidir. Kilitli olan yalnız Claura'nın kendisidir (yüz, gözler, saç,
-beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre değişebilir. ana referanslar yüz için
+beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre değişebilir. Ana referanslar yüz için
 `portrait-neutral-blue-cardigan`, beden için `fullbody-front-signature-dress`.
 
 ## Sabit karakter tarifi (EN, prompt için)
