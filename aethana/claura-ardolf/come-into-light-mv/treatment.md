@@ -35,7 +35,7 @@ aldığı bir bakışla kameraya dönüyor.
 | 5. Teslimiyet | 4:48–5:12 | "Who was I before the flowers?" → "Nothing." | sessizlik, teslim | sönen ateş, göz makrosu |
 
 ## İsim kartı ve logo kapanışı (kullanıcı kararı)
-- **İsim kartı (T1, ~0:21):** İlk MV sahnesinden (1-4) sonra şarkıdaki kısa düşüşte ekran
+- **İsim kartı (T1, ~0:23–0:25):** İlk MV sahnesinden (1-4) sonra şarkıdaki kısa düşüşte ekran
   aniden kararıyor. Siyah üzerinde, logodaki "( STUDIOS )" satırının ince serifiyle,
   harf araları geniş **C L A U R A** beliriyor. Ardından sert kesmeyle MV devam ediyor.
 - **Logo kapanışı (E1-E2, şarkı bittikten sonra ~9 sn):** "Nothing." sonrası siyahın
