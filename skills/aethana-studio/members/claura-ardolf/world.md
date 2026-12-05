@@ -81,7 +81,7 @@ birebir; dekora kayma riski var.)
 - **Bedel:** O an Claura'nın yüzü yumuşuyor, yıllardır ilk kez gevşiyor. Karşı sırada
   yaşlı bir kadın sessizce ağlamaya başlıyor: Claura'nın kışını artık o taşıyor.
 - **Son görüntü:** Claura'nın saçında, kimse takmadan, tek bir küçük beyaz çiçek
-  açmış. Claura onu fark etmiyor; seyirci ediyor.
+  açmış. Claura onu fark etmiyor; seyirci ediyor. (Kısa film sahnesi; klibin finali gözlerdir.)
 
 ## 5. Sahne kimliği
 - **Ses (klipte):** Kıtalar yakın mikrofon hissiyle, nefesli, neredeyse konuşur gibi.
@@ -91,21 +91,26 @@ birebir; dekora kayma riski var.)
 - **Hareket:** Başta adımlara yabancı. Kolları gövdesine yakın, bir adım geride.
   "Left foot / Right foot" bölümünde öğreniyor. Finalde kusursuz senkronda.
   **Korku senkronun içinde.** Kişisel mimiği (önce dudak köşesi, sonra yanak, sonra
-  göz) yalnızca "And I smiled." anında tam olarak görülür.
+  göz) "And I smiled." anında tam olarak görülür.
+- **Dans (zorunlu, kullanıcı kararı):** Klibin omurgası dans. Sakin çayırda el ele
+  yavaş dönüşlerle başlıyor, ortada öğrenilen adımlara ve çembere geçiyor, finalde ateş
+  etrafında çılgın, kendinden geçmiş bir dansa dönüşüyor.
 - **Kostüm silüeti:** Gelişte kendi koyu, mavi tonlu kıyafetleri. Çember onu el işi
-  keten beyazlara giydiriyor. Pastel mavi yalnızca onda kalan son renk: önce bir kurdele
-  ya da damla küpe, en sonunda masaya bırakılan küpe. Saydam katlar: gözleri örten
-  işlemeli tül, tacın üstüne düşen ince örtü.
+  keten beyazlara giydiriyor. Pastel mavi onda kalan son renk ve hikâye ilerledikçe
+  azalıyor (bırakılan bir nesne sahnesi yok). Saydam katlar: gözleri örten işlemeli
+  tül, tacın üstüne düşen ince örtü.
 - **Kamera dili:** Başta elde, yakın, sığ alan derinliği; Claura kalabalıktan ayrık.
   O katıldıkça kamera simetrik, geniş ve kuşbakışı oluyor; insanlar desene dönüşüyor.
-  Final: sabit, tam cepheden yakın plan.
-- **Seyirciyle mesafe:** Claura kameraya **bir kez** bakar: "And I smiled." anında.
-  Kendini kaybettiği an seyirciye ilk kez yakınlaştığı an. Sonra nakarat seyirciye
-  "Come into the light" der.
-- **Işık:** Kendini kaybettikçe ışık artar; final neredeyse beyaza patlar.
-  Işık = kurtuluş gibi görünen kayıp.
+  Ateş bölümünde yeniden elde, hızlı, bulanık; kamera dansın içine giriyor.
+  Final: gözlere aşırı yakın plan, sabit.
+- **Seyirciyle mesafe:** Claura kameraya **bir kez** bakar: en son karede, gözlerine
+  yakın planda. Kendini teslim ettiği an seyirciye ilk kez yakınlaştığı an.
+- **Işık ve renk yolculuğu:** Yumuşak, pastel, sakin bir zeminden (puslu sabah, aşırı
+  pozlanmış beyazlar) bal altınına, oradan ateşin turuncu-kırmızısına. Teslimiyete
+  gidiş ışığın ısınmasıyla anlatılır.
 - **Renk paleti:** kırık beyaz #F4EFE6, bal altını #E3B65C, çayır yeşili #9DB07A,
-  gül pembesi #E8B4B8, Claura'nın pastel mavisi #A9C4E8 (yalnız onda, azalarak).
+  gül pembesi #E8B4B8, Claura'nın pastel mavisi #A9C4E8 (yalnız onda, azalarak);
+  final: ateş turuncusu #E8652B, köz kırmızısı #9E2A1E, gece #1A1410.
 
 ## Ana hikâyeye bağ (öneri, onay bekliyor)
 - Çember, AETHANA'nın **karanlık aynası**. Claura'nın grubu "aile" diye benimsemesi
@@ -115,10 +120,20 @@ birebir; dekora kayma riski var.)
   kişi olabilir. Kim olduğu ve nasıl, kullanıcının karşılaşma hikâyelerine bağlı.
 
 ## Klip ve kısa film fikirleri
-- **Müzik videosu (5:12):** Geliş (kıta 1) → ilk sofra, el (kıta 1 sonu) → nefes
-  ritüeli (bridge) → beyaz giydirilme, adımları öğrenme (kıta 2) → biri düşüyor, kimse
-  ses çıkarmıyor → "You are home" ve çemberin kapanması → uzun sessizlik → kameraya
-  gülümseme → beyaza patlayan final, yüzünü örten çiçekler → "Nothing."
+- **Müzik videosu (5:12): sakinden kaosa, kaostan teslimiyete. Dans her bölümde var.**
+  1. *Pastel ve sakin* (giriş, kıta 1, ilk nakarat): puslu çayır, uzun beyaz sofra,
+     tutulan el, kurdelelerle yavaş el ele dans.
+  2. *Isınma* (nefes bölümü, kıta 2): beyaz giydirilme, "Left foot / Right foot" ile
+     adımları öğrenme, çember dansı. Biri düşüyor, kimse ses çıkarmıyor; ilk tedirginlik.
+  3. *Çemberin kapanması* (bridge): "You are home", çember etrafında kapanıyor, uzun
+     sessizlik, "And I smiled."
+  4. *Kaos ve ateş* (büyük harfli nakarat, "Let the old world burn away", "Breathe when
+     we breathe…"): gece, dev ateş, kendinden geçmiş dans, çiçekler, kıvılcımlar.
+     Claura artık adımları herkesle aynı atıyor.
+  5. *Teslimiyet* ("Who was I / before the flowers?" → "Nothing."): her şey yavaşlıyor.
+     Son çekim **Claura'nın gözleri**: ateşin yansıması irislerde yavaşça sönerken
+     karmaşa yerini teslimiyete bırakıyor; koyu halkalı mavi iris, sakin, boş bir bakış,
+     kameraya ilk kez dönen göz. Siyaha kesme.
 - **Kısa film:** Bölüm 4'teki sahne merkezli, 6-8 dk. Geliş gecesi ve ertesi
   sabah. Claura'nın saçındaki çiçek gün boyunca büyür.
 - **Shorts:** (1) Masa: bir çocuk elini kesiyor, herkes irkiliyor ama ses çıkarmıyor.
