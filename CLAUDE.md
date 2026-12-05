@@ -27,6 +27,9 @@ claude-youtube/
       fetch_video_analytics.py      # Analytics data retrieval
       search_competitor_videos.py   # Competitor video search
       utils/                        # Shared Python utilities
+  skills/kids-story-studio/          # Huggleberry Studios (kids channel) pipeline
+  skills/aethana-studio/             # AETHANA STUDIOS: 6-member group, 6 worlds,
+                                     # song-to-world method, production + launch plan
 ```
 
 ## Commands
