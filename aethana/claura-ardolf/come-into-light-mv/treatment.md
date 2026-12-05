@@ -56,11 +56,16 @@ sert keten; **ağzı yok**, yalnız iki göz deliği. Hatları kabaca **Claura'n
 yüzüne** benziyor: kimliği kalabalığa dağıtılmış, çoğaltılmış. Hayvan maskesi ya da hazır
 korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
 (dokuma keten yüz, örgülü hasır taç); her maskeli karede referans olarak verilir.
-- Kurulum: Perde 1'de tek bir maske huş dalında kurdeleyle asılı (açılış detayı);
+- Kurulum: Perde 1'de maske **dikkat çekmeyecek şekilde** arka planda: bir evin duvarında
+  kurutulmuş çiçekler ve aletler arasında, gölgede, küçük, odak dışı. Kamera ona hiç
+  yaklaşmıyor, kurgu onu vurgulamıyor; ancak ikinci izleyişte fark ediliyor (kullanıcı kararı);
   Perde 2'de birkaç kişinin elinde, belinde; bridge'de (~3:12–3:39) herkes takıyor.
 - **Sessizlik vuruşu (~3:39):** Şarkıdaki boşlukta bütün maskeler aynı anda kameraya
   dönüyor; hareket ve ses birlikte duruyor. Sonra büyük harfli nakarat patlıyor.
 - "Smile when we smile" (43): maskelerin ağzı yok, gülümseyen tek kişi Claura.
+- **Final bakış (kullanıcı notu):** hayal kırıklığı + teslimiyet gözlerde güçlü: ağır,
+  yarı inmiş üst kapaklar, kızarmış ve dolu alt kapaklar, odaksız bakış, iç köşeden süzülen
+  yaş. Sakin ya da huzurlu değil; tükenmiş ve kabullenmiş.
 - **Final (47–49):** Son göz makrosunu Claura'nın kendi taktığı maskenin göz
   deliklerinden görüyoruz. Bakıştaki teslimiyetin nedeni maskeyi kendisinin takmış olması.
 

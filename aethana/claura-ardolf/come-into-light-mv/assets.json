@@ -102,5 +102,31 @@
    "job_id": "e835594c-fd52-4c49-a812-b92e4456478d",
    "status": "red: col mekan, maskeler kameraya donuk degil"
   }
+ ],
+ "keyframe_tests_v3_2026-12-05": [
+  {
+   "moment": "acilis - maske arka planda, fark edilmez",
+   "job_id": "01647110-3e8f-4c5a-baa9-8bdf029583d5"
+  },
+  {
+   "moment": "ates - sactan kendiliginden olusan cicek taci (oneri)",
+   "job_id": "115d966d-e7a9-4e5d-b0ce-d2a9a9426ff3"
+  },
+  {
+   "moment": "final - hayal kirikligi + teslimiyet, cilsiz",
+   "job_id": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+  },
+  {
+   "moment": "final v2 (red: duygu yetersiz)",
+   "job_id": "98f78c34-e12c-410c-baf1-db8a1e6506c1"
+  }
+ ],
+ "element_retouch_no_freckles": [
+  "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+  "e189648e-fde0-454a-a710-dd3504b70c9d",
+  "4c5b3ca8-4180-40e8-9a7c-bcc1a029ef7d",
+  "00d388df-0a8d-413b-bf35-854cf3d36a4d",
+  "fe74272e-54aa-40c7-a356-b0ec7b4e4405",
+  "829d8f4d-cb10-4ed4-83a2-007a6fdb78a3"
  ]
 }

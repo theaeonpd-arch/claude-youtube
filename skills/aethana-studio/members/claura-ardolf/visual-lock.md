@@ -24,6 +24,13 @@ job ID'leri `jobs.txt`). MV ve tüm live-action işler bu kimlikle yapılır.
 | Element (`character`) | Claura Ardolf (gerçek) | `10a096d9-d21f-4502-be7e-36c68ace4297` | Nano Banana Pro/2, Cinema Studio Image/Video, Seedance 2.0, Kling 3.0; prompt'ta `<<<10a096d9-d21f-4502-be7e-36c68ace4297>>>` |
 | Soul Cinema (`soul_cinematic`) | — | henüz eğitilmedi (onay bekliyor) | `soul_cinematic` |
 
+**Çil yok.** İlk portre prompt'una yanlışlıkla "faint freckles" yazılmıştı; kullanıcı
+uyardı. Element görselleri rötuşla çilsiz hale getirildi (2026-12-05). Ana yüz referansı
+artık `0e402755-8eb5-4a72-811e-5fc4d2a01a63` (çilsiz portre). Prompt'larda her zaman
+"clear porcelain skin, no freckles" yazılır.
+Element görselleri (çilsiz): 0e402755, e189648e, 4c5b3ca8, 00d388df, fe74272e, 829d8f4d
++ boy çekimleri f8d916f1, 0b3276bf.
+
 Veri setinden 03 ve 04 (gülümseyen kareler) yüzde hafif sapma gösterdiği için Element'e
 ve eğitime alınmadı. Element'te: 00, 01, 02, 07, 08, 10, 15 + onaylı portre.
 
