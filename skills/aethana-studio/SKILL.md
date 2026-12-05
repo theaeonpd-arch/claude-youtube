@@ -52,7 +52,7 @@ karakterleri, stilleri, sesleri ve dosyaları asla karışmaz.
 ## Her çalıştırmadan önce (zorunlu)
 
 1. `channel.md` ve `brand/brand.md` dosyalarını oku.
-2. `members/members.md` dosyasını oku. Üyenin adı veya şarkısı yoksa dur ve
+2. `members/members.md` ve ilgili üyenin `profile.md` + `visual-lock.md` dosyalarını oku. Üyenin adı veya şarkısı yoksa dur ve
    kullanıcıdan iste. **Üyeleri, isimlerini veya şarkılarını asla uydurma.**
 3. İlgili üyenin şarkı sözlerini `songs/<üye>/` içinden oku. Söz yoksa evren
    tasarımına başlama; kullanıcıdan sözleri iste.
@@ -114,5 +114,12 @@ altına yazılır.
 - Gerçek sanatçıları, grupları, markaları veya telifli şarkı/melodileri taklit etme.
 - AI ile üretilmiş gerçekçi görüntülerde YouTube "altered or synthetic content"
   beyanını işaretlemeyi hatırlat. Asla otomatik yayınlama; yükleme insan adımıdır.
+- Her dünyada bir "odd" (olağandışı) unsur bulunur: ne olduğu, insanların onu gündelik
+  hayatta nasıl karşıladığı ve bedeli.
+- Görsel üretimde üyenin `visual-lock.md` tarifi birebir kullanılır; referans görseller
+  `members/<üye>/images/` içindedir ve repo herkese açık olduğu için git'e eklenmez.
+  Yoksa kullanıcıdan tekrar yüklemesini iste.
+- Üyelerin geçmişini (ör. Claura'nın çocukluğu) kullanıcı yazar; Claude öneri sunabilir
+  ama kanona yazmaz.
 - Kullanıcı Türkçe yazıyorsa özetleri Türkçe ver. İçerik dili `channel.md`'deki
   `CONTENT_LANGUAGE` değerine göre.

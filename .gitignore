@@ -45,3 +45,7 @@ token.json
 skill-forge/
 claude.md
 youtube-research.md
+
+# AETHANA character references are kept private (public repo)
+skills/aethana-studio/members/*/images/*
+!skills/aethana-studio/members/*/images/README.md
