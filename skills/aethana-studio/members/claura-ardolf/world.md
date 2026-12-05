@@ -1,6 +1,8 @@
 # Claura Ardolf — "Come into Light" evreni
 
-> Durum: **Kural A onaylı (2026-12-05)**; vadi adı ve ana hikâye bağı bekliyor. Onaylanan maddeler `canon.md`'ye taşınır.
+> Durum: **Kural A onaylı (2026-12-05)**. Vadinin çalışma adı: **Solvarde** (klipte
+> geçmez). Format: müzik videosu, `aethana/claura-ardolf/come-into-light-mv/`.
+> Ana hikâye bağı onay bekliyor. Onaylanan maddeler `canon.md`'ye taşınır.
 > Kaynak: Aeon PD'nin sözleri (birebir, `songs/claura-ardolf/come-into-light.md`),
 > `profile.md`, `moodboard.md`. Çocukluk geçmişinin ayrıntısı uydurulmadı.
 
