@@ -1,7 +1,8 @@
 # Claura Ardolf — Görsel Kilit (tüm prompt'larda birebir)
 
-Kaynak: kullanıcının yüklediği 20 referans görsel (`images/README.md`). Yeni görsel
-üretirken bu tarif değiştirilmeden kullanılır; ana referanslar yüz için
+Kaynak: kullanıcının yüklediği 20 referans görsel (`images/README.md`). Görseller
+**ilham** görselidir. Kilitli olan yalnız Claura'nın kendisidir (yüz, gözler, saç,
+beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre değişebilir. ana referanslar yüz için
 `portrait-neutral-blue-cardigan`, beden için `fullbody-front-signature-dress`.
 
 ## Sabit karakter tarifi (EN, prompt için)
@@ -10,17 +11,22 @@ proportions; fair porcelain skin with a soft pink flush on the cheeks; soft oval
 tapering gently to the chin; fine straight nose, naturally arched dark brows, pale
 rose-pink full lips resting relaxed; sky-blue eyes with a thin near-black limbal ring and
 lighter radial texture inside; jet-black, thick, long voluminous wavy hair to the waist
-with blue-black sheen, center part, a few fine strands framing the face, one thin braid
-along her left temple pulling hair back to reveal the eyes and cheekbones; clear
-teardrop-shaped glass earrings with a small sapphire-blue bead suspended inside.
+with blue-black sheen, a few fine strands framing the face.
+(Takı, örgü ve kostüm bu tarife eklenmez; sahneye göre ayrıca yazılır.)
 
-## İmzalar (her görünümde olmalı)
-- **Damla küpe:** saydam cam damla, içinde safir mavisi boncuk — "bir damla su" motifi.
-  Her kostümde aynı küpe.
-- **Şakak örgüsü:** sol şakakta tek ince örgü.
+## Sabit olan (her görünümde)
+- Yüz hatları, cilt tonu ve mimik dili (`profile.md`).
 - **Göz:** koyu limbal halka + açık mavi iç; gölgede gri-mavi.
+- **Saç:** siyah, gür, geniş dalgalı, bele kadar.
 
-## İmza sahne kostümü
+## Esnek tercihler (ilk ilham setinden; zorunlu değil)
+Kullanıcının gönderdiği yeni ilham görsellerine ve sahneye göre değişebilir,
+çıkarılabilir veya yenisiyle değiştirilebilir.
+- **Damla küpe:** saydam cam damla, içinde safir mavisi boncuk ("bir damla su" motifi).
+- **Şakak örgüsü:** sol şakakta ince örgü (gözleri ve elmacık kemiklerini açar).
+- **Sahne kostümü:** aşağıdaki siyah + saydam pastel mavi elbise.
+
+## Sahne kostümü (ilk ilham seti)
 Black long-sleeve fitted maxi dress with an asymmetric off-the-shoulder neckline; a sheer
 pastel-blue organza drape curls like a breaking wave at the neckline and spirals
 diagonally around the body down to the hem; black leather ankle boots with block heels.
@@ -51,7 +57,7 @@ ten, yumuşak difüz ışık, soğuk lavanta-mavi tonlar. Huggleberry'nin 2D sto
 asla karışmaz.
 
 ## Tutarlılık uyarıları
-- Örgü her zaman sol şakakta; ayna çevrilmiş görsel üretirse düzelt.
-- Küpe şekli değişmez (damla + mavi boncuk); başka takı eklenmez (onay olmadan).
+- Yeni ilham görseli geldiğinde takı/saç detayı/kostüm ondan alınır; yüz ve gözler aynı kalır.
+- Aynı sahne veya klip içinde seçilen takı ve kostüm tutarlı kalır (çekimden çekime değişmez).
 - Gülümsemede göz kısılması ve yanak toplanması olmalı; yalnız ağız gülmesi yanlış.
 - Beyaz kurt sembolü henüz görselleştirilmedi; tasarım onay bekliyor.
