@@ -116,7 +116,7 @@ altına yazılır.
   beyanını işaretlemeyi hatırlat. Asla otomatik yayınlama; yükleme insan adımıdır.
 - Her dünyada bir "odd" (olağandışı) unsur bulunur: ne olduğu, insanların onu gündelik
   hayatta nasıl karşıladığı ve bedeli.
-- Görsel üretimde üyenin `visual-lock.md` tarifi birebir kullanılır; referans görseller
+- Görsel üretimde önce üyenin Higgsfield karakteri (Soul / Element ID, `visual-lock.md`) ve tarifi kullanılır; referans görseller
   `members/<üye>/images/` içindedir ve repo herkese açık olduğu için git'e eklenmez.
   Yoksa kullanıcıdan tekrar yüklemesini iste.
 - Üyelerin geçmişini (ör. Claura'nın çocukluğu) kullanıcı yazar; Claude öneri sunabilir

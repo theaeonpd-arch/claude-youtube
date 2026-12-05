@@ -5,6 +5,16 @@ Kaynak: kullanıcının yüklediği 20 referans görsel (`images/README.md`). G�
 beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre değişebilir. Ana referanslar yüz için
 `portrait-neutral-blue-cardigan`, beden için `fullbody-front-signature-dress`.
 
+## Higgsfield karakterleri (kullanıcının oluşturduğu)
+| Tür | Ad | ID | Hangi modellerle |
+|---|---|---|---|
+| Soul Character (eğitilmiş, `soul_2`) | Claura | `c115df51-3964-4218-b1f6-c8cca274d06c` | yalnız `soul_2` (Soul V2) ve `soul_cinematic` (Soul Cinema); `generate_image` içinde `soul_id` |
+| Element (`character`) | Claura | `5f95a426-c404-4739-89e7-a0c86a4b588b` | GPT Image 2.6, Nano Banana Pro/2, Seedream, Cinema Studio Image/Video, Seedance 2.0, Kling 3.0 (start_image şart); prompt'ta `<<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>` |
+
+Kural: Claura'nın yüzü için önce bu iki karakter kullanılır. Tek kişilik portre/still →
+Soul (en sadık kimlik). Birden fazla üyenin aynı karede olduğu sahneler ve video →
+Element. Referans görseller yalnızca ek stil/kostüm ilhamı olarak eklenir.
+
 ## Sabit karakter tarifi (EN, prompt için)
 Claura Ardolf, a 26-year-old British-American woman, 1.68 m, slender natural
 proportions; fair porcelain skin with a soft pink flush on the cheeks; soft oval face
