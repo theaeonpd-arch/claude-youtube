@@ -1,0 +1,9 @@
+{
+ "style_tests_2026-12-05": [
+  {"style": "photoreal", "shot": 14, "model": "cinematic_studio_2_5 + Element Claura", "job_id": "c5f1e172-4682-4c84-8bed-4fbbc3eeaa7e", "credits": 2},
+  {"style": "photoreal", "shot": 38, "model": "soul_2 + Soul Claura", "job_id": "0f4c6723-3337-4f6c-b975-21c080550388", "credits": 0.12},
+  {"style": "illustration", "shot": 14, "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura", "job_id": "7ac4f507-638d-4ca5-8649-10f7b14d6d3b", "credits": 2},
+  {"style": "illustration", "shot": 38, "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura", "job_id": "33eb8cac-ec11-4ed2-ac57-104f22f63a24", "credits": 2}
+ ],
+ "quotes": {"lipsync_test_wan2_7_8s_1080p": 20}
+}

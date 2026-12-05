@@ -60,6 +60,21 @@
   "video_prompt": "close-up shot, the woman's face in the mist, composed and cool, eyes attentive, lips relaxed. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
  },
  {
+  "id": "T1",
+  "act": 1,
+  "section": "intro dip (song drops at ~0:21)",
+  "approx_start": "0:21",
+  "duration_s": 3,
+  "shot": "title card",
+  "claura_ref": "none",
+  "soul_id": null,
+  "image_model": "-",
+  "video_model": "-",
+  "action": "After the first MV scene the screen cuts to black abruptly. The letters C L A U R A appear wide-spaced in the thin serif of the logo's '( STUDIOS )' line, off-white on black, then the MV continues.",
+  "image_prompt": "",
+  "video_prompt": "Edit/motion graphics, not generated. Hard cut to black, letters fade in with slight blur-to-sharp, hold, hard cut back into shot 5."
+ },
+ {
   "id": 5,
   "act": 1,
   "section": "verse 1 - tables dressed in white",
@@ -748,5 +763,35 @@
   "action": "cut to black",
   "image_prompt": "",
   "video_prompt": ""
+ },
+ {
+  "id": "E1",
+  "act": 6,
+  "section": "outro (after the song, ~5:12)",
+  "approx_start": "5:12",
+  "duration_s": 5,
+  "shot": "logo",
+  "claura_ref": "none",
+  "soul_id": null,
+  "image_model": "-",
+  "video_model": "-",
+  "action": "AETHANA logo reveal on black: the wordmark appears from the last ember glow; the long tail of the 'h' draws last.",
+  "image_prompt": "",
+  "video_prompt": "Motion graphics with the official logo files (brand/logos). Off-white logo on black, ember-glow reveal."
+ },
+ {
+  "id": "E2",
+  "act": 6,
+  "section": "outro",
+  "approx_start": "5:17",
+  "duration_s": 4,
+  "shot": "end card",
+  "claura_ref": "none",
+  "soul_id": null,
+  "image_model": "-",
+  "video_model": "-",
+  "action": "Under the logo: '( CLAURA )' wide-spaced, then 'I / VI'. Continuation feel: a single faint sound from the next world (TBD) or a one-frame flash of the next member's world before black.",
+  "image_prompt": "",
+  "video_prompt": "Motion graphics. Lockup mirrors the '( STUDIOS )' line of the full logo."
  }
 ]
