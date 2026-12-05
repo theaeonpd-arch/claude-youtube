@@ -1,6 +1,6 @@
 # Claura Ardolf — "Come into Light" evreni
 
-> Durum: **TASLAK (onay bekliyor)**. Onaylanan maddeler `canon.md`'ye taşınır.
+> Durum: **Kural A onaylı (2026-12-05)**; vadi adı ve ana hikâye bağı bekliyor. Onaylanan maddeler `canon.md`'ye taşınır.
 > Kaynak: Aeon PD'nin sözleri (birebir, `songs/claura-ardolf/come-into-light.md`),
 > `profile.md`, `moodboard.md`. Çocukluk geçmişinin ayrıntısı uydurulmadı.
 
@@ -34,9 +34,9 @@ Profil bağı: Claura'nın naifliği + birinin ona ilk kez gerçekten "seni bili
 demesi ("Like she had always known me"). Onu okuyamayan bir dünyada büyümüş biri için
 **anlaşılmak** karşı konulamaz bir imkân.
 
-## 3. Dünyanın kuralı (alternatifler; biri seçilecek)
+## 3. Dünyanın kuralı — A onaylandı
 
-### A — Işıkta hiçbir şey saklanmaz *(önerilen)*
+### A — Işıkta hiçbir şey saklanmaz *(ONAYLI)*
 - **Kural:** Bu vadide güneş yaz boyunca batmaz. Çemberin ışığında bir kişinin
   hissettiği, çemberdeki herkes tarafından bedende hissedilir.
 - **İmkân:** Kimse acısında yalnız değil. Acı herkese bölündüğü için hafifler.
@@ -58,11 +58,11 @@ demesi ("Like she had always known me"). Onu okuyamayan bir dünyada büyümüş
 - **İlk izlenim:** yaşamak isteyeceğin kadar güzel. Tekinsizlik geç fark edilir.
   Kimse yalnız ağlamıyor, ama kimse yalnız gülmüyor da.
 
-### B — Adını bırakan acısını bırakır
+### B — Adını bırakan acısını bırakır *(seçilmedi)*
 Acı ada bağlıdır. Yaz ateşine adını veren, acısını da verir ama onu sevenlerin
 hatırasını da kaybeder. (Daha sade, daha masalsı. Ses ve çember teması daha zayıf.)
 
-### C — Kışı taşıyanlar
+### C — Kışı taşıyanlar *(seçilmedi)*
 Bu dünyada acı fiziksel bir soğuktur. Topluluk kışını alır ve aldığını ateşte yakar.
 Ama yakılan, kışın içinde saklı anılardır. ("You've carried winter" imgesine fazla
 birebir; dekora kayma riski var.)

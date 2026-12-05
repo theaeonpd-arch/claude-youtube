@@ -17,6 +17,8 @@ içinde "öneri" olarak kalır.
 | 4 | Grup, altı kadının birlikte müzik yaptığı ve birbirini aile olarak benimsediği yer | kullanıcı | 2026-12-05 |
 | 5 | Claura ağır bir çocukluk travması yaşadı; ayrıntılar kullanıcı tarafından yazılacak | kullanıcı | 2026-12-05 |
 | 6 | Her üyenin evreninde bir "odd" (olağandışı) unsur vardır | kullanıcı | 2026-12-05 |
+| 7 | Claura'nın dünyası ("Come into Light"): yaz boyunca güneşin batmadığı bir vadi; çemberin ışığında birinin hissettiğini herkes bedeninde hisseder. İmkân: kimse acısında yalnız değil, kimse yanlış anlaşılmaz. Bedel: paylaşılan duygu artık senin değil; önce ad, sonra seçimler, sonunda benlik gider. Odd: benliğini veren kişinin saçında çiçek kendiliğinden büyür | şarkı + kullanıcı onayı | 2026-12-05 |
+| 8 | "Come into Light" klibi: pastel ve sakin başlar, ateş ve kaosa gider, Claura'nın gözlerinde teslimiyetle biter; dans her bölümde var | kullanıcı | 2026-12-05 |
 
 ## Açık sorular
 - Altı dünyanın ortak bir kökeni veya ortak bir tehdidi var mı?
