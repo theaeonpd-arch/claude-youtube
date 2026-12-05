@@ -11,6 +11,9 @@ beden); takı, saç detayı ve kostüm sahneye ve yeni ilham görsellerine göre
 | Soul Character (eğitilmiş, `soul_2`) | Claura | `c115df51-3964-4218-b1f6-c8cca274d06c` | yalnız `soul_2` (Soul V2) ve `soul_cinematic` (Soul Cinema); `generate_image` içinde `soul_id` |
 | Element (`character`) | Claura | `5f95a426-c404-4739-89e7-a0c86a4b588b` | GPT Image 2.6, Nano Banana Pro/2, Seedream, Cinema Studio Image/Video, Seedance 2.0, Kling 3.0 (start_image şart); prompt'ta `<<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>` |
 
+Her iki karakter de bu klasördeki aynı ilham görselleriyle oluşturuldu (kullanıcı onayı);
+yani tarif, görseller ve Higgsfield kimliği aynı kaynaktan geliyor.
+
 Kural: Claura'nın yüzü için önce bu iki karakter kullanılır. Tek kişilik portre/still →
 Soul (en sadık kimlik). Birden fazla üyenin aynı karede olduğu sahneler ve video →
 Element. Referans görseller yalnızca ek stil/kostüm ilhamı olarak eklenir.
