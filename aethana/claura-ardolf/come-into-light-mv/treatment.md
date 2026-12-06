@@ -110,8 +110,23 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
 - Bu yüzden Perde 1'in ana karesi (eski 01647110, fazla soluk) yeniden üretilecek. Perde 1
   kareleri (1–18) ve 20 ile 31 yeni ana kareye göre yenilenecek. 31'de yüz Claura'ya ait değildi.
 
+## Güven ve kostüm v3 (kullanıcı notu, 2026-12-06)
+- **İlk izleyişte topluluktan hiç şüphelenilmemeli** (kullanıcı: "ben bile izlerken
+  şüphelenmeyeyim"). Perde 1'de tek sıra alay, sıra sıra dizilip gözü kapalı nefes alma,
+  boş bakış, aynı kıyafet gibi tarikat çağrışımları yok. Kadınlar farklı yaşlarda, farklı
+  saçlarda, doğal ve gerçekten sıcak; gerçek kahkahalar.
+  - 2: neşeli, dağınık bir grup sohbet ederek yürüyor; biri dönüyor.
+  - 10: masadaki ağlama saf şefkat gibi okunuyor; hepsinin aynı anda ağlamaya başladığı
+    ancak ikinci izleyişte fark ediliyor.
+  - 11: çimende dağınık gruplar, güneşte gözler kapalı; nefeslerin ortak olduğu yalnız ince bir ayrıntı.
+- **Claura'nın elbisesi tül:** keten yerine katmanlı tül ve şifon, uzun ve bol etek; hareket
+  ettikçe geniş yaylar çiziyor. Mavisi yine perde perde soluyor.
+- **Topluluk:** Perde 1'de farklı kesimlerde, yumuşak tonlarda (fildişi, krem, pembe, tereyağı,
+  şeftali) uçuşan şifon elbiseler. Perde 2'den itibaren tek tip, sade beyaz keten: sıcaklık
+  çekildikçe üniforma ortaya çıkıyor. Maskeler Perde 3'te.
+
 ## Kostüm (kullanıcı onayı, 2026-12-06)
-1. Claura: tek bir keten elbise, mavisi perde perde soluyor: pudra mavisi (1) → solgun
+1. Claura: tek bir tül/şifon elbise (v3), mavisi perde perde soluyor: pudra mavisi (1) → solgun
    mavi (2) → neredeyse beyaz (3) → isli, neredeyse beyaz (4) → beyaz (5).
 2. Saçındaki çiçekler kendiliğinden büyüyor: tek tomurcuk (13) → birkaç çiçek (2. perde)
    → çok sayıda (3) → kendi kendine oluşan canlı, düzensiz taç (38 → 44) → finalde

@@ -8,7 +8,11 @@ v2 rules (see treatment.md, "Görsel dil v2 ve maske motifi"):
   shot she appears in. Each shot also gets the approved hero frame of its act and
   moodboard images as style references, so face, costume and grade stay consistent.
 - 2.39:1 (21:9), photoreal, 35mm film grain. No lip-sync.
-- Costume: one linen dress whose blue fades act by act (powder blue -> white).
+- Costume: one flowing, layered tulle-and-chiffon dress whose blue fades act by act
+  (powder blue -> white); it billows in wide arcs when she moves.
+- Act 1: the community must look genuinely warm and trustworthy; nothing eerie yet. They wear
+  varied, airy chiffon dresses in soft shades; from act 2 they turn into identical plain white
+  linen (the uniform shows as the warmth wears off), and masks come in act 3.
 - Flowers grow in her hair by themselves: bud -> a few -> many -> a living crown.
 - Masks (woven linen, braided straw crown, mouthless, shaped like Claura's face):
   hidden in act 1, carried in act 2, put on in the bridge, worn by all in act 4,
@@ -52,11 +56,12 @@ GRADE = {
     5: "cold grey-white dawn after the fire, desaturated pastel, last embers, smoke",
 }
 DRESS = {
-    1: "a powder-blue linen dress, the only blue in the frame",
-    2: "the same linen dress, its blue noticeably paler and washed out",
-    3: "the same linen dress, now an almost-white very faint blue",
-    4: "the same linen dress, bleached nearly white, soot on the hem",
-    5: "the same linen dress, fully white",
+    1: "a flowing powder-blue dress of layered sheer tulle and chiffon with a long full skirt that "
+       "billows in wide arcs as she moves, the only blue in the frame",
+    2: "the same flowing tulle-and-chiffon dress, its blue noticeably paler and washed out",
+    3: "the same flowing tulle-and-chiffon dress, now an almost-white very faint blue",
+    4: "the same flowing tulle-and-chiffon dress, nearly white, torn and sooty at the hem",
+    5: "the same flowing tulle-and-chiffon dress, fully white",
 }
 FLOWERS = {
     1: "long loose wavy jet-black hair",
@@ -68,12 +73,15 @@ FLOWERS = {
 # The community: big flower crowns from the very first shot (user note, 2026-12-06).
 # Never blue on anyone but Claura.
 COMMUNITY = {
-    1: "The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, "
-       "lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in "
-       "full saturated colour; nobody else wears any blue.",
-    2: "The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies "
+    1: "The other women wear airy, flowing dresses of chiffon and cotton voile in varied soft shades "
+       "(ivory, cream, blush, butter, peach) and different cuts, with colourful floral embroidery and "
+       "ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and "
+       "wild grasses in full saturated colour; nobody else wears any blue. They look genuinely warm, "
+       "kind and trustworthy: varied ages, hairstyles and natural relaxed expressions, real laughter; "
+       "nothing uniform, staged, eerie or cult-like.",
+    2: "The other women now wear plainer off-white linen dresses and huge, lush flower crowns of roses, daisies, poppies "
        "and sunflowers glowing in the golden light; nobody else wears any blue.",
-    3: "The other women wear off-white linen and flower crowns.",
+    3: "The other women wear identical plain white linen dresses and flower crowns.",
 }
 CLAURA = ("<<<EL>>> (the woman from the face reference: same exact face, clear porcelain skin "
           "with no freckles, sky-blue eyes with a dark limbal ring)")
@@ -86,20 +94,20 @@ TAIL = " Other women have their own different faces. No text. Real photograph, n
 # id, act, section, approx_start, dur, shot, claura_in_shot, mask_ref, action
 S = [
 (1,1,"intro","0:00",6,"macro",0,0,"dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame"),
-(2,1,"intro","0:06",6,"extreme wide",0,0,"a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky"),
+(2,1,"intro","0:06",6,"extreme wide",0,0,"a loose, happy group of women in flowing dresses and big flower crowns strolls and chats along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, some arm in arm, one twirling, tiny against a deep blue summer sky"),
 (3,1,"intro","0:12",5,"wide symmetrical",1,0,"CLAURA stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS"),
 (4,1,"intro","0:18",5,"close-up",1,0,"CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS"),
 ("T1",1,"title card","0:23",2,"black",0,0,"sudden cut to black; widely spaced letters C L A U R A appear in a thin serif; hard cut back"),
 (5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
 (6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake"),
-(7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it"),
+(7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a sheer powder-blue chiffon sleeve rests on the white tablecloth; another woman's hand gently covers it"),
 (8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA is hesitant; she wears DRESS"),
 (9,1,"verse 1 - carried winter long enough","0:48",6,"close-up",1,0,"CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS"),
-(10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"CLAURA sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears DRESS"),
-(11,1,"pre - breathe in / breathe out","1:01",5,"medium",0,0,"rows of women in white with closed eyes breathe in unison, chests rising and falling together"),
+(10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"CLAURA sits at the center of the long table crying quietly, and the women along the table tear up with her and reach for her hands, so tender it reads as pure compassion (only on a second viewing do you notice they all started crying at the same moment); she wears DRESS"),
+(11,1,"pre - breathe in / breathe out","1:01",5,"medium",0,0,"women lying and sitting in the sunny grass in loose, natural groups, heads on each other's shoulders, eyes closed in the sun, smiling, breathing slowly; only subtly, their breaths rise and fall together"),
 (12,1,"pre - breathe in / breathe out","1:06",5,"close-up",1,0,"CLAURA closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; FLOWERS"),
 (13,1,"pre - give us what is left of you","1:11",4,"macro insert",1,0,"a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it"),
-(14,1,"chorus 1","1:15",7,"wide low angle",1,0,"women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS"),
+(14,1,"chorus 1","1:15",7,"wide low angle",1,0,"laughing women in flowing dresses hold hands and turn in a joyful circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS"),
 (15,1,"chorus 1","1:22",5,"medium",1,0,"CLAURA laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; FLOWERS"),
 (16,1,"chorus 1 - close your eyes","1:27",6,"close-up",1,0,"unseen hands tie a sheer white lace veil over CLAURA's eyes like a blindfold, a band of vivid multicoloured embroidered flowers covering her eyes; her lips part softly"),
 (17,1,"chorus 1","1:33",7,"overhead",0,0,"top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass"),
@@ -117,7 +125,7 @@ S = [
 (29,3,"you are home","2:52",6,"overhead",1,0,"concentric rings of dancers in white slowly tighten around CLAURA standing in the center"),
 (30,3,"don't look back","2:58",5,"medium from behind",1,0,"CLAURA half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle; FLOWERS"),
 (31,3,"bridge - someone holding me","3:12",7,"close-up",1,0,"many hands hold CLAURA's arms, shoulders and hair, tender at first, then too many hands; FLOWERS"),
-(32,3,"bridge - how tightly","3:21",5,"extreme close-up insert",0,0,"fingers pressing firmly into a faint-blue linen sleeve, the fabric creasing under the grip"),
+(32,3,"bridge - how tightly","3:21",5,"extreme close-up insert",0,0,"fingers pressing firmly into a faint-blue sheer chiffon sleeve, the fabric creasing under the grip"),
 (33,3,"bridge - they closed the circle around me","3:27",7,"wide static",1,1,"one by one the dancers lift their masks and put them on, closing in until CLAURA disappears behind a wall of white backs and masked faces; she wears DRESS"),
 (34,3,"long silence","3:36",6,"wide symmetrical",1,1,"total stillness: dozens of masked figures in a ring all turn their heads to stare straight into the camera at the same instant; CLAURA stands in the center with her back to us, the only one looking at them; smoke and embers hang motionless"),
 (35,3,"and I smiled.","3:40",4,"close-up",1,0,"CLAURA smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and deeply unsettling; FLOWERS"),
