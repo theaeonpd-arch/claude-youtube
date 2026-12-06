@@ -125,6 +125,17 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   şeftali) uçuşan şifon elbiseler. Perde 2'den itibaren tek tip, sade beyaz keten: sıcaklık
   çekildikçe üniforma ortaya çıkıyor. Maskeler Perde 3'te.
 
+## Ziyafet masası ve Claura'nın güzelliği (kullanıcı notu, 2026-12-06)
+- **Masa:** Masa sahnelerinde (5–10) tek, devasa ve uzun bir ziyafet masası var: beyaz örtü,
+  ahşap sandalyeler; üzerinde türlü türlü yiyecek (örgü ekmekler, meyveli turtalar, çiçekli
+  kekler, çilek ve kiraz kâseleri, meyve tabakları, peynirler, dereotlu patates, süt ve
+  limonata sürahileri, kır çiçeği girlandları). Herkes oturmuş, neşeyle yiyor. Claura da
+  masada, sandalyede, masanın arkasında oturuyor; ortada ayakta ya da masaların arasında değil.
+  Bu masa düzeni bütün masa sahnelerinde korunur (`build_shotlist.py` → `TABLE`).
+- **Güzellik:** Claura çarpıcı derecede güzel; bu etki izleyende de hissedilmeli. Claura'lı
+  her karede yüzü onu öne çıkaran, yumuşak ve güzel bir ışıkla çekiliyor; prompt'larda
+  "breathtakingly beautiful, luminous, captivating" yazıyor. Kimlik (yüz hatları) değişmez.
+
 ## Kostüm (kullanıcı onayı, 2026-12-06)
 1. Claura: tek bir tül/şifon elbise (v3), mavisi perde perde soluyor: pudra mavisi (1) → solgun
    mavi (2) → neredeyse beyaz (3) → isli, neredeyse beyaz (4) → beyaz (5).

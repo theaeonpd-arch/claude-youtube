@@ -222,18 +222,18 @@
  },
  "keyframes_v3_2026-12-06": {
   "status": "QA passed, awaiting user approval",
-  "note": "v3: vivid moodboard look in act 1, trustworthy community, flowing tulle dress for Claura. Act 1 hero = A (00ac2c99). 34/41 are tulle edits of the earlier heroes. Unchanged from v2: 22,23,26,27,32,35,36,38,39,40,42,46,49.",
+  "note": "v3: vivid moodboard look in act 1, trustworthy community, flowing tulle dress for Claura. Act 1 hero = A (00ac2c99). 34/41 are tulle edits of the earlier heroes. Unchanged from v2: 22,23,26,27,32,35,36,38,39,40,42,46,49. Feast table update (user, 2026-12-06): 06, 08, 10 rebuilt around one enormous banquet table, Claura seated at it; 26/27/38 refreshed (no black-haired extras, tulle dress, beauty note).",
   "frames": {
    "01": "012b0df2-1faa-46d4-b5b8-a323309be0ee",
    "02": "731972c0-e985-45fc-923a-40d9db78237c",
    "03": "baa615f0-6c4d-4577-8823-ec809fc5f02b",
    "04": "6175afc8-0dc1-4c00-9836-2c58a67b15e2",
    "05": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
-   "06": "33812f59-7da2-4041-b775-74db0234ebd6",
+   "06": "b9efee8b-7bf7-46d2-9948-eaadf1732364",
    "07": "b1496c04-434d-475f-95d3-539aecbcea72",
-   "08": "3b9bf20a-b4ed-4576-b6e1-067518b30b6c",
+   "08": "eb8bd391-b457-4c32-87f7-2c6165b0c938",
    "09": "5b88d0f1-c913-4b67-bf5d-4b5e3385b08d",
-   "10": "93af07ed-2def-4f30-b2aa-5f1d875b3fb6",
+   "10": "a0a0a891-daa5-49ae-a580-bd03a79d0a85",
    "11": "483d1549-c93e-46fb-ae77-f64962f2078c",
    "12": "08a22021-0a57-4a3e-a2a6-497ba3b7a01c",
    "13": "6b859955-c771-407d-a95d-a3546bd1424c",
@@ -249,8 +249,8 @@
    "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
    "24": "3992fa5b-13c4-4477-85fc-d1c71d306d18",
    "25": "ef9f45e9-53be-4b7c-9416-161996e94120",
-   "26": "619d0ef2-da07-481a-ba0e-08798ce3b156",
-   "27": "45436068-b2a4-4c39-a848-07647d42b344",
+   "26": "dcf28764-7793-4374-a0e9-d2a9aaccc82c",
+   "27": "9c43475c-5609-4dfd-a4f4-3218d0c3cf19",
    "28": "834faf36-1f04-4122-8907-c2f5c8374c4b",
    "29": "90b2bec1-51dc-46db-92e3-bd4738d93af8",
    "30": "2f1a55eb-0758-4e66-a3ec-3199f522ebd3",
@@ -261,7 +261,7 @@
    "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
    "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
    "37": "add3bb0d-a734-463f-a635-0669ce9603b7",
-   "38": "8918da8c-a59b-49fe-b15f-dd56230ee3ea",
+   "38": "f26483aa-3f80-4880-b036-05d9d459b74d",
    "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
    "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
    "41": "1299f174-43cf-4868-9a93-55251c47a72d",
@@ -293,6 +293,14 @@
    "29": [
     "b7e602d8-467f-4821-9274-d7169fb5136d",
     "pole like a maypole behind her"
+   ]
+  },
+  "alternatives": {
+   "10_down_the_table": "29bdfcf5-6f1f-453d-9595-d85dd0f29d33",
+   "08_rejected": [
+    "46eb2ec7-2db3-49ae-a72b-87aa178eb0cc (chairs in front of the table)",
+    "984e8cd1-ddd1-4f49-bb2c-23c52e339864 (same framing as 10)",
+    "e910d449-ff62-4864-9583-cb3212b23f4b (black-haired extra; edited into eb8bd391)"
    ]
   }
  }

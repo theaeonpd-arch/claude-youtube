@@ -83,8 +83,15 @@ COMMUNITY = {
        "and sunflowers glowing in the golden light; nobody else wears any blue.",
     3: "The other women wear identical plain white linen dresses and flower crowns.",
 }
+# The feast table (user note, 2026-12-06): one enormous long banquet table, same in every table scene.
+TABLE = ("one enormous long banquet table under the open sky with a white tablecloth and wooden chairs "
+         "along it, laden with every kind of food: braided breads, berry pies, flower-topped cakes, bowls of "
+         "wild strawberries and cherries, platters of fruit, cheeses, new potatoes with dill, jugs of milk and "
+         "elderflower lemonade, wildflower garlands running down its length")
+# Claura is strikingly beautiful; the frame should make the viewer feel it (user note, 2026-12-06).
 CLAURA = ("<<<EL>>> (the woman from the face reference: same exact face, clear porcelain skin "
-          "with no freckles, sky-blue eyes with a dark limbal ring)")
+          "with no freckles, sky-blue eyes with a dark limbal ring; breathtakingly beautiful, a luminous, "
+          "captivating beauty that draws every eye, lit flatteringly)")
 MASK_TXT = ("identical handmade masks of smooth woven linen with a braided straw crown, mouthless, "
             "two almond eye holes, crudely shaped like a young woman's face (as in the mask reference)")
 BASE = ("Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, "
@@ -99,11 +106,11 @@ S = [
 (4,1,"intro","0:18",5,"close-up",1,0,"CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS"),
 ("T1",1,"title card","0:23",2,"black",0,0,"sudden cut to black; widely spaced letters C L A U R A appear in a thin serif; hard cut back"),
 (5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
-(6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake"),
+(6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"at the feast table (TABLE), hands place tiny colourful flowers beside the one empty place setting in front of an empty wooden chair, among wild strawberries, pies and a small flower-topped cake"),
 (7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a sheer powder-blue chiffon sleeve rests on the white tablecloth; another woman's hand gently covers it"),
-(8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA is hesitant; she wears DRESS"),
+(8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"CLAURA sits on a wooden chair at the feast table (TABLE); beside her a young woman in a flower crown smiles warmly at her as if she has always known her, holding her hand; CLAURA is hesitant; around them women eat, pour lemonade and laugh; she wears DRESS"),
 (9,1,"verse 1 - carried winter long enough","0:48",6,"close-up",1,0,"CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS"),
-(10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"CLAURA sits at the center of the long table crying quietly, and the women along the table tear up with her and reach for her hands, so tender it reads as pure compassion (only on a second viewing do you notice they all started crying at the same moment); she wears DRESS"),
+(10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"the feast in full swing at the feast table (TABLE), everyone seated on chairs along it, eating, passing dishes and laughing joyfully; CLAURA sits on a chair at the table among them, in the middle of the far side, a single tear rolling down her cheek; the women beside her, still holding bread and cups, tear up with her and reach for her hands, so tender it reads as pure compassion (only on a second viewing do you notice they all started crying at the same moment); she wears DRESS"),
 (11,1,"pre - breathe in / breathe out","1:01",5,"medium",0,0,"women lying and sitting in the sunny grass in loose, natural groups, heads on each other's shoulders, eyes closed in the sun, smiling, breathing slowly; only subtly, their breaths rise and fall together"),
 (12,1,"pre - breathe in / breathe out","1:06",5,"close-up",1,0,"CLAURA closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; FLOWERS"),
 (13,1,"pre - give us what is left of you","1:11",4,"macro insert",1,0,"a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it"),
@@ -119,7 +126,7 @@ S = [
 (23,2,"verse 2 - someone falls","2:11",6,"medium",0,0,"a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent"),
 (24,2,"verse 2 - we make no sound","2:17",5,"close-up",1,0,"CLAURA flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; FLOWERS"),
 (25,2,"verse 2 - until the screaming sounds like song","2:22",6,"wide",1,0,"the whole circle opens their mouths in one collective scream that looks like singing; CLAURA joins a moment late; she wears DRESS"),
-(26,2,"breathe - if you burn","2:28",6,"medium tracking",0,1,"a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt"),
+(26,2,"breathe - if you burn","2:28",6,"medium tracking",0,1,"a line of women in white linen with blonde, light-brown and auburn hair (none with black hair) light torches one from another, the flame passing down the line; a mask hangs from one woman's belt"),
 (27,2,"breathe - we burn too","2:34",6,"close-up",1,0,"CLAURA breathing with eyes closed in perfect rhythm with the others; FLOWERS"),
 (28,2,"chorus 2","2:40",8,"wide",1,0,"a large circle dance in the birch clearing, every dancer breathes and steps as one; CLAURA is almost in step now, smiling; she wears DRESS; FLOWERS"),
 (29,3,"you are home","2:52",6,"overhead",1,0,"concentric rings of dancers in white slowly tighten around CLAURA standing in the center"),
@@ -153,6 +160,7 @@ def build():
     for sid, act, sec, t, d, shot, cl, mk, txt in S:
         hero = txt.startswith("HERO: ")
         a = txt.replace("HERO: ", "")
+        a = a.replace("(TABLE)", "(" + TABLE + ")")
         a = a.replace("DRESS", DRESS[act]).replace("FLOWERS", FLOWERS[act])
         if cl:
             a = a.replace("CLAURA's", CLAURA + "'s", 1).replace("CLAURA", CLAURA, 1)
