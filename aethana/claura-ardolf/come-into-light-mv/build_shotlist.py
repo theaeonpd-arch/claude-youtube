@@ -80,7 +80,7 @@ S = [
 (5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
 (6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny white flowers beside an empty place setting on white linen"),
 (7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it"),
-(8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA hesitant; she wears DRESS"),
+(8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA is hesitant; she wears DRESS"),
 (9,1,"verse 1 - carried winter long enough","0:48",6,"close-up",1,0,"CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS"),
 (10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"CLAURA sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears DRESS"),
 (11,1,"pre - breathe in / breathe out","1:01",5,"medium",0,0,"rows of women in white with closed eyes breathe in unison, chests rising and falling together"),
