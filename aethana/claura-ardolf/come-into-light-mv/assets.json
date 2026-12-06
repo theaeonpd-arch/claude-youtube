@@ -209,5 +209,15 @@
    }
   },
   "rejected_38_first_retry": "cde34984-23f0-4d20-b14a-2e1a3754f8a5 (face looked older, harder jaw)"
+ },
+ "hero_v3_2026-12-06": {
+  "status": "awaiting user choice",
+  "act1_candidates": {
+   "A_side_walk": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+   "B_frontal_waving": "6e1cc815-20f8-4f39-a80f-229eb559b2a9",
+   "C_low_skirt_arc": "c3cf96b4-8c5c-4cc4-a832-8e536c14b743"
+  },
+  "act3_tulle_edit_of_172a1eb8": "b6c4ce44-f541-4375-99d4-df0d44993c12",
+  "act4_tulle_edit_of_3fd57330": "1299f174-43cf-4868-9a93-55251c47a72d"
  }
 }
