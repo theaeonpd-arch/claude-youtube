@@ -30,7 +30,7 @@ MB = {  # moodboard uploads (Higgsfield media IDs)
 }
 # Approved hero frames per act (job IDs). Act 3/4 share the masked-night look.
 HERO = {
-    1: "01647110-3e8f-4c5a-baa9-8bdf029583d5",  # opening path, hidden mask
+    1: None,  # v3: vivid pastel act 1, new hero pending approval (old: 01647110, too pale)
     2: "73d27e59-1648-4b12-8cd3-96c23c726d53",  # birch-clearing dance
     3: "172a1eb8-83ac-4c61-ad12-6070e717bcfa",  # silence, masks turned to camera
     4: "3fd57330-45f7-4bac-a40b-9f8d5d567133",  # fire, masked dancers (no freckles)
@@ -39,8 +39,9 @@ HERO = {
 STYLE_REFS = {1: [13, 2, 1], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
 
 GRADE = {
-    1: "bright hazy pastel morning under a sun that never sets, overexposed creamy whites, "
-       "soft halation, palette of linen white, honey, meadow green and faint rose",
+    1: "luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and "
+       "almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, "
+       "lilac and peach against linen white and fresh meadow green",
     2: "warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks",
     3: "endless golden evening turning into a cold blue white night that never fully darkens, "
        "amber and pale blue",
@@ -62,6 +63,15 @@ FLOWERS = {
     4: "long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own",
     5: "long loose wavy jet-black hair",
 }
+# The community: big flower crowns from the very first shot (user note, 2026-12-06).
+# Never blue on anyone but Claura.
+COMMUNITY = {
+    1: "The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized "
+       "crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue.",
+    2: "The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody "
+       "else wears any blue.",
+    3: "The other women wear off-white linen and flower crowns.",
+}
 CLAURA = ("<<<EL>>> (the woman from the face reference: same exact face, clear porcelain skin "
           "with no freckles, sky-blue eyes with a dark limbal ring)")
 MASK_TXT = ("identical handmade masks of smooth woven linen with a braided straw crown, mouthless, "
@@ -73,12 +83,12 @@ TAIL = " Other women have their own different faces. No text. Real photograph, n
 # id, act, section, approx_start, dur, shot, claura_in_shot, mask_ref, action
 S = [
 (1,1,"intro","0:00",6,"macro",0,0,"dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame"),
-(2,1,"intro","0:06",6,"extreme wide",0,0,"a single file of women in off-white linen and flower crowns walks along a misty ridge far away, tiny against a pale sky"),
-(3,1,"intro","0:12",5,"wide symmetrical",1,0,"CLAURA stands small in the lower third of a vast pastel meadow, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS"),
+(2,1,"intro","0:06",6,"extreme wide",0,0,"a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky"),
+(3,1,"intro","0:12",5,"wide symmetrical",1,0,"CLAURA stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS"),
 (4,1,"intro","0:18",5,"close-up",1,0,"CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS"),
 ("T1",1,"title card","0:23",2,"black",0,0,"sudden cut to black; widely spaced letters C L A U R A appear in a thin serif; hard cut back"),
-(5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
-(6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny white flowers beside an empty place setting on white linen"),
+(5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
+(6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake"),
 (7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it"),
 (8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA is hesitant; she wears DRESS"),
 (9,1,"verse 1 - carried winter long enough","0:48",6,"close-up",1,0,"CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS"),
@@ -92,7 +102,7 @@ S = [
 (17,1,"chorus 1","1:33",7,"overhead",0,0,"top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass"),
 (18,1,"choir - close your eyes","1:40",8,"medium slow motion",1,0,"CLAURA dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears DRESS"),
 (19,2,"verse 2 - flowers in my hair","1:48",6,"close-up",1,0,"women gently comb CLAURA's hair and find small white flowers already growing in it; they smile as if this is normal; FLOWERS; she wears DRESS"),
-(20,2,"verse 2 - honey in the air","1:54",5,"insert",0,0,"golden honey dripping slowly from a honeycomb onto a white table, bees, warm haze"),
+(20,2,"verse 2 - honey in the air","1:54",5,"insert",0,0,"(lyric metaphor, show no real honey or bees) thick golden sunbeams pour through birch leaves, pollen and dust hang motionless in them like suspended syrup, the air looks warm, sweet and strangely sticky; a woman's fingertips drift through a beam and the light seems to cling to them"),
 (21,2,"verse 2 - everybody knew the steps","2:00",6,"wide",1,1,"a folk circle dance in a birch clearing where everyone moves in perfect step; CLAURA is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears DRESS"),
 (22,2,"verse 2 - left foot, right foot","2:06",5,"low extreme close-up",0,0,"many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up"),
 (23,2,"verse 2 - someone falls","2:11",6,"medium",0,0,"a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent"),
@@ -145,10 +155,11 @@ def build():
             refs.append({"value": FACE, "role": "image_references", "why": "face"})
         if mk:
             refs.append({"value": MASK, "role": "image_references", "why": "mask design"})
-        if not is_black:
+        if not is_black and HERO[act]:
             refs.append({"value": HERO[act], "role": "image_references", "why": f"act {act} hero frame (look, costume, grade)"})
             refs += [{"value": MB[m], "role": "image_references", "why": f"moodboard {m:02d}"} for m in STYLE_REFS[act][:2]]
-        img = "" if is_black else (BASE + f"{shot} shot. " + a + "." + masks +
+        crowd = "" if (mk and act >= 3) or act not in COMMUNITY else " " + COMMUNITY[act]
+        img = "" if is_black else (BASE + f"{shot} shot. " + a + "." + masks + crowd +
                                    f" Light and grade: {GRADE[act]}." +
                                    " Use the non-face references only for mood, light, costume and texture." + TAIL)
         vid = "" if is_black else (f"{shot}. {a}.{masks} Natural, deliberate camera movement, "

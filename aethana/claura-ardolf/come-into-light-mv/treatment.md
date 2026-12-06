@@ -28,7 +28,7 @@ aldığı bir bakışla kameraya dönüyor.
 ## Yapı: sakinden kaosa, kaostan teslimiyete
 | Perde | Yaklaşık | Şarkı | Duygu | Işık |
 |---|---|---|---|---|
-| 1. Pastel ve sakin | 0:00–1:48 | intro, kıta 1, nefes, nakarat 1, "close your eyes" korosu | yalnızlık → ilk şefkat | puslu şafak, aşırı pozlanmış beyaz |
+| 1. Pastel ve sakin | 0:00–1:48 | intro, kıta 1, nefes, nakarat 1, "close your eyes" korosu | yalnızlık → ilk şefkat | parlak sabah, canlı ve tatlı pasteller |
 | 2. Isınma | 1:48–2:48 | kıta 2, "if you burn", nakarat 2 | merak → ilk tedirginlik | bal altını |
 | 3. Çemberin kapanması | 2:48–3:42 | "You are home", bridge, uzun sessizlik, "And I smiled." | tutulmak → sıkışmak | batmayan güneş, kehribar |
 | 4. Kaos ve ateş | 3:42–4:48 | büyük harfli nakarat, "Breathe when we breathe…" | esrime, kaybolma | gece-yarısı alacakaranlığı, dev ateş |
@@ -92,13 +92,28 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   yavaş yaklaşma; ateş yansıması sönüyor, bakış teslimiyete oturuyor, kameraya bakıyor.
   Siyaha kesme.
 
+## Perde 1 tonu v3: canlı, tatlı pastel (kullanıcı notu, 2026-12-06)
+- Açılış **canlı pastel**: soluk ya da yıkanmış değil. Pembe, tereyağı sarısı, nane yeşili,
+  leylak ve şeftali; keten beyazı ve taze çayır yeşiliyle birlikte. Neredeyse fazla güzel.
+- **Tatlı ve sevimli öğeler:** pastel boyalı ahşap evler ve çiçek saksıları, masada yabani
+  çilekler, üstü çiçekli küçük kekler, kurdeleler, pastel çiçek kavanozları, beyaz kelebekler.
+- **Topluluk ilk karelerden itibaren** iri, gür çiçek taçları takıyor (pembe, sarı, leylak,
+  şeftali; mavi yok, mavi yalnız Claura'da). Pastel işleme ve kurdeleler var.
+- Amaç: bu kadar tatlı ve güzel bir yerden karanlık, vahşi kaosa nasıl gelindiğini seyirci
+  sorgulasın ve sözlere geri dönüp daha dikkatli dinlesin.
+- **"Honey in the air" bir metafor**: gerçek bal ya da arı yok. Altın güneş ışınları,
+  içinde asılı duran polen ve toz, tatlı ama tuhaf, yapış yapış bir sıcaklık ve ışık (20).
+- Bu yüzden Perde 1'in ana karesi (eski 01647110, fazla soluk) yeniden üretilecek. Perde 1
+  kareleri (1–18) ve 20 ile 31 yeni ana kareye göre yenilenecek. 31'de yüz Claura'ya ait değildi.
+
 ## Kostüm (kullanıcı onayı, 2026-12-06)
 1. Claura: tek bir keten elbise, mavisi perde perde soluyor: pudra mavisi (1) → solgun
    mavi (2) → neredeyse beyaz (3) → isli, neredeyse beyaz (4) → beyaz (5).
 2. Saçındaki çiçekler kendiliğinden büyüyor: tek tomurcuk (13) → birkaç çiçek (2. perde)
    → çok sayıda (3) → kendi kendine oluşan canlı, düzensiz taç (38 → 44) → finalde
    maskenin hasırından çıkan tek çiçek. Kimse taç takmıyor.
-3. Topluluk: kırık beyaz keten, çiçek taçları; 3. perdeden itibaren maskeler.
+3. Topluluk: kırık beyaz keten, pastel işleme ve kurdeleler, ilk kareden itibaren iri pastel
+   çiçek taçları (mavi yok); 3. perdeden itibaren maskeler.
 
 ## "Cosmic" (Red Velvet) referansından ayrışma
 Kullanıcı bu klibi tür referansı olarak paylaştı ve "kesinlikle aynı yapıda olmamalı"
