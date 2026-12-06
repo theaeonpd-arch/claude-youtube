@@ -34,10 +34,10 @@ MB = {  # moodboard uploads (Higgsfield media IDs)
 }
 # Approved hero frames per act (job IDs). Act 3/4 share the masked-night look.
 HERO = {
-    1: None,  # v3: vivid pastel act 1, new hero pending approval (old: 01647110, too pale)
+    1: "00ac2c99-0bed-44df-a990-9dbf117dbb55",  # v3 (user pick A): vivid, tulle dress, warm community
     2: "73d27e59-1648-4b12-8cd3-96c23c726d53",  # birch-clearing dance
-    3: "172a1eb8-83ac-4c61-ad12-6070e717bcfa",  # silence, masks turned to camera
-    4: "3fd57330-45f7-4bac-a40b-9f8d5d567133",  # fire, masked dancers (no freckles)
+    3: "b6c4ce44-f541-4375-99d4-df0d44993c12",  # silence, masks to camera (tulle edit of 172a1eb8)
+    4: "1299f174-43cf-4868-9a93-55251c47a72d",  # fire, masked dancers (tulle edit of 3fd57330)
     5: "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",  # final eyes through mask
 }
 STYLE_REFS = {1: [12, 11, 8], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
@@ -93,7 +93,7 @@ TAIL = " Other women have their own different faces. No text. Real photograph, n
 
 # id, act, section, approx_start, dur, shot, claura_in_shot, mask_ref, action
 S = [
-(1,1,"intro","0:00",6,"macro",0,0,"dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame"),
+(1,1,"intro","0:00",6,"macro",0,0,"dew-covered meadow grass at dawn; the hem of a flowing powder-blue tulle skirt and one bare foot brush through frame; no other people"),
 (2,1,"intro","0:06",6,"extreme wide",0,0,"a loose, happy group of women in flowing dresses and big flower crowns strolls and chats along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, some arm in arm, one twirling, tiny against a deep blue summer sky"),
 (3,1,"intro","0:12",5,"wide symmetrical",1,0,"CLAURA stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS"),
 (4,1,"intro","0:18",5,"close-up",1,0,"CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS"),
@@ -168,6 +168,8 @@ def build():
             refs.append({"value": MASK, "role": "image_references", "why": "mask design"})
         if not is_black and HERO[act]:
             refs.append({"value": HERO[act], "role": "image_references", "why": f"act {act} hero frame (look, costume, grade)"})
+        if cl and act == 2:  # act 2 hero still shows the old linen dress
+            refs.append({"value": HERO[1], "role": "image_references", "why": "tulle dress (act 1 hero)"})
         if not is_black:
             refs += [{"value": MB[m], "role": "image_references", "why": f"moodboard {m:02d}"} for m in STYLE_REFS[act][:2]]
             if "veil" in txt and act == 1:  # floral blindfold veil (moodboard 08)

@@ -14,6 +14,11 @@
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -24,9 +29,9 @@
     "why": "moodboard 11"
    }
   ],
-  "action": "dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro shot. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. The other women wear airy, flowing dresses of chiffon and cotton voile in varied soft shades (ivory, cream, blush, butter, peach) and different cuts, with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. They look genuinely warm, kind and trustworthy: varied ages, hairstyles and natural relaxed expressions, real laughter; nothing uniform, staged, eerie or cult-like. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "macro. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
+  "action": "dew-covered meadow grass at dawn; the hem of a flowing powder-blue tulle skirt and one bare foot brush through frame; no other people",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro shot. dew-covered meadow grass at dawn; the hem of a flowing powder-blue tulle skirt and one bare foot brush through frame; no other people. The other women wear airy, flowing dresses of chiffon and cotton voile in varied soft shades (ivory, cream, blush, butter, peach) and different cuts, with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. They look genuinely warm, kind and trustworthy: varied ages, hairstyles and natural relaxed expressions, real laughter; nothing uniform, staged, eerie or cult-like. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "macro. dew-covered meadow grass at dawn; the hem of a flowing powder-blue tulle skirt and one bare foot brush through frame; no other people. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 2,
@@ -42,6 +47,11 @@
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
@@ -77,6 +87,11 @@
     "why": "face"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -109,6 +124,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -168,6 +188,11 @@
     "why": "mask design"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -197,6 +222,11 @@
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -225,6 +255,11 @@
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
@@ -258,6 +293,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -294,6 +334,11 @@
     "why": "face"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -328,6 +373,11 @@
     "why": "face"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -356,6 +406,11 @@
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
@@ -389,6 +444,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -425,6 +485,11 @@
     "why": "face"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -457,6 +522,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -493,6 +563,11 @@
     "why": "face"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -525,6 +600,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -561,6 +641,11 @@
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
     "role": "image_references",
     "why": "moodboard 12"
@@ -593,6 +678,11 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
    },
    {
     "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
@@ -637,6 +727,11 @@
     "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
     "role": "image_references",
     "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
    },
    {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
@@ -715,6 +810,11 @@
     "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
     "role": "image_references",
     "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
    },
    {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
@@ -824,6 +924,11 @@
     "why": "act 2 hero frame (look, costume, grade)"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
+   },
+   {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
     "role": "image_references",
     "why": "moodboard 03"
@@ -861,6 +966,11 @@
     "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
     "role": "image_references",
     "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
    },
    {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
@@ -941,6 +1051,11 @@
     "why": "act 2 hero frame (look, costume, grade)"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
+   },
+   {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
     "role": "image_references",
     "why": "moodboard 03"
@@ -980,6 +1095,11 @@
     "why": "act 2 hero frame (look, costume, grade)"
    },
    {
+    "value": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+    "role": "image_references",
+    "why": "tulle dress (act 1 hero)"
+   },
+   {
     "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
     "role": "image_references",
     "why": "moodboard 03"
@@ -1014,7 +1134,7 @@
     "why": "face"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1053,7 +1173,7 @@
     "why": "face"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1092,7 +1212,7 @@
     "why": "face"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1126,7 +1246,7 @@
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1170,7 +1290,7 @@
     "why": "mask design"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1214,7 +1334,7 @@
     "why": "mask design"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1253,7 +1373,7 @@
     "why": "face"
    },
    {
-    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "value": "b6c4ce44-f541-4375-99d4-df0d44993c12",
     "role": "image_references",
     "why": "act 3 hero frame (look, costume, grade)"
    },
@@ -1292,7 +1412,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1336,7 +1456,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1380,7 +1500,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1419,7 +1539,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1458,7 +1578,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1502,7 +1622,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1536,7 +1656,7 @@
   "video_model": "kling3_0 (start_image = approved keyframe)",
   "references": [
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1580,7 +1700,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1624,7 +1744,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },
@@ -1663,7 +1783,7 @@
     "why": "mask design"
    },
    {
-    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "value": "1299f174-43cf-4868-9a93-55251c47a72d",
     "role": "image_references",
     "why": "act 4 hero frame (look, costume, grade)"
    },

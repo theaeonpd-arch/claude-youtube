@@ -211,7 +211,7 @@
   "rejected_38_first_retry": "cde34984-23f0-4d20-b14a-2e1a3754f8a5 (face looked older, harder jaw)"
  },
  "hero_v3_2026-12-06": {
-  "status": "awaiting user choice",
+  "status": "A chosen by user",
   "act1_candidates": {
    "A_side_walk": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
    "B_frontal_waving": "6e1cc815-20f8-4f39-a80f-229eb559b2a9",
@@ -219,5 +219,81 @@
   },
   "act3_tulle_edit_of_172a1eb8": "b6c4ce44-f541-4375-99d4-df0d44993c12",
   "act4_tulle_edit_of_3fd57330": "1299f174-43cf-4868-9a93-55251c47a72d"
+ },
+ "keyframes_v3_2026-12-06": {
+  "status": "QA passed, awaiting user approval",
+  "note": "v3: vivid moodboard look in act 1, trustworthy community, flowing tulle dress for Claura. Act 1 hero = A (00ac2c99). 34/41 are tulle edits of the earlier heroes. Unchanged from v2: 22,23,26,27,32,35,36,38,39,40,42,46,49.",
+  "frames": {
+   "01": "012b0df2-1faa-46d4-b5b8-a323309be0ee",
+   "02": "731972c0-e985-45fc-923a-40d9db78237c",
+   "03": "baa615f0-6c4d-4577-8823-ec809fc5f02b",
+   "04": "6175afc8-0dc1-4c00-9836-2c58a67b15e2",
+   "05": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+   "06": "33812f59-7da2-4041-b775-74db0234ebd6",
+   "07": "b1496c04-434d-475f-95d3-539aecbcea72",
+   "08": "3b9bf20a-b4ed-4576-b6e1-067518b30b6c",
+   "09": "5b88d0f1-c913-4b67-bf5d-4b5e3385b08d",
+   "10": "93af07ed-2def-4f30-b2aa-5f1d875b3fb6",
+   "11": "483d1549-c93e-46fb-ae77-f64962f2078c",
+   "12": "08a22021-0a57-4a3e-a2a6-497ba3b7a01c",
+   "13": "6b859955-c771-407d-a95d-a3546bd1424c",
+   "14": "9aa1be32-d659-489c-899c-da173993d342",
+   "15": "cd1a08d6-ccea-4976-b840-0d4f276c46e0",
+   "16": "f8a07b13-6b2a-49fc-84d3-ebc23e5f04ae",
+   "17": "11abda21-0c7a-43f8-9321-b6c0096fe1a7",
+   "18": "6e4f189d-f6f8-408b-9ada-de4e8d5feb0d",
+   "19": "264a8421-f076-4e7b-8efe-32724af1de16",
+   "20": "2814ba8f-8be3-44f2-aaec-dded226b1c7e",
+   "21": "a593231b-3560-49c5-b406-ee7332d4f66a",
+   "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
+   "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
+   "24": "3992fa5b-13c4-4477-85fc-d1c71d306d18",
+   "25": "ef9f45e9-53be-4b7c-9416-161996e94120",
+   "26": "619d0ef2-da07-481a-ba0e-08798ce3b156",
+   "27": "45436068-b2a4-4c39-a848-07647d42b344",
+   "28": "834faf36-1f04-4122-8907-c2f5c8374c4b",
+   "29": "90b2bec1-51dc-46db-92e3-bd4738d93af8",
+   "30": "2f1a55eb-0758-4e66-a3ec-3199f522ebd3",
+   "31": "ccbfcee4-b99c-4111-9fb7-c563970444a8",
+   "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
+   "33": "05af6c7b-be89-49e8-8b08-0587dd932bf1",
+   "34": "b6c4ce44-f541-4375-99d4-df0d44993c12",
+   "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
+   "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
+   "37": "add3bb0d-a734-463f-a635-0669ce9603b7",
+   "38": "8918da8c-a59b-49fe-b15f-dd56230ee3ea",
+   "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
+   "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
+   "41": "1299f174-43cf-4868-9a93-55251c47a72d",
+   "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
+   "43": "076802a2-5a92-4bbf-b764-adab92301905",
+   "44": "2d265089-29b0-402a-b624-332986685c59",
+   "46": "71d037a0-0829-457a-b761-48ffa5768dab",
+   "47": "b969dc3a-66ba-4b73-ae5d-9831b1afcc12",
+   "48": "c20307fb-a00e-4c9b-9071-364d92625da0",
+   "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+  },
+  "rejected_in_qa": {
+   "04": [
+    "6d3143d4-75e1-41f1-8e72-ae6f6afde325",
+    "face drift (angular, tanned), earring"
+   ],
+   "09": [
+    "f8742a71-134f-4bb0-a486-0ca0299e0cbf",
+    "face drift (wider, older)"
+   ],
+   "13": [
+    "ffaeb4fd-ccb5-4a0d-83aa-16af7c1fdbfd",
+    "skin spots, brownish hair"
+   ],
+   "20": [
+    "6ff97755-875c-4d7d-8634-4703fbf126cf",
+    "dark sleeve, light not clinging"
+   ],
+   "29": [
+    "b7e602d8-467f-4821-9274-d7169fb5136d",
+    "pole like a maypole behind her"
+   ]
+  }
  }
 }
