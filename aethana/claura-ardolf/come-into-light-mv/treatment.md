@@ -92,17 +92,21 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   yavaş yaklaşma; ateş yansıması sönüyor, bakış teslimiyete oturuyor, kameraya bakıyor.
   Siyaha kesme.
 
-## Perde 1 tonu v3: canlı, tatlı pastel (kullanıcı notu, 2026-12-06)
-- Açılış **canlı pastel**: soluk ya da yıkanmış değil. Pembe, tereyağı sarısı, nane yeşili,
-  leylak ve şeftali; keten beyazı ve taze çayır yeşiliyle birlikte. Neredeyse fazla güzel.
+## Perde 1 tonu v3: canlı ve tatlı, moodboard kadar doygun (kullanıcı notu, 2026-12-06)
+- Açılış **moodboard kadar canlı** (04–12): soluk, gri ya da yıkanmış değil. Derin gök
+  mavisi, güçlü sıcak güneş, zümrüt çayır; dolgun renkli güller, gelincikler, ayçiçekleri,
+  papatyalar, leylak. Keten beyazı parlıyor. Neredeyse fazla güzel. Eski soluk görünüm,
+  referans verdiğim moodboard 13 ve 02'den geliyordu; Perde 1 artık 12, 11 (ve tül için 08) alıyor.
 - **Tatlı ve sevimli öğeler:** pastel boyalı ahşap evler ve çiçek saksıları, masada yabani
   çilekler, üstü çiçekli küçük kekler, kurdeleler, pastel çiçek kavanozları, beyaz kelebekler.
 - **Topluluk ilk karelerden itibaren** iri, gür çiçek taçları takıyor (pembe, sarı, leylak,
-  şeftali; mavi yok, mavi yalnız Claura'da). Pastel işleme ve kurdeleler var.
+  şeftali, gelincik, ayçiçeği; moodboard 12'deki gibi taşan; mavi yok, mavi yalnız Claura'da).
+  Renkli çiçek işlemeleri ve kurdeleler var.
 - Amaç: bu kadar tatlı ve güzel bir yerden karanlık, vahşi kaosa nasıl gelindiğini seyirci
   sorgulasın ve sözlere geri dönüp daha dikkatli dinlesin.
 - **"Honey in the air" bir metafor**: gerçek bal ya da arı yok. Altın güneş ışınları,
   içinde asılı duran polen ve toz, tatlı ama tuhaf, yapış yapış bir sıcaklık ve ışık (20).
+- 16 ve 18'deki tül, moodboard 08'deki gibi gözleri bağlayan, canlı renkli çiçek işlemeli dantel.
 - Bu yüzden Perde 1'in ana karesi (eski 01647110, fazla soluk) yeniden üretilecek. Perde 1
   kareleri (1–18) ve 20 ile 31 yeni ana kareye göre yenilenecek. 31'de yüz Claura'ya ait değildi.
 

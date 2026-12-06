@@ -36,12 +36,14 @@ HERO = {
     4: "3fd57330-45f7-4bac-a40b-9f8d5d567133",  # fire, masked dancers (no freckles)
     5: "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",  # final eyes through mask
 }
-STYLE_REFS = {1: [13, 2, 1], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
+STYLE_REFS = {1: [12, 11, 8], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
 
 GRADE = {
-    1: "luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and "
-       "almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, "
-       "lilac and peach against linen white and fresh meadow green",
+    1: "radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as "
+       "the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, "
+       "lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, "
+       "sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too "
+       "perfect; never washed out, never grey, never faded",
     2: "warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks",
     3: "endless golden evening turning into a cold blue white night that never fully darkens, "
        "amber and pale blue",
@@ -66,10 +68,11 @@ FLOWERS = {
 # The community: big flower crowns from the very first shot (user note, 2026-12-06).
 # Never blue on anyone but Claura.
 COMMUNITY = {
-    1: "The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized "
-       "crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue.",
-    2: "The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody "
-       "else wears any blue.",
+    1: "The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, "
+       "lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in "
+       "full saturated colour; nobody else wears any blue.",
+    2: "The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies "
+       "and sunflowers glowing in the golden light; nobody else wears any blue.",
     3: "The other women wear off-white linen and flower crowns.",
 }
 CLAURA = ("<<<EL>>> (the woman from the face reference: same exact face, clear porcelain skin "
@@ -98,7 +101,7 @@ S = [
 (13,1,"pre - give us what is left of you","1:11",4,"macro insert",1,0,"a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it"),
 (14,1,"chorus 1","1:15",7,"wide low angle",1,0,"women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS"),
 (15,1,"chorus 1","1:22",5,"medium",1,0,"CLAURA laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; FLOWERS"),
-(16,1,"chorus 1 - close your eyes","1:27",6,"close-up",1,0,"unseen hands lay a sheer lace veil embroidered with small flowers over CLAURA's eyes; her lips part softly"),
+(16,1,"chorus 1 - close your eyes","1:27",6,"close-up",1,0,"unseen hands tie a sheer white lace veil over CLAURA's eyes like a blindfold, a band of vivid multicoloured embroidered flowers covering her eyes; her lips part softly"),
 (17,1,"chorus 1","1:33",7,"overhead",0,0,"top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass"),
 (18,1,"choir - close your eyes","1:40",8,"medium slow motion",1,0,"CLAURA dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears DRESS"),
 (19,2,"verse 2 - flowers in my hair","1:48",6,"close-up",1,0,"women gently comb CLAURA's hair and find small white flowers already growing in it; they smile as if this is normal; FLOWERS; she wears DRESS"),
@@ -157,7 +160,10 @@ def build():
             refs.append({"value": MASK, "role": "image_references", "why": "mask design"})
         if not is_black and HERO[act]:
             refs.append({"value": HERO[act], "role": "image_references", "why": f"act {act} hero frame (look, costume, grade)"})
+        if not is_black:
             refs += [{"value": MB[m], "role": "image_references", "why": f"moodboard {m:02d}"} for m in STYLE_REFS[act][:2]]
+            if "veil" in txt and act == 1:  # floral blindfold veil (moodboard 08)
+                refs.append({"value": MB[8], "role": "image_references", "why": "moodboard 08 (veil)"})
         crowd = "" if (mk and act >= 3) or act not in COMMUNITY else " " + COMMUNITY[act]
         img = "" if is_black else (BASE + f"{shot} shot. " + a + "." + masks + crowd +
                                    f" Light and grade: {GRADE[act]}." +

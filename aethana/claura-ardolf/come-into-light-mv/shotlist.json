@@ -12,10 +12,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro shot. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "macro. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro shot. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "macro. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 2,
@@ -30,10 +41,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme wide shot. a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "extreme wide. a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme wide shot. a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme wide. a single file of women in off-white linen and big pastel flower crowns walks along a sunlit ridge through a meadow of pink, yellow and lilac wildflowers, tiny against a soft pastel sky. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 3,
@@ -53,11 +75,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast meadow of pastel wildflowers with white butterflies, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 4,
@@ -77,11 +109,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": "T1",
@@ -124,11 +166,21 @@
     "value": "a05af439-13b5-4b85-b560-d7bccba94021",
     "role": "image_references",
     "why": "mask design"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "wide. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses painted in faded pastel colours with flower boxes, where women lay a very long table in white cloth with wild strawberries, small flower-topped cakes, ribbons and jars of pastel flowers; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 6,
@@ -143,10 +195,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "insert. hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "insert. hands placing tiny pastel flowers beside an empty place setting on white linen, among wild strawberries and a small flower-topped cake. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 7,
@@ -161,10 +224,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme close-up shot. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "extreme close-up. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme close-up shot. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme close-up. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 8,
@@ -184,11 +258,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA is hesitant; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium two-shot shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she is hesitant; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "medium two-shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she is hesitant; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium two-shot shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she is hesitant; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium two-shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she is hesitant; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 9,
@@ -208,11 +292,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 10,
@@ -232,11 +326,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 11,
@@ -251,10 +355,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "rows of women in white with closed eyes breathe in unison, chests rising and falling together",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. rows of women in white with closed eyes breathe in unison, chests rising and falling together. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "medium. rows of women in white with closed eyes breathe in unison, chests rising and falling together. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. rows of women in white with closed eyes breathe in unison, chests rising and falling together. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium. rows of women in white with closed eyes breathe in unison, chests rising and falling together. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 12,
@@ -274,11 +389,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 13,
@@ -298,11 +423,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro insert shot. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "macro insert. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro insert shot. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "macro insert. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 14,
@@ -322,11 +457,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide low angle shot. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "wide low angle. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide low angle shot. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide low angle. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 15,
@@ -346,11 +491,21 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
    }
   ],
   "action": "CLAURA laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "medium. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 16,
@@ -370,11 +525,26 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   },
+   {
+    "value": "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    "role": "image_references",
+    "why": "moodboard 08 (veil)"
    }
   ],
-  "action": "unseen hands lay a sheer lace veil embroidered with small flowers over CLAURA's eyes; her lips part softly",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. unseen hands lay a sheer lace veil embroidered with small flowers over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes; her lips part softly. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "close-up. unseen hands lay a sheer lace veil embroidered with small flowers over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes; her lips part softly. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "action": "unseen hands tie a sheer white lace veil over CLAURA's eyes like a blindfold, a band of vivid multicoloured embroidered flowers covering her eyes; her lips part softly",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. unseen hands tie a sheer white lace veil over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes like a blindfold, a band of vivid multicoloured embroidered flowers covering her eyes; her lips part softly. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. unseen hands tie a sheer white lace veil over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes like a blindfold, a band of vivid multicoloured embroidered flowers covering her eyes; her lips part softly. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 17,
@@ -389,10 +559,21 @@
   "hero_shot": false,
   "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
   "video_model": "kling3_0 (start_image = approved keyframe)",
-  "references": [],
+  "references": [
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. overhead shot. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "overhead. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. overhead shot. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "overhead. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 18,
@@ -412,11 +593,26 @@
     "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
     "role": "image_references",
     "why": "face"
+   },
+   {
+    "value": "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    "role": "image_references",
+    "why": "moodboard 12"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   },
+   {
+    "value": "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    "role": "image_references",
+    "why": "moodboard 08 (veil)"
    }
   ],
   "action": "CLAURA dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium slow motion shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with pastel embroidery and ribbons, and lush oversized crowns of blush-pink, butter-yellow, lilac and peach flowers; nobody else wears any blue. Light and grade: luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
-  "video_prompt": "medium slow motion. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, luminous, vivid pastel summer morning under a sun that never sets, candy-sweet and almost too lovely, soft halation, saturated pastels of blush pink, butter yellow, mint, lilac and peach against linen white and fresh meadow green. Keep her face identical to the start frame. No lip-sync."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium slow motion shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. The other women wear off-white linen with colourful floral embroidery and ribbons, and huge, lush, overflowing flower crowns of roses, daisies, poppies, sunflowers and wild grasses in full saturated colour; nobody else wears any blue. Light and grade: radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium slow motion. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, radiant, richly saturated midsummer daylight under a sun that never sets, as vivid as the moodboard: deep cerulean sky with soft white clouds, strong warm sunlight on skin, lush emerald meadow, abundant flowers in full colour (blush and peach roses, poppy red, sunflower yellow, white daisies, lilac), linen whites glowing; sweet, lovely, almost too perfect; never washed out, never grey, never faded. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 19,
@@ -454,7 +650,7 @@
    }
   ],
   "action": "women gently comb CLAURA's hair and find small white flowers already growing in it; they smile as if this is normal; FLOWERS; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. women gently comb <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s hair and find small white flowers already growing in it; they smile as if this is normal; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves; she wears the same linen dress, its blue noticeably paler and washed out. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. women gently comb <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s hair and find small white flowers already growing in it; they smile as if this is normal; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves; she wears the same linen dress, its blue noticeably paler and washed out. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "close-up. women gently comb <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s hair and find small white flowers already growing in it; they smile as if this is normal; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves; she wears the same linen dress, its blue noticeably paler and washed out. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -488,7 +684,7 @@
    }
   ],
   "action": "(lyric metaphor, show no real honey or bees) thick golden sunbeams pour through birch leaves, pollen and dust hang motionless in them like suspended syrup, the air looks warm, sweet and strangely sticky; a woman's fingertips drift through a beam and the light seems to cling to them",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. (lyric metaphor, show no real honey or bees) thick golden sunbeams pour through birch leaves, pollen and dust hang motionless in them like suspended syrup, the air looks warm, sweet and strangely sticky; a woman's fingertips drift through a beam and the light seems to cling to them. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. (lyric metaphor, show no real honey or bees) thick golden sunbeams pour through birch leaves, pollen and dust hang motionless in them like suspended syrup, the air looks warm, sweet and strangely sticky; a woman's fingertips drift through a beam and the light seems to cling to them. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "insert. (lyric metaphor, show no real honey or bees) thick golden sunbeams pour through birch leaves, pollen and dust hang motionless in them like suspended syrup, the air looks warm, sweet and strangely sticky; a woman's fingertips drift through a beam and the light seems to cling to them. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -532,7 +728,7 @@
    }
   ],
   "action": "a folk circle dance in a birch clearing where everyone moves in perfect step; CLAURA is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a folk circle dance in a birch clearing where everyone moves in perfect step; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears the same linen dress, its blue noticeably paler and washed out. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a folk circle dance in a birch clearing where everyone moves in perfect step; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears the same linen dress, its blue noticeably paler and washed out. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "wide. a folk circle dance in a birch clearing where everyone moves in perfect step; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears the same linen dress, its blue noticeably paler and washed out. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -566,7 +762,7 @@
    }
   ],
   "action": "many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. low extreme close-up shot. many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. low extreme close-up shot. many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "low extreme close-up. many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -600,7 +796,7 @@
    }
   ],
   "action": "a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "medium. a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -639,7 +835,7 @@
    }
   ],
   "action": "CLAURA flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -678,7 +874,7 @@
    }
   ],
   "action": "the whole circle opens their mouths in one collective scream that looks like singing; CLAURA joins a moment late; she wears DRESS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. the whole circle opens their mouths in one collective scream that looks like singing; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) joins a moment late; she wears the same linen dress, its blue noticeably paler and washed out. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. the whole circle opens their mouths in one collective scream that looks like singing; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) joins a moment late; she wears the same linen dress, its blue noticeably paler and washed out. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "wide. the whole circle opens their mouths in one collective scream that looks like singing; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) joins a moment late; she wears the same linen dress, its blue noticeably paler and washed out. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -717,7 +913,7 @@
    }
   ],
   "action": "a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium tracking shot. a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium tracking shot. a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "medium tracking. a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -756,7 +952,7 @@
    }
   ],
   "action": "CLAURA breathing with eyes closed in perfect rhythm with the others; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) breathing with eyes closed in perfect rhythm with the others; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) breathing with eyes closed in perfect rhythm with the others; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) breathing with eyes closed in perfect rhythm with the others; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
@@ -795,7 +991,7 @@
    }
   ],
   "action": "a large circle dance in the birch clearing, every dancer breathes and steps as one; CLAURA is almost in step now, smiling; she wears DRESS; FLOWERS",
-  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a large circle dance in the birch clearing, every dancer breathes and steps as one; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is almost in step now, smiling; she wears the same linen dress, its blue noticeably paler and washed out; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and lush flower crowns of warm pastel blooms; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a large circle dance in the birch clearing, every dancer breathes and steps as one; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is almost in step now, smiling; she wears the same linen dress, its blue noticeably paler and washed out; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. The other women wear off-white linen and huge, lush flower crowns of roses, daisies, poppies and sunflowers glowing in the golden light; nobody else wears any blue. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
   "video_prompt": "wide. a large circle dance in the birch clearing, every dancer breathes and steps as one; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is almost in step now, smiling; she wears the same linen dress, its blue noticeably paler and washed out; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
