@@ -128,5 +128,86 @@
   "00d388df-0a8d-413b-bf35-854cf3d36a4d",
   "fe74272e-54aa-40c7-a356-b0ec7b4e4405",
   "829d8f4d-cb10-4ed4-83a2-007a6fdb78a3"
- ]
+ ],
+ "keyframes_v2_final_2026-12-06": {
+  "status": "QA passed, awaiting user approval",
+  "note": "Shot number -> job ID. 05/34/41/49 are the act hero frames approved earlier. 01, 23, 28, 30, 38, 46 were regenerated after QA (38 retried twice).",
+  "frames": {
+   "01": "fed7b285-6155-439d-99c4-8a3aec5fb258",
+   "02": "2c4e723d-f8f2-4319-bb78-f543a95bb5c7",
+   "03": "836ba0bb-62c1-427b-b689-6cfa93dc7fd6",
+   "04": "981774c0-ac71-4aea-a040-57a45225db1d",
+   "05": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+   "06": "c1f7c7fb-fa07-4736-963f-9869c4e68077",
+   "07": "0a10b5f5-afc0-400f-b340-21493c52b39c",
+   "08": "0ceefa07-6ffa-464d-80b7-b2866778356b",
+   "09": "0e11364a-f1c5-49b6-8f24-b5e3d8721c34",
+   "10": "3dfeeb04-c783-4c4f-a1cf-46798916332e",
+   "11": "d50ba852-b527-49d9-a0cd-ba5530a01354",
+   "12": "1693d78c-2db5-4975-8566-f441cf0b551e",
+   "13": "84972197-1af7-4d14-b5a4-be27afeb837d",
+   "14": "d13f0cf5-739c-4edc-b07e-f3da23cf1e8c",
+   "15": "9324c630-c950-4b6b-82a8-ef296dcfaf6b",
+   "16": "07bb0ee9-ea65-4acb-9009-9cd0059087fe",
+   "17": "8dbb4bef-fa1f-4062-9347-bd8cefba67d9",
+   "18": "70f10d61-89ed-42a8-bc21-ffe0c409a755",
+   "19": "6b01d62b-e2ad-4676-9c37-2cac530ec95c",
+   "20": "1c85dacd-2a8d-4375-bba0-814a9a40d6ea",
+   "21": "52dfc541-729b-4d4b-bd8e-b5940f662975",
+   "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
+   "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
+   "24": "e6a5820e-0e18-46bb-9e39-8ae916a472b4",
+   "25": "9c715e7d-6c14-498b-91f5-f30e169d7361",
+   "26": "619d0ef2-da07-481a-ba0e-08798ce3b156",
+   "27": "45436068-b2a4-4c39-a848-07647d42b344",
+   "28": "548e803d-3f73-422a-ba23-67572fbe830e",
+   "29": "4cecfe7b-46a0-46cc-bab0-26aaa7d47182",
+   "30": "1fd5da65-fcd1-484e-9282-1159f7178211",
+   "31": "86b8987f-2ef7-4c65-a698-8971a54d6ee9",
+   "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
+   "33": "4fadc364-6ea0-465e-84a7-52594885b882",
+   "34": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+   "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
+   "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
+   "37": "1981cdc4-55d5-4661-ae85-07f33f838232",
+   "38": "8918da8c-a59b-49fe-b15f-dd56230ee3ea",
+   "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
+   "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
+   "41": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+   "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
+   "43": "cd5bcaaa-70c8-41be-a282-96273dc6b345",
+   "44": "e7bf7036-c9d7-40aa-b5a6-ba3bcfe69cbb",
+   "46": "71d037a0-0829-457a-b761-48ffa5768dab",
+   "47": "e4b645c7-c266-4199-ad5b-bb5c73835540",
+   "48": "54ff3bc9-a6fb-4e6c-9625-954c2f1a3f64",
+   "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+  },
+  "rejected_in_qa": {
+   "1": {
+    "job": "67879c98-2fbc-4e9f-b754-bf1840c44076",
+    "reason": "extra pink lace dress (blue/colour belongs to Claura only)"
+   },
+   "23": {
+    "job": "6e86a80e-5329-464a-87aa-08ba12340de1",
+    "reason": "fallen dancer had black hair, could be mistaken for Claura"
+   },
+   "28": {
+    "job": "297e0076-cb13-45ba-a63f-9662d323a77c",
+    "reason": "another dancer in a blue dress"
+   },
+   "30": {
+    "job": "6bd0ba03-ab2c-47a4-87ad-c0b269a1585d",
+    "reason": "community in pink, mask did not match design"
+   },
+   "38": {
+    "job": "26ec7628-bdc5-4128-b969-3e9fb68b38a5",
+    "reason": "freckles, face drift, box-shaped masks"
+   },
+   "46": {
+    "job": "7d0ce9ac-51d5-4390-8779-b4a2ab12a51b",
+    "reason": "unmasked red-haired lead dancer in front of the fire"
+   }
+  },
+  "rejected_38_first_retry": "cde34984-23f0-4d20-b14a-2e1a3754f8a5 (face looked older, harder jaw)"
+ }
 }
