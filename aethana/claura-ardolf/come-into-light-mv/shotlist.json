@@ -6,13 +6,32 @@
   "approx_start": "0:00",
   "duration_s": 6,
   "shot": "macro",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "dew-covered meadow grass, the hem of a white linen dress brushes through frame, choir off-screen",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, macro shot: dew-covered meadow grass, the hem of a white linen dress brushes through frame, choir off-screen",
-  "video_prompt": "macro shot, dew-covered meadow grass, the hem of a white linen dress brushes through frame, choir off-screen. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro shot. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "macro. dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 2,
@@ -20,14 +39,33 @@
   "section": "intro",
   "approx_start": "0:06",
   "duration_s": 6,
-  "shot": "wide",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a long line of women in white linen dresses and flower crowns walks away through a misty pastel meadow toward a soft hill, seen from behind",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, wide shot: a long line of women in white linen dresses and flower crowns walks away through a misty pastel meadow toward a soft hill, seen from behind",
-  "video_prompt": "wide shot, a long line of women in white linen dresses and flower crowns walks away through a misty pastel meadow toward a soft hill, seen from behind. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "shot": "extreme wide",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "a single file of women in off-white linen and flower crowns walks along a misty ridge far away, tiny against a pale sky",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme wide shot. a single file of women in off-white linen and flower crowns walks along a misty ridge far away, tiny against a pale sky. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme wide. a single file of women in off-white linen and flower crowns walks along a misty ridge far away, tiny against a pale sky. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 3,
@@ -35,14 +73,38 @@
   "section": "intro",
   "approx_start": "0:12",
   "duration_s": 5,
-  "shot": "medium",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA stands alone at the edge of the meadow, arms held close to her body, watching the procession with a calm, distant gaze; Claura wears a long black long-sleeve dress with a sheer pastel-blue organza drape",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, medium shot: the woman stands alone at the edge of the meadow, arms held close to her body, watching the procession with a calm, distant gaze; she wears a long black long-sleeve dress with a sheer pastel-blue organza drape",
-  "video_prompt": "medium shot, the woman stands alone at the edge of the meadow, arms held close to her body, watching the procession with a calm, distant gaze; she wears a long black long-sleeve dress with a sheer pastel-blue organza drape. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "shot": "wide symmetrical",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA stands small in the lower third of a vast pastel meadow, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast pastel meadow, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands small in the lower third of a vast pastel meadow, arms close to her body, watching the far procession with a distant, guarded gaze; she wears a powder-blue linen dress, the only blue in the frame; long loose wavy jet-black hair. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 4,
@@ -51,28 +113,55 @@
   "approx_start": "0:18",
   "duration_s": 5,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA's face in the mist, composed and cool, eyes attentive, lips relaxed",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, close-up shot: the woman's face in the mist, composed and cool, eyes attentive, lips relaxed",
-  "video_prompt": "close-up shot, the woman's face in the mist, composed and cool, eyes attentive, lips relaxed. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s face in soft haze, composed and cool, eyes alert, lips relaxed; long loose wavy jet-black hair. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": "T1",
   "act": 1,
-  "section": "intro dip (song drops 0:23-0:25, verse enters ~0:25.4)",
+  "section": "title card",
   "approx_start": "0:23",
   "duration_s": 2,
-  "shot": "title card",
-  "claura_ref": "none",
-  "soul_id": null,
+  "shot": "black",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
   "image_model": "-",
   "video_model": "-",
-  "action": "After the first MV scene the screen cuts to black abruptly. The letters C L A U R A appear wide-spaced in the thin serif of the logo's '( STUDIOS )' line, off-white on black, then the MV continues.",
+  "references": [],
+  "action": "sudden cut to black; widely spaced letters C L A U R A appear in a thin serif; hard cut back",
   "image_prompt": "",
-  "video_prompt": "Edit/motion graphics, not generated. Hard cut to black, letters fade in with slight blur-to-sharp, hold, hard cut back into shot 5."
+  "video_prompt": ""
  },
  {
   "id": 5,
@@ -80,104 +169,262 @@
   "section": "verse 1 - tables dressed in white",
   "approx_start": "0:25",
   "duration_s": 7,
-  "shot": "wide symmetrical",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a very long table dressed in white cloth in the middle of the meadow, women in white laying small wild flowers along it",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, wide symmetrical shot: a very long table dressed in white cloth in the middle of the meadow, women in white laying small wild flowers along it",
-  "video_prompt": "wide symmetrical shot, a very long table dressed in white cloth in the middle of the meadow, women in white laying small wild flowers along it. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "shot": "wide",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears a powder-blue linen dress, the only blue in the frame. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 6,
   "act": 1,
   "section": "verse 1 - little flowers by my side",
-  "approx_start": "0:31",
+  "approx_start": "0:32",
   "duration_s": 5,
   "shot": "insert",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
   "action": "hands placing tiny white flowers beside an empty place setting on white linen",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, insert shot: hands placing tiny white flowers beside an empty place setting on white linen",
-  "video_prompt": "insert shot, hands placing tiny white flowers beside an empty place setting on white linen. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. hands placing tiny white flowers beside an empty place setting on white linen. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "insert. hands placing tiny white flowers beside an empty place setting on white linen. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 7,
   "act": 1,
   "section": "verse 1 - touched my shaking hand",
-  "approx_start": "0:36",
+  "approx_start": "0:37",
   "duration_s": 5,
   "shot": "extreme close-up",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a trembling woman's hand resting on white tablecloth, another woman's hand gently covers it",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, extreme close-up shot: a trembling woman's hand resting on white tablecloth, another woman's hand gently covers it",
-  "video_prompt": "extreme close-up shot, a trembling woman's hand resting on white tablecloth, another woman's hand gently covers it. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme close-up shot. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme close-up. a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 8,
   "act": 1,
   "section": "verse 1 - like she had always known me",
-  "approx_start": "0:41",
+  "approx_start": "0:42",
   "duration_s": 6,
   "shot": "medium two-shot",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "a young woman with a lush flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, medium two-shot shot: a young woman with a lush flower crown smiles warmly at <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> as if she has always known her, holding her hand at the table",
-  "video_prompt": "medium two-shot shot, a young woman with a lush flower crown smiles warmly at <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> as if she has always known her, holding her hand at the table. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA hesitant; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium two-shot shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she hesitant; she wears a powder-blue linen dress, the only blue in the frame. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium two-shot. a young woman in a flower crown smiles warmly at <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as if she has always known her, holding her hand at the table; she hesitant; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 9,
   "act": 1,
   "section": "verse 1 - carried winter long enough",
-  "approx_start": "0:47",
+  "approx_start": "0:48",
   "duration_s": 6,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA's face begins to soften for the first time: the corners of her lips lift slightly, her eyes glisten",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, close-up shot: the woman's face begins to soften for the first time: the corners of her lips lift slightly, her eyes glisten",
-  "video_prompt": "close-up shot, the woman's face begins to soften for the first time: the corners of her lips lift slightly, her eyes glisten. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; long loose wavy jet-black hair. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 10,
   "act": 1,
   "section": "verse 1 - the whole room cried with me",
-  "approx_start": "0:53",
+  "approx_start": "0:54",
   "duration_s": 7,
-  "shot": "wide",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA sits at the center of the long table crying quietly, and every woman at the table cries silently with her in perfect unison",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, wide shot: <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> sits at the center of the long table crying quietly, and every woman at the table cries silently with her in perfect unison",
-  "video_prompt": "wide shot, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> sits at the center of the long table crying quietly, and every woman at the table cries silently with her in perfect unison. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "shot": "wide symmetrical",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide symmetrical. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 11,
   "act": 1,
   "section": "pre - breathe in / breathe out",
-  "approx_start": "1:00",
-  "duration_s": 6,
+  "approx_start": "1:01",
+  "duration_s": 5,
   "shot": "medium",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
   "action": "rows of women in white with closed eyes breathe in unison, chests rising and falling together",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, medium shot: rows of women in white with closed eyes breathe in unison, chests rising and falling together",
-  "video_prompt": "medium shot, rows of women in white with closed eyes breathe in unison, chests rising and falling together. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. rows of women in white with closed eyes breathe in unison, chests rising and falling together. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium. rows of women in white with closed eyes breathe in unison, chests rising and falling together. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 12,
@@ -186,13 +433,37 @@
   "approx_start": "1:06",
   "duration_s": 5,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA closes her eyes and breathes, discovering that her breath falls into the same rhythm as everyone around her",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, close-up shot: the woman closes her eyes and breathes, discovering that her breath falls into the same rhythm as everyone around her",
-  "video_prompt": "close-up shot, the woman closes her eyes and breathes, discovering that her breath falls into the same rhythm as everyone around her. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; long loose wavy jet-black hair. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 13,
@@ -201,13 +472,37 @@
   "approx_start": "1:11",
   "duration_s": 4,
   "shot": "macro insert",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a tiny white flower bud slowly opening by itself in long wavy jet-black hair",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, macro insert shot: a tiny white flower bud slowly opening by itself in long wavy jet-black hair",
-  "video_prompt": "macro insert shot, a tiny white flower bud slowly opening by itself in long wavy jet-black hair. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. macro insert shot. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "macro insert. a single tiny white flower bud slowly opening by itself in <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s long jet-black hair; nobody placed it. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 14,
@@ -216,13 +511,37 @@
   "approx_start": "1:15",
   "duration_s": 7,
   "shot": "wide low angle",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "women in white hold hands and turn in a slow, gentle circle dance in the pastel meadow; they draw CLAURA into the circle",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, wide low angle shot: women in white hold hands and turn in a slow, gentle circle dance in the pastel meadow; they draw <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> into the circle",
-  "video_prompt": "wide low angle shot, women in white hold hands and turn in a slow, gentle circle dance in the pastel meadow; they draw <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> into the circle. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide low angle shot. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide low angle. women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) in; she dances off-rhythm, her own way, apart from their steps; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 15,
@@ -231,13 +550,37 @@
   "approx_start": "1:22",
   "duration_s": 5,
   "shot": "medium",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA laughs for the first time, head tilted to the side, spinning hand in hand with the women",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, medium shot: <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> laughs for the first time, head tilted to the side, spinning hand in hand with the women",
-  "video_prompt": "medium shot, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> laughs for the first time, head tilted to the side, spinning hand in hand with the women. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; long loose wavy jet-black hair. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 16,
@@ -246,13 +589,37 @@
   "approx_start": "1:27",
   "duration_s": 6,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
   "action": "unseen hands lay a sheer lace veil embroidered with small flowers over CLAURA's eyes; her lips part softly",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, close-up shot: unseen hands lay a sheer lace veil embroidered with small flowers over the woman's eyes; her lips part softly",
-  "video_prompt": "close-up shot, unseen hands lay a sheer lace veil embroidered with small flowers over the woman's eyes; her lips part softly. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. unseen hands lay a sheer lace veil embroidered with small flowers over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes; her lips part softly. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. unseen hands lay a sheer lace veil embroidered with small flowers over <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s eyes; her lips part softly. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 17,
@@ -261,13 +628,32 @@
   "approx_start": "1:33",
   "duration_s": 7,
   "shot": "overhead",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "top-down view of dancers in white holding hands in rings around a single woman in the center, their bodies forming the petals of a flower on the grass",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, overhead shot: top-down view of dancers in white holding hands in rings around a single woman in the center, their bodies forming the petals of a flower on the grass",
-  "video_prompt": "overhead shot, top-down view of dancers in white holding hands in rings around a single woman in the center, their bodies forming the petals of a flower on the grass. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. overhead shot. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "overhead. top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 18,
@@ -276,13 +662,37 @@
   "approx_start": "1:40",
   "duration_s": 8,
   "shot": "medium slow motion",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA dances with a floral lace veil over her eyes, the others move in sync around her, pastel blur",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones, medium slow motion shot: <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> dances with a floral lace veil over her eyes, the others move in sync around her, pastel blur",
-  "video_prompt": "medium slow motion shot, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> dances with a floral lace veil over her eyes, the others move in sync around her, pastel blur. Subtle camera movement, hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+    "role": "image_references",
+    "why": "act 1 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+    "role": "image_references",
+    "why": "moodboard 13"
+   },
+   {
+    "value": "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    "role": "image_references",
+    "why": "moodboard 02"
+   }
+  ],
+  "action": "CLAURA dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium slow motion shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. Light and grade: bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium slow motion. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears a powder-blue linen dress, the only blue in the frame. Natural, deliberate camera movement, bright hazy pastel morning under a sun that never sets, overexposed creamy whites, soft halation, palette of linen white, honey, meadow green and faint rose. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 19,
@@ -291,13 +701,37 @@
   "approx_start": "1:48",
   "duration_s": 6,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "women braid wild flowers into CLAURA's hair; a thin pastel-blue ribbon is still woven into her temple braid; Claura wears a hand-embroidered off-white linen dress",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, close-up shot: women braid wild flowers into the woman's hair; a thin pastel-blue ribbon is still woven into her temple braid; she wears a hand-embroidered off-white linen dress",
-  "video_prompt": "close-up shot, women braid wild flowers into the woman's hair; a thin pastel-blue ribbon is still woven into her temple braid; she wears a hand-embroidered off-white linen dress. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "women gently comb CLAURA's hair and find small white flowers already growing in it; they smile as if this is normal; FLOWERS; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. women gently comb <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s hair and find small white flowers already growing in it; they smile as if this is normal; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves; she wears the same linen dress, its blue noticeably paler and washed out. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. women gently comb <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s hair and find small white flowers already growing in it; they smile as if this is normal; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves; she wears the same linen dress, its blue noticeably paler and washed out. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 20,
@@ -306,13 +740,32 @@
   "approx_start": "1:54",
   "duration_s": 5,
   "shot": "insert",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "golden honey dripping slowly from a honeycomb on a white table, bees, warm haze",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, insert shot: golden honey dripping slowly from a honeycomb on a white table, bees, warm haze",
-  "video_prompt": "insert shot, golden honey dripping slowly from a honeycomb on a white table, bees, warm haze. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "golden honey dripping slowly from a honeycomb onto a white table, bees, warm haze",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. insert shot. golden honey dripping slowly from a honeycomb onto a white table, bees, warm haze. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "insert. golden honey dripping slowly from a honeycomb onto a white table, bees, warm haze. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 21,
@@ -321,13 +774,42 @@
   "approx_start": "2:00",
   "duration_s": 6,
   "shot": "wide",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a folk circle dance where everyone moves in perfect step; CLAURA is half a beat behind, watching their feet",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, wide shot: a folk circle dance where everyone moves in perfect step; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> is half a beat behind, watching their feet",
-  "video_prompt": "wide shot, a folk circle dance where everyone moves in perfect step; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> is half a beat behind, watching their feet. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "a folk circle dance in a birch clearing where everyone moves in perfect step; CLAURA is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a folk circle dance in a birch clearing where everyone moves in perfect step; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears the same linen dress, its blue noticeably paler and washed out. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. a folk circle dance in a birch clearing where everyone moves in perfect step; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears the same linen dress, its blue noticeably paler and washed out. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 22,
@@ -336,13 +818,32 @@
   "approx_start": "2:06",
   "duration_s": 5,
   "shot": "low extreme close-up",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
   "action": "many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, low extreme close-up shot: many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up",
-  "video_prompt": "low extreme close-up shot, many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. low extreme close-up shot. many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "low extreme close-up. many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 23,
@@ -351,13 +852,32 @@
   "approx_start": "2:11",
   "duration_s": 6,
   "shot": "medium",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
   "action": "a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, medium shot: a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent",
-  "video_prompt": "medium shot, a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium shot. a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium. a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 24,
@@ -366,13 +886,37 @@
   "approx_start": "2:17",
   "duration_s": 5,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA is startled: her eyes widen, lips part, and she flinches as if she felt the fall in her own body",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, close-up shot: the woman is startled: her eyes widen, lips part, and she flinches as if she felt the fall in her own body",
-  "video_prompt": "close-up shot, the woman is startled: her eyes widen, lips part, and she flinches as if she felt the fall in her own body. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "CLAURA flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 25,
@@ -381,13 +925,37 @@
   "approx_start": "2:22",
   "duration_s": 6,
   "shot": "wide",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "the whole circle opens their mouths in one collective scream that looks like singing; CLAURA joins a moment late",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, wide shot: the whole circle opens their mouths in one collective scream that looks like singing; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> joins a moment late",
-  "video_prompt": "wide shot, the whole circle opens their mouths in one collective scream that looks like singing; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> joins a moment late. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "the whole circle opens their mouths in one collective scream that looks like singing; CLAURA joins a moment late; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. the whole circle opens their mouths in one collective scream that looks like singing; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) joins a moment late; she wears the same linen dress, its blue noticeably paler and washed out. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. the whole circle opens their mouths in one collective scream that looks like singing; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) joins a moment late; she wears the same linen dress, its blue noticeably paler and washed out. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 26,
@@ -396,13 +964,37 @@
   "approx_start": "2:28",
   "duration_s": 6,
   "shot": "medium tracking",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a line of women in white light torches one from another, the flame passing down the line",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, medium tracking shot: a line of women in white light torches one from another, the flame passing down the line",
-  "video_prompt": "medium tracking shot, a line of women in white light torches one from another, the flame passing down the line. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium tracking shot. a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium tracking. a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt. Masks shown are identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 27,
@@ -411,13 +1003,37 @@
   "approx_start": "2:34",
   "duration_s": 6,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA breathing with eyes closed in perfect rhythm, her flower crown visibly fuller than before; Claura wears a hand-embroidered off-white linen dress",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, close-up shot: the woman breathing with eyes closed in perfect rhythm, her flower crown visibly fuller than before; she wears a hand-embroidered off-white linen dress",
-  "video_prompt": "close-up shot, the woman breathing with eyes closed in perfect rhythm, her flower crown visibly fuller than before; she wears a hand-embroidered off-white linen dress. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "CLAURA breathing with eyes closed in perfect rhythm with the others; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) breathing with eyes closed in perfect rhythm with the others; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) breathing with eyes closed in perfect rhythm with the others; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 28,
@@ -426,13 +1042,37 @@
   "approx_start": "2:40",
   "duration_s": 8,
   "shot": "wide",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a large circle dance on bare grass around a low flat stone covered in petals; every dancer breathes and steps as one; CLAURA is fully in step now, smiling",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, warm honey-gold afternoon light, low sun, gentle haze, wide shot: a large circle dance on bare grass around a low flat stone covered in petals; every dancer breathes and steps as one; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> is fully in step now, smiling",
-  "video_prompt": "wide shot, a large circle dance on bare grass around a low flat stone covered in petals; every dancer breathes and steps as one; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> is fully in step now, smiling. Subtle camera movement, warm honey-gold afternoon light, low sun, gentle haze."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+    "role": "image_references",
+    "why": "act 2 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   },
+   {
+    "value": "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    "role": "image_references",
+    "why": "moodboard 10"
+   }
+  ],
+  "action": "a large circle dance in the birch clearing, every dancer breathes and steps as one; CLAURA is almost in step now, smiling; she wears DRESS; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. a large circle dance in the birch clearing, every dancer breathes and steps as one; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is almost in step now, smiling; she wears the same linen dress, its blue noticeably paler and washed out; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Light and grade: warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. a large circle dance in the birch clearing, every dancer breathes and steps as one; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is almost in step now, smiling; she wears the same linen dress, its blue noticeably paler and washed out; long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves. Natural, deliberate camera movement, warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 29,
@@ -441,13 +1081,37 @@
   "approx_start": "2:52",
   "duration_s": 6,
   "shot": "overhead",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
   "action": "concentric rings of dancers in white slowly tighten around CLAURA standing in the center",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, overhead shot: concentric rings of dancers in white slowly tighten around <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> standing in the center",
-  "video_prompt": "overhead shot, concentric rings of dancers in white slowly tighten around <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> standing in the center. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. overhead shot. concentric rings of dancers in white slowly tighten around <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) standing in the center. Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "overhead. concentric rings of dancers in white slowly tighten around <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) standing in the center. Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 30,
@@ -456,13 +1120,37 @@
   "approx_start": "2:58",
   "duration_s": 5,
   "shot": "medium from behind",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, medium from behind shot: <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle",
-  "video_prompt": "medium from behind shot, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "CLAURA half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium from behind shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium from behind. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 31,
@@ -471,13 +1159,37 @@
   "approx_start": "3:12",
   "duration_s": 7,
   "shot": "close-up",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "many hands hold CLAURA's arms, shoulders and hair, tender at first, then too many hands",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, close-up shot: many hands hold <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>'s arms, shoulders and hair, tender at first, then too many hands",
-  "video_prompt": "close-up shot, many hands hold <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>'s arms, shoulders and hair, tender at first, then too many hands. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "many hands hold CLAURA's arms, shoulders and hair, tender at first, then too many hands; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. many hands hold <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s arms, shoulders and hair, tender at first, then too many hands; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. many hands hold <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s arms, shoulders and hair, tender at first, then too many hands; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 32,
@@ -486,13 +1198,32 @@
   "approx_start": "3:21",
   "duration_s": 5,
   "shot": "extreme close-up insert",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "fingers pressing firmly into a linen sleeve, the fabric creasing under the grip",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, extreme close-up insert shot: fingers pressing firmly into a linen sleeve, the fabric creasing under the grip",
-  "video_prompt": "extreme close-up insert shot, fingers pressing firmly into a linen sleeve, the fabric creasing under the grip. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "fingers pressing firmly into a faint-blue linen sleeve, the fabric creasing under the grip",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme close-up insert shot. fingers pressing firmly into a faint-blue linen sleeve, the fabric creasing under the grip. Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme close-up insert. fingers pressing firmly into a faint-blue linen sleeve, the fabric creasing under the grip. Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 33,
@@ -501,13 +1232,42 @@
   "approx_start": "3:27",
   "duration_s": 7,
   "shot": "wide static",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "dancers in white close in until CLAURA disappears behind a wall of white backs and flower crowns",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, wide static shot: dancers in white close in until <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> disappears behind a wall of white backs and flower crowns",
-  "video_prompt": "wide static shot, dancers in white close in until <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> disappears behind a wall of white backs and flower crowns. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "one by one the dancers lift their masks and put them on, closing in until CLAURA disappears behind a wall of white backs and masked faces; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide static shot. one by one the dancers lift their masks and put them on, closing in until <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) disappears behind a wall of white backs and masked faces; she wears the same linen dress, now an almost-white very faint blue. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide static. one by one the dancers lift their masks and put them on, closing in until <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) disappears behind a wall of white backs and masked faces; she wears the same linen dress, now an almost-white very faint blue. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 34,
@@ -515,14 +1275,43 @@
   "section": "long silence",
   "approx_start": "3:36",
   "duration_s": 6,
-  "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "complete stillness; CLAURA's face, expressionless, holding the silence",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, close-up shot: complete stillness; the woman's face, expressionless, holding the silence",
-  "video_prompt": "close-up shot, complete stillness; the woman's face, expressionless, holding the silence. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "shot": "wide symmetrical",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "total stillness: dozens of masked figures in a ring all turn their heads to stare straight into the camera at the same instant; CLAURA stands in the center with her back to us, the only one looking at them; smoke and embers hang motionless",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide symmetrical shot. total stillness: dozens of masked figures in a ring all turn their heads to stare straight into the camera at the same instant; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands in the center with her back to us, the only one looking at them; smoke and embers hang motionless. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide symmetrical. total stillness: dozens of masked figures in a ring all turn their heads to stare straight into the camera at the same instant; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands in the center with her back to us, the only one looking at them; smoke and embers hang motionless. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 35,
@@ -531,13 +1320,37 @@
   "approx_start": "3:40",
   "duration_s": 4,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and unsettling at once",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, golden low sun that never sets, long shadows, warm amber light, close-up shot: the woman smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and unsettling at once",
-  "video_prompt": "close-up shot, the woman smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and unsettling at once. Subtle camera movement, golden low sun that never sets, long shadows, warm amber light."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+    "role": "image_references",
+    "why": "act 3 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "2a76b36f-35c2-4f26-add3-dcc64f8d34b3",
+    "role": "image_references",
+    "why": "moodboard 09"
+   },
+   {
+    "value": "4adfc812-d087-4593-937f-a5937e23b387",
+    "role": "image_references",
+    "why": "moodboard 11"
+   }
+  ],
+  "action": "CLAURA smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and deeply unsettling; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and deeply unsettling; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Light and grade: endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and deeply unsettling; long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves. Natural, deliberate camera movement, endless golden evening turning into a cold blue white night that never fully darkens, amber and pale blue. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 36,
@@ -545,14 +1358,38 @@
   "section": "COME INTO THE LIGHT",
   "approx_start": "3:42",
   "duration_s": 5,
-  "shot": "wide",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "a huge bonfire erupts in the meadow, sparks rising into the deep blue midnight-sun sky, silhouettes of dancers around it",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, wide shot: a huge bonfire erupts in the meadow, sparks rising into the deep blue midnight-sun sky, silhouettes of dancers around it",
-  "video_prompt": "wide shot, a huge bonfire erupts in the meadow, sparks rising into the deep blue midnight-sun sky, silhouettes of dancers around it. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "shot": "extreme wide",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "a huge bonfire erupts in the clearing, sparks rising into the sky, silhouettes of masked dancers around it",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme wide shot. a huge bonfire erupts in the clearing, sparks rising into the sky, silhouettes of masked dancers around it. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme wide. a huge bonfire erupts in the clearing, sparks rising into the sky, silhouettes of masked dancers around it. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 37,
@@ -561,13 +1398,42 @@
   "approx_start": "3:47",
   "duration_s": 6,
   "shot": "medium handheld",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "frenzied ecstatic dance around the fire, hair flying, flower crowns, white dresses lit orange; CLAURA among them",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, medium handheld shot: frenzied ecstatic dance around the fire, hair flying, flower crowns, white dresses lit orange; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> among them",
-  "video_prompt": "medium handheld shot, frenzied ecstatic dance around the fire, hair flying, flower crowns, white dresses lit orange; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> among them. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "frenzied ecstatic dance around the fire, every dancer masked, hair flying, white dresses lit orange; CLAURA among them, unmasked, dancing in perfect unison with them for the first time; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium handheld shot. frenzied ecstatic dance around the fire, every dancer masked, hair flying, white dresses lit orange; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) among them, unmasked, dancing in perfect unison with them for the first time; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium handheld. frenzied ecstatic dance around the fire, every dancer masked, hair flying, white dresses lit orange; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) among them, unmasked, dancing in perfect unison with them for the first time; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 38,
@@ -576,13 +1442,42 @@
   "approx_start": "3:53",
   "duration_s": 5,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA dancing wildly, firelight on her face, flowers grown thick in her hair, eyes half closed in ecstasy; Claura wears a hand-embroidered off-white linen dress",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, close-up shot: the woman dancing wildly, firelight on her face, flowers grown thick in her hair, eyes half closed in ecstasy; she wears a hand-embroidered off-white linen dress",
-  "video_prompt": "close-up shot, the woman dancing wildly, firelight on her face, flowers grown thick in her hair, eyes half closed in ecstasy; she wears a hand-embroidered off-white linen dress. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "CLAURA dancing, firelight on her face, eyes half closed, the flowers in her hair beginning to tangle together by themselves into a living crown; masked faces blur behind her; FLOWERS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dancing, firelight on her face, eyes half closed, the flowers in her hair beginning to tangle together by themselves into a living crown; masked faces blur behind her; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) dancing, firelight on her face, eyes half closed, the flowers in her hair beginning to tangle together by themselves into a living crown; masked faces blur behind her; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 39,
@@ -591,13 +1486,37 @@
   "approx_start": "3:58",
   "duration_s": 6,
   "shot": "extreme close-up montage",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "many mouths singing the same word in unison, faces lit by fire, all with the same expression",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, extreme close-up montage shot: many mouths singing the same word in unison, faces lit by fire, all with the same expression",
-  "video_prompt": "extreme close-up montage shot, many mouths singing the same word in unison, faces lit by fire, all with the same expression. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "rapid details of identical mouthless masks in firelight, eye holes catching the flames",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme close-up montage shot. rapid details of identical mouthless masks in firelight, eye holes catching the flames. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme close-up montage. rapid details of identical mouthless masks in firelight, eye holes catching the flames. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 40,
@@ -606,13 +1525,37 @@
   "approx_start": "4:04",
   "duration_s": 6,
   "shot": "overhead",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "dancers spiral around the bonfire like a vortex of white and orange",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, overhead shot: dancers spiral around the bonfire like a vortex of white and orange",
-  "video_prompt": "overhead shot, dancers spiral around the bonfire like a vortex of white and orange. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "masked dancers spiral around the bonfire like a vortex of white and orange",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. overhead shot. masked dancers spiral around the bonfire like a vortex of white and orange. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "overhead. masked dancers spiral around the bonfire like a vortex of white and orange. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 41,
@@ -620,14 +1563,43 @@
   "section": "cry when we cry",
   "approx_start": "4:10",
   "duration_s": 5,
-  "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "CLAURA laughing and crying at once, tears on her cheeks glowing orange in the firelight",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, close-up shot: the woman laughing and crying at once, tears on her cheeks glowing orange in the firelight",
-  "video_prompt": "close-up shot, the woman laughing and crying at once, tears on her cheeks glowing orange in the firelight. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "shot": "medium close-up",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": true,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "CLAURA stands still inside the spinning masked crowd, the only unmasked face, tears running, eyes wide with terror and pull at once; FLOWERS; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. medium close-up shot. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands still inside the spinning masked crowd, the only unmasked face, tears running, eyes wide with terror and pull at once; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "medium close-up. <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) stands still inside the spinning masked crowd, the only unmasked face, tears running, eyes wide with terror and pull at once; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 42,
@@ -636,13 +1608,32 @@
   "approx_start": "4:15",
   "duration_s": 6,
   "shot": "low angle",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
   "action": "bare feet stamping the ground around the fire, embers and trampled flowers",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, low angle shot: bare feet stamping the ground around the fire, embers and trampled flowers",
-  "video_prompt": "low angle shot, bare feet stamping the ground around the fire, embers and trampled flowers. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. low angle shot. bare feet stamping the ground around the fire, embers and trampled flowers. Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "low angle. bare feet stamping the ground around the fire, embers and trampled flowers. Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 43,
@@ -651,43 +1642,86 @@
   "approx_start": "4:21",
   "duration_s": 6,
   "shot": "wide",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "every dancer turns toward the camera at the same instant with the same smile; CLAURA among them",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, wide shot: every dancer turns toward the camera at the same instant with the same smile; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> among them",
-  "video_prompt": "wide shot, every dancer turns toward the camera at the same instant with the same smile; <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> among them. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "every masked dancer turns toward the camera at once; mouthless masks; in the middle CLAURA is the only one who can smile, and she does, tears still on her face",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. every masked dancer turns toward the camera at once; mouthless masks; in the middle <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is the only one who can smile, and she does, tears still on her face. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. every masked dancer turns toward the camera at once; mouthless masks; in the middle <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) is the only one who can smile, and she does, tears still on her face. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 44,
   "act": 4,
-  "section": "chant",
+  "section": "chant (one continuous take)",
   "approx_start": "4:27",
-  "duration_s": 8,
-  "shot": "handheld montage",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "chaos: sparks, torn veils and loose petals catching firelight, CLAURA spinning at the center, speed ramps",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, handheld montage shot: chaos: sparks, torn veils and loose petals catching firelight, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> spinning at the center, speed ramps",
-  "video_prompt": "handheld montage shot, chaos: sparks, torn veils and loose petals catching firelight, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>> spinning at the center, speed ramps. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
- },
- {
-  "id": 45,
-  "act": 4,
-  "section": "chant",
-  "approx_start": "4:35",
-  "duration_s": 7,
-  "shot": "medium",
-  "claura_ref": "element",
-  "soul_id": null,
-  "image_model": "nano_banana_pro / cinematic_studio_2_5 with element -> keyframe",
-  "video_model": "kling3_0",
-  "action": "CLAURA's spinning slows; her flower crown has grown over her brow; the older women's crowns cover their whole faces",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, medium shot: <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>'s spinning slows; her flower crown has grown over her brow; the older women's crowns cover their whole faces",
-  "video_prompt": "medium shot, <<<5f95a426-c404-4739-89e7-a0c86a4b588b>>>'s spinning slows; her flower crown has grown over her brow; the older women's crowns cover their whole faces. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "duration_s": 15,
+  "shot": "handheld 360 orbit",
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "one continuous handheld take circling CLAURA as masks, fire, sparks and petals swirl around her; the flowers in her hair have grown into a full uneven living crown, stems and fine roots threading through her hair, placed by no one; FLOWERS; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. handheld 360 orbit shot. one continuous handheld take circling <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as masks, fire, sparks and petals swirl around her; the flowers in her hair have grown into a full uneven living crown, stems and fine roots threading through her hair, placed by no one; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "handheld 360 orbit. one continuous handheld take circling <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) as masks, fire, sparks and petals swirl around her; the flowers in her hair have grown into a full uneven living crown, stems and fine roots threading through her hair, placed by no one; long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own; she wears the same linen dress, bleached nearly white, soot on the hem. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 46,
@@ -696,13 +1730,37 @@
   "approx_start": "4:42",
   "duration_s": 6,
   "shot": "wide",
-  "claura_ref": "none",
-  "soul_id": null,
-  "image_model": "cinematic_studio_2_5 -> keyframe",
-  "video_model": "kling3_0",
-  "action": "the fire roars and the dance reaches its peak, then everything freezes",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur, wide shot: the fire roars and the dance reaches its peak, then everything freezes",
-  "video_prompt": "wide shot, the fire roars and the dance reaches its peak, then everything freezes. Subtle camera movement, midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur."
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "kling3_0 (start_image = approved keyframe)",
+  "references": [
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+    "role": "image_references",
+    "why": "act 4 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "c96a6b20-bc7c-4db6-813f-a6399f0266ad",
+    "role": "image_references",
+    "why": "moodboard 06"
+   },
+   {
+    "value": "12ad45f2-0c23-4ade-9c4a-f570a17b4799",
+    "role": "image_references",
+    "why": "moodboard 03"
+   }
+  ],
+  "action": "the fire roars and the masked dance reaches its peak, then everything freezes",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. wide shot. the fire roars and the masked dance reaches its peak, then everything freezes. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "wide. the fire roars and the masked dance reaches its peak, then everything freezes. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying embers and ash, heavy halation around flames. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 47,
@@ -711,13 +1769,32 @@
   "approx_start": "4:48",
   "duration_s": 6,
   "shot": "close-up",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "everything has stopped; CLAURA alone in frame, petals drifting, the noise gone, a quiet questioning look",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, intimate darkness, last orange glow of fire, extreme shallow depth of field, close-up shot: everything has stopped; the woman alone in frame, petals drifting, the noise gone, a quiet questioning look",
-  "video_prompt": "close-up shot, everything has stopped; the woman alone in frame, petals drifting, the noise gone, a quiet questioning look. Subtle camera movement, intimate darkness, last orange glow of fire, extreme shallow depth of field."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": false,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",
+    "role": "image_references",
+    "why": "act 5 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    "role": "image_references",
+    "why": "moodboard 08"
+   }
+  ],
+  "action": "everything has stopped; CLAURA alone at dawn, smoke drifting, the crown of flowers wilting, a small woven mask in her hands; she looks down at it; she wears DRESS",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. close-up shot. everything has stopped; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) alone at dawn, smoke drifting, the crown of flowers wilting, a small woven mask in her hands; she looks down at it; she wears the same linen dress, fully white. Light and grade: cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "close-up. everything has stopped; <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) alone at dawn, smoke drifting, the crown of flowers wilting, a small woven mask in her hands; she looks down at it; she wears the same linen dress, fully white. Natural, deliberate camera movement, cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 48,
@@ -726,13 +1803,37 @@
   "approx_start": "4:54",
   "duration_s": 8,
   "shot": "slow push-in",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "slow push-in from CLAURA's face to her eyes; the fire reflects in her sky-blue irises",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, intimate darkness, last orange glow of fire, extreme shallow depth of field, slow push-in shot: slow push-in from the woman's face to her eyes; the fire reflects in her sky-blue irises",
-  "video_prompt": "slow push-in shot, slow push-in from the woman's face to her eyes; the fire reflects in her sky-blue irises. Subtle camera movement, intimate darkness, last orange glow of fire, extreme shallow depth of field."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": false,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",
+    "role": "image_references",
+    "why": "act 5 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    "role": "image_references",
+    "why": "moodboard 08"
+   }
+  ],
+  "action": "slow push-in as CLAURA lifts the mask and puts it on herself; her real eyes appear in the eye holes",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. slow push-in shot. slow push-in as <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) lifts the mask and puts it on herself; her real eyes appear in the eye holes. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "slow push-in. slow push-in as <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring) lifts the mask and puts it on herself; her real eyes appear in the eye holes. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 49,
@@ -741,13 +1842,37 @@
   "approx_start": "5:02",
   "duration_s": 7,
   "shot": "extreme macro",
-  "claura_ref": "soul",
-  "soul_id": "c115df51-3964-4218-b1f6-c8cca274d06c",
-  "image_model": "soul_2 (soul_id) -> keyframe",
-  "video_model": "seedance_2_0",
-  "action": "extreme macro of CLAURA's eye: sky-blue iris with a thin near-black limbal ring and lighter radial texture; the fire reflection slowly fades, the gaze steadies into calm surrender and turns to look straight into the lens",
-  "image_prompt": "Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, intimate darkness, last orange glow of fire, extreme shallow depth of field, extreme macro shot: extreme macro of the woman's eye: sky-blue iris with a thin near-black limbal ring and lighter radial texture; the fire reflection slowly fades, the gaze steadies into calm surrender and turns to look straight into the lens",
-  "video_prompt": "extreme macro shot, extreme macro of the woman's eye: sky-blue iris with a thin near-black limbal ring and lighter radial texture; the fire reflection slowly fades, the gaze steadies into calm surrender and turns to look straight into the lens. Subtle camera movement, intimate darkness, last orange glow of fire, extreme shallow depth of field."
+  "claura_in_shot": true,
+  "element_id": "10a096d9-d21f-4502-be7e-36c68ace4297",
+  "mask": true,
+  "hero_shot": true,
+  "image_model": "nano_banana_pro (21:9) -> keyframe, approve before video",
+  "video_model": "seedance_2_0 (start_image = approved keyframe, element)",
+  "references": [
+   {
+    "value": "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "role": "image_references",
+    "why": "face"
+   },
+   {
+    "value": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "role": "image_references",
+    "why": "mask design"
+   },
+   {
+    "value": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",
+    "role": "image_references",
+    "why": "act 5 hero frame (look, costume, grade)"
+   },
+   {
+    "value": "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    "role": "image_references",
+    "why": "moodboard 08"
+   }
+  ],
+  "action": "extreme close-up through the mask's eye holes: CLAURA's sky-blue eyes, upper lids heavy and half lowered, lower lids red-rimmed and brimming, an unfocused gaze into the lens, a tear running from the inner corner; deep disappointment turning into surrender; one tiny white flower grows from the straw at the temple",
+  "image_prompt": "Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, folk-horror pastoral music video. extreme macro shot. extreme close-up through the mask's eye holes: <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s sky-blue eyes, upper lids heavy and half lowered, lower lids red-rimmed and brimming, an unfocused gaze into the lens, a tear running from the inner corner; deep disappointment turning into surrender; one tiny white flower grows from the straw at the temple. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Light and grade: cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Use the non-face references only for mood, light, costume and texture. Other women have their own different faces. No text. Real photograph, not illustration.",
+  "video_prompt": "extreme macro. extreme close-up through the mask's eye holes: <<<10a096d9-d21f-4502-be7e-36c68ace4297>>> (the woman from the face reference: same exact face, clear porcelain skin with no freckles, sky-blue eyes with a dark limbal ring)'s sky-blue eyes, upper lids heavy and half lowered, lower lids red-rimmed and brimming, an unfocused gaze into the lens, a tear running from the inner corner; deep disappointment turning into surrender; one tiny white flower grows from the straw at the temple. The community wears identical handmade masks of smooth woven linen with a braided straw crown, mouthless, two almond eye holes, crudely shaped like a young woman's face (as in the mask reference). Natural, deliberate camera movement, cold grey-white dawn after the fire, desaturated pastel, last embers, smoke. Keep her face identical to the start frame. No lip-sync."
  },
  {
   "id": 50,
@@ -756,42 +1881,51 @@
   "approx_start": "5:09",
   "duration_s": 3,
   "shot": "black",
-  "claura_ref": "none",
-  "soul_id": null,
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
   "image_model": "-",
   "video_model": "-",
+  "references": [],
   "action": "cut to black",
   "image_prompt": "",
   "video_prompt": ""
  },
  {
   "id": "E1",
-  "act": 6,
-  "section": "outro (after the song, ~5:12)",
+  "act": 5,
+  "section": "logo outro",
   "approx_start": "5:12",
-  "duration_s": 5,
-  "shot": "logo",
-  "claura_ref": "none",
-  "soul_id": null,
+  "duration_s": 6,
+  "shot": "black",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
   "image_model": "-",
   "video_model": "-",
-  "action": "AETHANA logo reveal on black: the wordmark appears from the last ember glow; the long tail of the 'h' draws last.",
+  "references": [],
+  "action": "from black, a last ember glow draws the AETHANA logo; the long tail of the h is drawn last",
   "image_prompt": "",
-  "video_prompt": "Motion graphics with the official logo files (brand/logos). Off-white logo on black, ember-glow reveal."
+  "video_prompt": ""
  },
  {
   "id": "E2",
-  "act": 6,
-  "section": "outro",
-  "approx_start": "5:17",
-  "duration_s": 4,
-  "shot": "end card",
-  "claura_ref": "none",
-  "soul_id": null,
+  "act": 5,
+  "section": "logo outro",
+  "approx_start": "5:18",
+  "duration_s": 3,
+  "shot": "black",
+  "claura_in_shot": false,
+  "element_id": null,
+  "mask": false,
+  "hero_shot": false,
   "image_model": "-",
   "video_model": "-",
-  "action": "Under the logo: '( CLAURA )' wide-spaced, then 'I / VI'. Continuation feel: a single faint sound from the next world (TBD) or a one-frame flash of the next member's world before black.",
+  "references": [],
+  "action": "under the logo: ( CLAURA ) and I / VI",
   "image_prompt": "",
-  "video_prompt": "Motion graphics. Lockup mirrors the '( STUDIOS )' line of the full logo."
+  "video_prompt": ""
  }
 ]

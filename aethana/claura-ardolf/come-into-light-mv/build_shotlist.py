@@ -1,77 +1,176 @@
-import json,sys
-SOUL="c115df51-3964-4218-b1f6-c8cca274d06c"; EL="5f95a426-c404-4739-89e7-a0c86a4b588b"
-STY={1:"hazy pastel dawn meadow, soft mist, overexposed whites, pale pink and pastel blue tones",
-     2:"warm honey-gold afternoon light, low sun, gentle haze",
-     3:"golden low sun that never sets, long shadows, warm amber light",
-     4:"midnight twilight with a deep blue sky that never fully darkens, huge bonfire, orange and ember-red light, flying sparks, motion blur",
-     5:"intimate darkness, last orange glow of fire, extreme shallow depth of field"}
-BASE="Cinematic 35mm film still, folk-horror pastoral music video, soft halation, natural film grain, "
-C_ARR="Claura wears a long black long-sleeve dress with a sheer pastel-blue organza drape"
-C_WHITE="Claura wears a hand-embroidered off-white linen dress"
-shots=[
-# id, act, section, approx_start, dur, shot, ref, action
-(1,1,"intro","0:00",6,"macro","none","dew-covered meadow grass, the hem of a white linen dress brushes through frame, choir off-screen"),
-(2,1,"intro","0:06",6,"wide","none","a long line of women in white linen dresses and flower crowns walks away through a misty pastel meadow toward a soft hill, seen from behind"),
-(3,1,"intro","0:12",5,"medium","soul","CLAURA stands alone at the edge of the meadow, arms held close to her body, watching the procession with a calm, distant gaze; "+C_ARR),
-(4,1,"intro","0:18",5,"close-up","soul","CLAURA's face in the mist, composed and cool, eyes attentive, lips relaxed"),
-(5,1,"verse 1 - tables dressed in white","0:24",7,"wide symmetrical","none","a very long table dressed in white cloth in the middle of the meadow, women in white laying small wild flowers along it"),
-(6,1,"verse 1 - little flowers by my side","0:31",5,"insert","none","hands placing tiny white flowers beside an empty place setting on white linen"),
-(7,1,"verse 1 - touched my shaking hand","0:36",5,"extreme close-up","none","a trembling woman's hand resting on white tablecloth, another woman's hand gently covers it"),
-(8,1,"verse 1 - like she had always known me","0:41",6,"medium two-shot","element","a young woman with a lush flower crown smiles warmly at <<<EL>>> as if she has always known her, holding her hand at the table"),
-(9,1,"verse 1 - carried winter long enough","0:47",6,"close-up","soul","CLAURA's face begins to soften for the first time: the corners of her lips lift slightly, her eyes glisten"),
-(10,1,"verse 1 - the whole room cried with me","0:53",7,"wide","element","<<<EL>>> sits at the center of the long table crying quietly, and every woman at the table cries silently with her in perfect unison"),
-(11,1,"pre - breathe in / breathe out","1:00",6,"medium","none","rows of women in white with closed eyes breathe in unison, chests rising and falling together"),
-(12,1,"pre - breathe in / breathe out","1:06",5,"close-up","soul","CLAURA closes her eyes and breathes, discovering that her breath falls into the same rhythm as everyone around her"),
-(13,1,"pre - give us what is left of you","1:11",4,"macro insert","none","a tiny white flower bud slowly opening by itself in long wavy jet-black hair"),
-(14,1,"chorus 1","1:15",7,"wide low angle","element","women in white hold hands and turn in a slow, gentle circle dance in the pastel meadow; they draw <<<EL>>> into the circle"),
-(15,1,"chorus 1","1:22",5,"medium","element","<<<EL>>> laughs for the first time, head tilted to the side, spinning hand in hand with the women"),
-(16,1,"chorus 1 - close your eyes","1:27",6,"close-up","soul","unseen hands lay a sheer lace veil embroidered with small flowers over CLAURA's eyes; her lips part softly"),
-(17,1,"chorus 1","1:33",7,"overhead","none","top-down view of dancers in white holding hands in rings around a single woman in the center, their bodies forming the petals of a flower on the grass"),
-(18,1,"choir - close your eyes","1:40",8,"medium slow motion","element","<<<EL>>> dances with a floral lace veil over her eyes, the others move in sync around her, pastel blur"),
-(19,2,"verse 2 - flowers in my hair","1:48",6,"close-up","soul","women braid wild flowers into CLAURA's hair; a thin pastel-blue ribbon is still woven into her temple braid; "+C_WHITE),
-(20,2,"verse 2 - honey in the air","1:54",5,"insert","none","golden honey dripping slowly from a honeycomb on a white table, bees, warm haze"),
-(21,2,"verse 2 - everybody knew the steps","2:00",6,"wide","element","a folk circle dance where everyone moves in perfect step; <<<EL>>> is half a beat behind, watching their feet"),
-(22,2,"verse 2 - left foot, right foot","2:06",5,"low extreme close-up","none","many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up"),
-(23,2,"verse 2 - someone falls","2:11",6,"medium","none","a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent"),
-(24,2,"verse 2 - we make no sound","2:17",5,"close-up","soul","CLAURA is startled: her eyes widen, lips part, and she flinches as if she felt the fall in her own body"),
-(25,2,"verse 2 - until the screaming sounds like song","2:22",6,"wide","element","the whole circle opens their mouths in one collective scream that looks like singing; <<<EL>>> joins a moment late"),
-(26,2,"breathe - if you burn","2:28",6,"medium tracking","none","a line of women in white light torches one from another, the flame passing down the line"),
-(27,2,"breathe - we burn too","2:34",6,"close-up","soul","CLAURA breathing with eyes closed in perfect rhythm, her flower crown visibly fuller than before; "+C_WHITE),
-(28,2,"chorus 2","2:40",8,"wide","element","a large circle dance on bare grass around a low flat stone covered in petals; every dancer breathes and steps as one; <<<EL>>> is fully in step now, smiling"),
-(29,3,"you are home","2:52",6,"overhead","element","concentric rings of dancers in white slowly tighten around <<<EL>>> standing in the center"),
-(30,3,"don't look back","2:58",5,"medium from behind","element","<<<EL>>> half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle"),
-(31,3,"bridge - someone holding me","3:12",7,"close-up","element","many hands hold <<<EL>>>'s arms, shoulders and hair, tender at first, then too many hands"),
-(32,3,"bridge - how tightly","3:21",5,"extreme close-up insert","none","fingers pressing firmly into a linen sleeve, the fabric creasing under the grip"),
-(33,3,"bridge - they closed the circle around me","3:27",7,"wide static","element","dancers in white close in until <<<EL>>> disappears behind a wall of white backs and flower crowns"),
-(34,3,"long silence","3:36",6,"close-up","soul","complete stillness; CLAURA's face, expressionless, holding the silence"),
-(35,3,"and I smiled.","3:40",4,"close-up","soul","CLAURA smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and unsettling at once"),
-(36,4,"COME INTO THE LIGHT","3:42",5,"wide","none","a huge bonfire erupts in the meadow, sparks rising into the deep blue midnight-sun sky, silhouettes of dancers around it"),
-(37,4,"let the old world burn away","3:47",6,"medium handheld","element","frenzied ecstatic dance around the fire, hair flying, flower crowns, white dresses lit orange; <<<EL>>> among them"),
-(38,4,"you were never meant to stay","3:53",5,"close-up","soul","CLAURA dancing wildly, firelight on her face, flowers grown thick in her hair, eyes half closed in ecstasy; "+C_WHITE),
-(39,4,"every voice becomes your voice","3:58",6,"extreme close-up montage","none","many mouths singing the same word in unison, faces lit by fire, all with the same expression"),
-(40,4,"breathe when we breathe","4:04",6,"overhead","none","dancers spiral around the bonfire like a vortex of white and orange"),
-(41,4,"cry when we cry","4:10",5,"close-up","soul","CLAURA laughing and crying at once, tears on her cheeks glowing orange in the firelight"),
-(42,4,"dance when we dance","4:15",6,"low angle","none","bare feet stamping the ground around the fire, embers and trampled flowers"),
-(43,4,"smile when we smile","4:21",6,"wide","element","every dancer turns toward the camera at the same instant with the same smile; <<<EL>>> among them"),
-(44,4,"chant","4:27",8,"handheld montage","element","chaos: sparks, torn veils and loose petals catching firelight, <<<EL>>> spinning at the center, speed ramps"),
-(45,4,"chant","4:35",7,"medium","element","<<<EL>>>'s spinning slows; her flower crown has grown over her brow; the older women's crowns cover their whole faces"),
-(46,4,"chant peak","4:42",6,"wide","none","the fire roars and the dance reaches its peak, then everything freezes"),
-(47,5,"who was I before the flowers?","4:48",6,"close-up","soul","everything has stopped; CLAURA alone in frame, petals drifting, the noise gone, a quiet questioning look"),
-(48,5,"nothing hurts here","4:54",8,"slow push-in","soul","slow push-in from CLAURA's face to her eyes; the fire reflects in her sky-blue irises"),
-(49,5,"nothing hurts","5:02",7,"extreme macro","soul","extreme macro of CLAURA's eye: sky-blue iris with a thin near-black limbal ring and lighter radial texture; the fire reflection slowly fades, the gaze steadies into calm surrender and turns to look straight into the lens"),
-(50,5,"nothing.","5:09",3,"black","none","cut to black"),
+"""Build shotlist.json for the "Come into Light" MV (v2: live-action cinematic).
+
+Usage:
+    python3 build_shotlist.py            # writes shotlist.json next to this file
+
+v2 rules (see treatment.md, "Görsel dil v2 ve maske motifi"):
+- Claura's identity: Element "Claura Ardolf (gerçek)" + clean face reference, in every
+  shot she appears in. Each shot also gets the approved hero frame of its act and
+  moodboard images as style references, so face, costume and grade stay consistent.
+- 2.39:1 (21:9), photoreal, 35mm film grain. No lip-sync.
+- Costume: one linen dress whose blue fades act by act (powder blue -> white).
+- Flowers grow in her hair by themselves: bud -> a few -> many -> a living crown.
+- Masks (woven linen, braided straw crown, mouthless, shaped like Claura's face):
+  hidden in act 1, carried in act 2, put on in the bridge, worn by all in act 4,
+  Claura wears one in the final shot.
+"""
+import json
+import os
+
+EL = "10a096d9-d21f-4502-be7e-36c68ace4297"          # Element: Claura Ardolf (gerçek)
+FACE = "0e402755-8eb5-4a72-811e-5fc4d2a01a63"        # approved no-freckle portrait
+MASK = "a05af439-13b5-4b85-b560-d7bccba94021"        # approved mask design
+MB = {  # moodboard uploads (Higgsfield media IDs)
+    1: "ca31df6b-484e-41b6-9118-b577dd30e611", 2: "1c91a214-3b3f-4491-b81f-7d1bb5cb684a",
+    3: "12ad45f2-0c23-4ade-9c4a-f570a17b4799", 5: "b9ee3574-1fa1-472e-800a-b3dfb7c9c2a1",
+    6: "c96a6b20-bc7c-4db6-813f-a6399f0266ad", 8: "30dca36d-5238-429f-ac2b-541cb1b35c89",
+    9: "2a76b36f-35c2-4f26-add3-dcc64f8d34b3", 10: "4a7307d9-48b5-4725-b95c-6094a70382fd",
+    11: "4adfc812-d087-4593-937f-a5937e23b387", 12: "4b88ef83-4a0f-42b7-a7fa-92aca9beb8f7",
+    13: "14a4e01e-5894-48cd-a994-f7aeaeede5c4",
+}
+# Approved hero frames per act (job IDs). Act 3/4 share the masked-night look.
+HERO = {
+    1: "01647110-3e8f-4c5a-baa9-8bdf029583d5",  # opening path, hidden mask
+    2: "73d27e59-1648-4b12-8cd3-96c23c726d53",  # birch-clearing dance
+    3: "172a1eb8-83ac-4c61-ad12-6070e717bcfa",  # silence, masks turned to camera
+    4: "3fd57330-45f7-4bac-a40b-9f8d5d567133",  # fire, masked dancers (no freckles)
+    5: "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",  # final eyes through mask
+}
+STYLE_REFS = {1: [13, 2, 1], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
+
+GRADE = {
+    1: "bright hazy pastel morning under a sun that never sets, overexposed creamy whites, "
+       "soft halation, palette of linen white, honey, meadow green and faint rose",
+    2: "warm honey-gold afternoon, low sun through birch trees, long shadows, flare streaks",
+    3: "endless golden evening turning into a cold blue white night that never fully darkens, "
+       "amber and pale blue",
+    4: "night lit only by a towering bonfire, hard orange firelight, crushed blacks, flying "
+       "embers and ash, heavy halation around flames",
+    5: "cold grey-white dawn after the fire, desaturated pastel, last embers, smoke",
+}
+DRESS = {
+    1: "a powder-blue linen dress, the only blue in the frame",
+    2: "the same linen dress, its blue noticeably paler and washed out",
+    3: "the same linen dress, now an almost-white very faint blue",
+    4: "the same linen dress, bleached nearly white, soot on the hem",
+    5: "the same linen dress, fully white",
+}
+FLOWERS = {
+    1: "long loose wavy jet-black hair",
+    2: "long loose wavy jet-black hair with a few small white wildflowers growing in it by themselves",
+    3: "long loose wavy jet-black hair with many small white wildflowers sprouting from it by themselves",
+    4: "long loose wavy jet-black hair overflowing with small white wildflowers that have grown on their own",
+    5: "long loose wavy jet-black hair",
+}
+CLAURA = ("<<<EL>>> (the woman from the face reference: same exact face, clear porcelain skin "
+          "with no freckles, sky-blue eyes with a dark limbal ring)")
+MASK_TXT = ("identical handmade masks of smooth woven linen with a braided straw crown, mouthless, "
+            "two almond eye holes, crudely shaped like a young woman's face (as in the mask reference)")
+BASE = ("Photoreal live-action cinematic film still, anamorphic 2.39:1, 35mm Kodak film grain, "
+        "folk-horror pastoral music video. ")
+TAIL = " Other women have their own different faces. No text. Real photograph, not illustration."
+
+# id, act, section, approx_start, dur, shot, claura_in_shot, mask_ref, action
+S = [
+(1,1,"intro","0:00",6,"macro",0,0,"dew-covered meadow grass at dawn; the hem of a powder-blue linen dress brushes through frame"),
+(2,1,"intro","0:06",6,"extreme wide",0,0,"a single file of women in off-white linen and flower crowns walks along a misty ridge far away, tiny against a pale sky"),
+(3,1,"intro","0:12",5,"wide symmetrical",1,0,"CLAURA stands small in the lower third of a vast pastel meadow, arms close to her body, watching the far procession with a distant, guarded gaze; she wears DRESS; FLOWERS"),
+(4,1,"intro","0:18",5,"close-up",1,0,"CLAURA's face in soft haze, composed and cool, eyes alert, lips relaxed; FLOWERS"),
+("T1",1,"title card","0:23",2,"black",0,0,"sudden cut to black; widely spaced letters C L A U R A appear in a thin serif; hard cut back"),
+(5,1,"verse 1 - tables dressed in white","0:25",7,"wide",1,1,"CLAURA walks a grass path toward old wooden farmhouses where women lay a very long table in white cloth; easy to miss, a small mask hangs in shadow among drying flowers and tools on the farthest wall; she wears DRESS"),
+(6,1,"verse 1 - little flowers by my side","0:32",5,"insert",0,0,"hands placing tiny white flowers beside an empty place setting on white linen"),
+(7,1,"verse 1 - touched my shaking hand","0:37",5,"extreme close-up",0,0,"a trembling hand with a powder-blue linen sleeve rests on the white tablecloth; another woman's hand gently covers it"),
+(8,1,"verse 1 - like she had always known me","0:42",6,"medium two-shot",1,0,"a young woman in a flower crown smiles warmly at CLAURA as if she has always known her, holding her hand at the table; CLAURA hesitant; she wears DRESS"),
+(9,1,"verse 1 - carried winter long enough","0:48",6,"close-up",1,0,"CLAURA's guarded face softens for the first time: the corners of her lips lift slightly, her eyes glisten; FLOWERS"),
+(10,1,"verse 1 - the whole room cried with me","0:54",7,"wide symmetrical",1,0,"CLAURA sits at the center of the long table crying quietly, and every woman along the table cries silently with her at the exact same moment; she wears DRESS"),
+(11,1,"pre - breathe in / breathe out","1:01",5,"medium",0,0,"rows of women in white with closed eyes breathe in unison, chests rising and falling together"),
+(12,1,"pre - breathe in / breathe out","1:06",5,"close-up",1,0,"CLAURA closes her eyes and breathes, discovering her breath has fallen into the same rhythm as everyone around her; FLOWERS"),
+(13,1,"pre - give us what is left of you","1:11",4,"macro insert",1,0,"a single tiny white flower bud slowly opening by itself in CLAURA's long jet-black hair; nobody placed it"),
+(14,1,"chorus 1","1:15",7,"wide low angle",1,0,"women in white hold hands and turn in a slow gentle circle dance in the pastel meadow; they draw CLAURA in; she dances off-rhythm, her own way, apart from their steps; she wears DRESS"),
+(15,1,"chorus 1","1:22",5,"medium",1,0,"CLAURA laughs for the first time, head tilted, spinning hand in hand with the women, still a little out of step; FLOWERS"),
+(16,1,"chorus 1 - close your eyes","1:27",6,"close-up",1,0,"unseen hands lay a sheer lace veil embroidered with small flowers over CLAURA's eyes; her lips part softly"),
+(17,1,"chorus 1","1:33",7,"overhead",0,0,"top-down view of dancers in white holding hands in rings around one woman in powder blue at the center, their bodies forming the petals of a flower on the grass"),
+(18,1,"choir - close your eyes","1:40",8,"medium slow motion",1,0,"CLAURA dances with the floral lace veil over her eyes, the others move in sync around her, pastel blur; she wears DRESS"),
+(19,2,"verse 2 - flowers in my hair","1:48",6,"close-up",1,0,"women gently comb CLAURA's hair and find small white flowers already growing in it; they smile as if this is normal; FLOWERS; she wears DRESS"),
+(20,2,"verse 2 - honey in the air","1:54",5,"insert",0,0,"golden honey dripping slowly from a honeycomb onto a white table, bees, warm haze"),
+(21,2,"verse 2 - everybody knew the steps","2:00",6,"wide",1,1,"a folk circle dance in a birch clearing where everyone moves in perfect step; CLAURA is half a beat behind, watching their feet; at the edge of the ring two women hold masks loosely at their sides, unremarked; she wears DRESS"),
+(22,2,"verse 2 - left foot, right foot","2:06",5,"low extreme close-up",0,0,"many bare feet stepping in perfect sync on grass, one pair a fraction late and catching up"),
+(23,2,"verse 2 - someone falls","2:11",6,"medium",0,0,"a dancer in white falls hard to the ground; the circle keeps moving around her without stopping, faces calm and silent"),
+(24,2,"verse 2 - we make no sound","2:17",5,"close-up",1,0,"CLAURA flinches as if she felt the fall in her own body: eyes widen, lips part, a hand to her ribs; FLOWERS"),
+(25,2,"verse 2 - until the screaming sounds like song","2:22",6,"wide",1,0,"the whole circle opens their mouths in one collective scream that looks like singing; CLAURA joins a moment late; she wears DRESS"),
+(26,2,"breathe - if you burn","2:28",6,"medium tracking",0,1,"a line of women in white light torches one from another, the flame passing down the line; a mask hangs from one woman's belt"),
+(27,2,"breathe - we burn too","2:34",6,"close-up",1,0,"CLAURA breathing with eyes closed in perfect rhythm with the others; FLOWERS"),
+(28,2,"chorus 2","2:40",8,"wide",1,0,"a large circle dance in the birch clearing, every dancer breathes and steps as one; CLAURA is almost in step now, smiling; she wears DRESS; FLOWERS"),
+(29,3,"you are home","2:52",6,"overhead",1,0,"concentric rings of dancers in white slowly tighten around CLAURA standing in the center"),
+(30,3,"don't look back","2:58",5,"medium from behind",1,0,"CLAURA half turns to look back toward the empty edge of the meadow; a gentle hand turns her face back to the circle; FLOWERS"),
+(31,3,"bridge - someone holding me","3:12",7,"close-up",1,0,"many hands hold CLAURA's arms, shoulders and hair, tender at first, then too many hands; FLOWERS"),
+(32,3,"bridge - how tightly","3:21",5,"extreme close-up insert",0,0,"fingers pressing firmly into a faint-blue linen sleeve, the fabric creasing under the grip"),
+(33,3,"bridge - they closed the circle around me","3:27",7,"wide static",1,1,"one by one the dancers lift their masks and put them on, closing in until CLAURA disappears behind a wall of white backs and masked faces; she wears DRESS"),
+(34,3,"long silence","3:36",6,"wide symmetrical",1,1,"total stillness: dozens of masked figures in a ring all turn their heads to stare straight into the camera at the same instant; CLAURA stands in the center with her back to us, the only one looking at them; smoke and embers hang motionless"),
+(35,3,"and I smiled.","3:40",4,"close-up",1,0,"CLAURA smiles fully: lip corners rise, cheeks lift, eyes narrow softly; warm and deeply unsettling; FLOWERS"),
+(36,4,"COME INTO THE LIGHT","3:42",5,"extreme wide",0,1,"a huge bonfire erupts in the clearing, sparks rising into the sky, silhouettes of masked dancers around it"),
+(37,4,"let the old world burn away","3:47",6,"medium handheld",1,1,"frenzied ecstatic dance around the fire, every dancer masked, hair flying, white dresses lit orange; CLAURA among them, unmasked, dancing in perfect unison with them for the first time; she wears DRESS"),
+(38,4,"you were never meant to stay","3:53",5,"close-up",1,1,"CLAURA dancing, firelight on her face, eyes half closed, the flowers in her hair beginning to tangle together by themselves into a living crown; masked faces blur behind her; FLOWERS"),
+(39,4,"every voice becomes your voice","3:58",6,"extreme close-up montage",0,1,"rapid details of identical mouthless masks in firelight, eye holes catching the flames"),
+(40,4,"breathe when we breathe","4:04",6,"overhead",0,1,"masked dancers spiral around the bonfire like a vortex of white and orange"),
+(41,4,"cry when we cry","4:10",5,"medium close-up",1,1,"HERO: CLAURA stands still inside the spinning masked crowd, the only unmasked face, tears running, eyes wide with terror and pull at once; FLOWERS; she wears DRESS"),
+(42,4,"dance when we dance","4:15",6,"low angle",0,0,"bare feet stamping the ground around the fire, embers and trampled flowers"),
+(43,4,"smile when we smile","4:21",6,"wide",1,1,"every masked dancer turns toward the camera at once; mouthless masks; in the middle CLAURA is the only one who can smile, and she does, tears still on her face"),
+(44,4,"chant (one continuous take)","4:27",15,"handheld 360 orbit",1,1,"one continuous handheld take circling CLAURA as masks, fire, sparks and petals swirl around her; the flowers in her hair have grown into a full uneven living crown, stems and fine roots threading through her hair, placed by no one; FLOWERS; she wears DRESS"),
+(46,4,"chant peak","4:42",6,"wide",0,1,"the fire roars and the masked dance reaches its peak, then everything freezes"),
+(47,5,"who was I before the flowers?","4:48",6,"close-up",1,0,"everything has stopped; CLAURA alone at dawn, smoke drifting, the crown of flowers wilting, a small woven mask in her hands; she looks down at it; she wears DRESS"),
+(48,5,"nothing hurts here","4:54",8,"slow push-in",1,1,"slow push-in as CLAURA lifts the mask and puts it on herself; her real eyes appear in the eye holes"),
+(49,5,"nothing hurts","5:02",7,"extreme macro",1,1,"HERO: extreme close-up through the mask's eye holes: CLAURA's sky-blue eyes, upper lids heavy and half lowered, lower lids red-rimmed and brimming, an unfocused gaze into the lens, a tear running from the inner corner; deep disappointment turning into surrender; one tiny white flower grows from the straw at the temple"),
+(50,5,"nothing.","5:09",3,"black",0,0,"cut to black"),
+("E1",5,"logo outro","5:12",6,"black",0,0,"from black, a last ember glow draws the AETHANA logo; the long tail of the h is drawn last"),
+("E2",5,"logo outro","5:18",3,"black",0,0,"under the logo: ( CLAURA ) and I / VI"),
 ]
-out=[]
-for i,act,sec,t,d,shot,ref,act_txt in shots:
-    a=act_txt.replace("<<<EL>>>",f"<<<{EL}>>>").replace("Claura wears","she wears")
-    if ref=="soul": a=a.replace("CLAURA","the woman")
-    img= "" if shot=="black" else BASE+STY[act]+", "+shot+" shot: "+a
-    vid= "" if shot=="black" else f"{shot} shot, {a}. Subtle camera movement, {STY[act]}."
-    model={"soul":"soul_2 (soul_id) -> keyframe","element":"nano_banana_pro / cinematic_studio_2_5 with element -> keyframe","none":"cinematic_studio_2_5 -> keyframe"}[ref]
-    vmodel="seedance_2_0" if (ref!="none" and shot.startswith(("close","extreme","medium two","slow push"))) else "kling3_0"
-    if shot=="black": vmodel="-"; model="-"
-    out.append({"id":i,"act":act,"section":sec,"approx_start":t,"duration_s":d,"shot":shot,
-      "claura_ref":ref,"soul_id":SOUL if ref=="soul" else None,"image_model":model,"video_model":vmodel,
-      "action":act_txt.replace("<<<EL>>>","CLAURA"),"image_prompt":img,"video_prompt":vid})
-json.dump(out,open("shotlist.json","w"),ensure_ascii=False,indent=1)
-print(len(out), sum(x["duration_s"] for x in out))
+
+
+def build():
+    out = []
+    for sid, act, sec, t, d, shot, cl, mk, txt in S:
+        hero = txt.startswith("HERO: ")
+        a = txt.replace("HERO: ", "")
+        a = a.replace("DRESS", DRESS[act]).replace("FLOWERS", FLOWERS[act])
+        if cl:
+            a = a.replace("CLAURA's", CLAURA + "'s", 1).replace("CLAURA", CLAURA, 1)
+            a = a.replace("CLAURA's", "her").replace("CLAURA", "she")
+        a = a.replace("<<<EL>>>", f"<<<{EL}>>>")
+        masks = (" The community wears " + MASK_TXT + "." if mk and act >= 3 else
+                 " Masks shown are " + MASK_TXT + "." if mk else "")
+        is_black = shot == "black"
+        refs = []
+        if cl:
+            refs.append({"value": FACE, "role": "image_references", "why": "face"})
+        if mk:
+            refs.append({"value": MASK, "role": "image_references", "why": "mask design"})
+        if not is_black:
+            refs.append({"value": HERO[act], "role": "image_references", "why": f"act {act} hero frame (look, costume, grade)"})
+            refs += [{"value": MB[m], "role": "image_references", "why": f"moodboard {m:02d}"} for m in STYLE_REFS[act][:2]]
+        img = "" if is_black else (BASE + f"{shot} shot. " + a + "." + masks +
+                                   f" Light and grade: {GRADE[act]}." +
+                                   " Use the non-face references only for mood, light, costume and texture." + TAIL)
+        vid = "" if is_black else (f"{shot}. {a}.{masks} Natural, deliberate camera movement, "
+                                   f"{GRADE[act]}. Keep her face identical to the start frame. No lip-sync.")
+        close = shot.startswith(("close", "extreme", "medium close", "slow push", "medium two"))
+        out.append({
+            "id": sid, "act": act, "section": sec, "approx_start": t, "duration_s": d,
+            "shot": shot, "claura_in_shot": bool(cl), "element_id": EL if cl else None,
+            "mask": bool(mk), "hero_shot": hero,
+            "image_model": "-" if is_black else "nano_banana_pro (21:9) -> keyframe, approve before video",
+            "video_model": "-" if is_black else ("seedance_2_0 (start_image = approved keyframe, element)"
+                                                 if (cl and close) else "kling3_0 (start_image = approved keyframe)"),
+            "references": refs,
+            "action": txt.replace("HERO: ", ""),
+            "image_prompt": img, "video_prompt": vid,
+        })
+    return out
+
+
+if __name__ == "__main__":
+    data = build()
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shotlist.json")
+    json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
+    gen = [x for x in data if x["image_prompt"]]
+    print(len(data), "entries;", len(gen), "keyframes;", sum(x["duration_s"] for x in data), "s")

@@ -2,7 +2,7 @@
 
 > Format: **müzik videosu (MV)**, 5:12, tek parça. Kısa film değil.
 > Kaynaklar: `skills/aethana-studio/members/claura-ardolf/world.md` (Kural A, onaylı),
-> `moodboard.md`, `visual-lock.md`. Çekim listesi: `shotlist.json` (50 çekim + isim kartı T1 + logo kapanışı E1-E2).
+> `moodboard.md`, `visual-lock.md`. Çekim listesi: `shotlist.json` v2 (48 görsel kare + isim kartı T1 + siyah 50 + logo kapanışı E1-E2; 44+45 tek plan olarak birleşti).
 > Zamanlar şarkının ses yüksekliği eğrisinden çıkarıldı, **yaklaşık (±5 sn)**.
 > Kurguda kulakla ya da söz zamanlamasıyla kesinleştirilecek.
 
@@ -92,13 +92,13 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   yavaş yaklaşma; ateş yansıması sönüyor, bakış teslimiyete oturuyor, kameraya bakıyor.
   Siyaha kesme.
 
-## Kostüm
-1. Geliş (1-18): uzun siyah, uzun kollu elbise, üzerinde saydam pastel mavi organze
-   (Claura'nın kendi dünyası).
-2. Giydirilme sonrası (19 →): el işi nakışlı kırık beyaz keten elbise, şakak örgüsünde
-   ince pastel mavi kurdele. Perde 3'ten itibaren kurdele yok.
-3. Topluluk: kırık beyaz keten, omzu açık ya da uzun kollu; yaşa göre gürleşen taçlar.
-   En yaşlıların taçları yüzlerini örtüyor (45).
+## Kostüm (kullanıcı onayı, 2026-12-06)
+1. Claura: tek bir keten elbise, mavisi perde perde soluyor: pudra mavisi (1) → solgun
+   mavi (2) → neredeyse beyaz (3) → isli, neredeyse beyaz (4) → beyaz (5).
+2. Saçındaki çiçekler kendiliğinden büyüyor: tek tomurcuk (13) → birkaç çiçek (2. perde)
+   → çok sayıda (3) → kendi kendine oluşan canlı, düzensiz taç (38 → 44) → finalde
+   maskenin hasırından çıkan tek çiçek. Kimse taç takmıyor.
+3. Topluluk: kırık beyaz keten, çiçek taçları; 3. perdeden itibaren maskeler.
 
 ## "Cosmic" (Red Velvet) referansından ayrışma
 Kullanıcı bu klibi tür referansı olarak paylaştı ve "kesinlikle aynı yapıda olmamalı"
@@ -117,14 +117,18 @@ dedi. Bizim şarkımız daha karanlık. Bilinçli farklar:
 - Claura'nın yüzü: Element "Claura Ardolf (gerçek)" `10a096d9-d21f-4502-be7e-36c68ace4297`
   (görsel + video). Eski illüstrasyon Soul/Element bu klipte kullanılmaz.
   Bkz. `shotlist.json` → `claura_ref`, `image_model`, `video_model`.
-- Önce **keyframe'ler** (50 kare), onaydan sonra video. Yakın plan ve yüz ağırlıklı
+- **Tutarlılık süreci (profesyonel iş):** her perdenin onaylı bir ana karesi var
+  (`build_shotlist.py` → `HERO`). Claura'lı her kare: Element + çilsiz yüz referansı +
+  perdenin ana karesi + moodboard. Her kareyi yüz referansıyla karşılaştırıp kontrol
+  ediyorum; yüz, kostüm aşaması ya da çiçek aşaması kayan kare reddedilip düzeltilir
+  (gerekirse yalnız rötuş). Video yalnız onaylı kareden başlar (start_image), böylece yüz
+  videoya taşınır.
+- Kling 3.0 21:9 desteklemiyor (16:9 üretir); kurguda 2.39:1'e letterbox/kırpma yapılır.
+- Önce **keyframe'ler** (48 kare, 4'ü onaylı), onaydan sonra video. Yakın plan ve yüz ağırlıklı
   çekimler Seedance 2.0, geniş ve sakin çekimler Kling 3.0 (başlangıç karesiyle).
 - Her üretimden önce maliyet tablosu ve onay. Hiçbir şey otomatik yayınlanmaz.
 - YouTube "altered or synthetic content" beyanı işaretlenecek.
 
 ## Açık konular
-- Kostüm 1: eski plan siyah elbise + mavi organze; v2 testlerinde pudra mavisi keten.
-  Mavi solma fikriyle keten daha uygun; kesinleştirilecek.
-- `shotlist.json` prompt'ları v2 diline göre yeniden yazılacak.
 - Lip-sync miktarı.
 - Zamanların kesinleştirilmesi (söz zamanlaması).
