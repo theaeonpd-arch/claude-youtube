@@ -80,8 +80,10 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   dönüyor, maskeler ve ateş arasında kayboluyor. Kesme yok, kaçış yok.
 
 ## Kilit anlar
-- **10 — "the whole room cried with me":** Claura ağlıyor, bütün masa aynı anda sessizce
-  ağlıyor. Kuralı ilk kez gördüğümüz an.
+- **10 — "the whole room cried with me":** Bu dize bir metafor (kullanıcı notu, 2026-12-06):
+  kimse illa ağlamıyor. Ziyafetin ortasında Claura'nın gözleri ilk kez doluyor; o anda bütün
+  masa kahkahanın ortasında duruyor, her yüz onun ifadesini alıyor ve herkes aynı anda elini
+  kalbine koyuyor. Kuralı ilk kez gördüğümüz an; ilk izleyişte şefkat, ikincisinde tekinsiz.
 - **23-24 — "Someone falls / We make no sound":** Bir dansçı düşüyor, çember durmuyor.
   Claura acıyı kendi bedeninde hissediyor (şaşkınlık mimiği).
 - **33-35:** Çember kapanıyor, Claura beyaz sırtların arkasında kayboluyor. Uzun sessizlik.
@@ -116,8 +118,8 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   boş bakış, aynı kıyafet gibi tarikat çağrışımları yok. Kadınlar farklı yaşlarda, farklı
   saçlarda, doğal ve gerçekten sıcak; gerçek kahkahalar.
   - 2: neşeli, dağınık bir grup sohbet ederek yürüyor; biri dönüyor.
-  - 10: masadaki ağlama saf şefkat gibi okunuyor; hepsinin aynı anda ağlamaya başladığı
-    ancak ikinci izleyişte fark ediliyor.
+  - 10: masada toplu ağlama yok; herkesin aynı anda durup elini kalbine koyduğu ancak
+    ikinci izleyişte fark ediliyor.
   - 11: çimende dağınık gruplar, güneşte gözler kapalı; nefeslerin ortak olduğu yalnız ince bir ayrıntı.
 - **Claura'nın elbisesi tül:** keten yerine katmanlı tül ve şifon, uzun ve bol etek; hareket
   ettikçe geniş yaylar çiziyor. Mavisi yine perde perde soluyor.
@@ -157,6 +159,16 @@ dedi. Bizim şarkımız daha karanlık. Bilinçli farklar:
   direğin değil, bir insanın (Claura'nın) etrafında kuruluyor.
 - **Final aydınlanma değil:** tek bir göz, sönen ateş, siyah.
 - Midsommar filmi de yalnız ton referansı (bkz. `moodboard.md` sınırı).
+
+## Metafor denetimi (2026-12-06)
+Sözler birebir kullanılır ama görüntü, dizeyi her zaman kelimesi kelimesine çevirmez:
+- "the whole room cried with me" → ortak duygu (ağlama değil): durma, aynı ifade, el kalpte (10).
+- "honey in the air" → bal değil, ışık: altın ışınlar, asılı polen, yapışkan sıcaklık (20).
+- "carried winter" → yalnızlık; kışa ait imge yok, yüzün yumuşaması (9).
+- "close your eyes" → görmemeyi seçmek: gözleri bağlayan çiçekli tül (16, 18).
+- "you don't need your name" → kimliksizlik: maskeler.
+- "if you burn we burn too" → ateşin elden ele geçmesi (26).
+- Kuralın kendisi (biri düşer herkes hisseder, çığlık şarkıya döner) dünyada gerçek; 23–25 bunu birebir gösterir.
 
 ## Üretim notları
 - Claura'nın yüzü: Element "Claura Ardolf (gerçek)" `10a096d9-d21f-4502-be7e-36c68ace4297`
