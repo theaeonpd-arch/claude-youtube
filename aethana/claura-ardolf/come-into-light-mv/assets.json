@@ -347,8 +347,14 @@
         "model": "nano_banana_pro (served nano_banana_2)",
         "refs": "edit of 3 + style of 2 + face ref 0e402755",
         "qa": "REJECTED: the two full-body views took variant 2's 3D style and smile, but the portrait kept variant 3's painted-illustration look, serious expression and square neckline, so the sheet mixes two styles"
+      },
+      "5": {
+        "job": "d3d2291f-aa3a-481b-96a2-66acd1256b74",
+        "model": "nano_banana_pro (served nano_banana_2)",
+        "refs": "edit of 4 + face refs 0e402755, e189648e",
+        "qa": "REJECTED: the edit left the portrait almost unchanged (still painted-illustration look, square neckline, serious expression); the model does not redraw one panel of a sheet in another style"
       }
     },
-    "credits_spent": 7
+    "credits_spent": 9
   }
 }
