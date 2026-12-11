@@ -341,8 +341,14 @@
         "model": "nano_banana_pro (served nano_banana_2)",
         "refs": "Element 10a096d9 + face refs 0e402755, e189648e",
         "qa": "closest to Claura's face and beauty; painted-illustration look rather than 3D; resting expression somber instead of a faint smile"
+      },
+      "4": {
+        "job": "04ab7eda-b01e-4c62-b974-18b3af87dc59",
+        "model": "nano_banana_pro (served nano_banana_2)",
+        "refs": "edit of 3 + style of 2 + face ref 0e402755",
+        "qa": "REJECTED: the two full-body views took variant 2's 3D style and smile, but the portrait kept variant 3's painted-illustration look, serious expression and square neckline, so the sheet mixes two styles"
       }
     },
-    "credits_spent": 5
+    "credits_spent": 7
   }
 }
