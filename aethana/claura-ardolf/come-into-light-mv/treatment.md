@@ -1,6 +1,7 @@
 # "Come into Light" — Claura Ardolf | Müzik Videosu Treatment
 
 > Format: **müzik videosu (MV)**, 5:12, tek parça. Kısa film değil.
+> **2026-12-11:** Animasyon görünümü ve resmi fragman planı → `animated-and-trailer.md`.
 > Kaynaklar: `skills/aethana-studio/members/claura-ardolf/world.md` (Kural A, onaylı),
 > `moodboard.md`, `visual-lock.md`. Çekim listesi: `shotlist.json` v2 (48 görsel kare + isim kartı T1 + siyah 50 + logo kapanışı E1-E2; 44+45 tek plan olarak birleşti).
 > Zamanlar şarkının ses yüksekliği eğrisinden çıkarıldı, **yaklaşık (±5 sn)**.
