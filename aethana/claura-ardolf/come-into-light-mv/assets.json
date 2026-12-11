@@ -1,323 +1,348 @@
 {
- "style_tests_2026-12-05": [
-  {
-   "style": "photoreal",
-   "shot": 14,
-   "model": "cinematic_studio_2_5 + Element Claura",
-   "job_id": "c5f1e172-4682-4c84-8bed-4fbbc3eeaa7e",
-   "credits": 2
+  "style_tests_2026-12-05": [
+    {
+      "style": "photoreal",
+      "shot": 14,
+      "model": "cinematic_studio_2_5 + Element Claura",
+      "job_id": "c5f1e172-4682-4c84-8bed-4fbbc3eeaa7e",
+      "credits": 2
+    },
+    {
+      "style": "photoreal",
+      "shot": 38,
+      "model": "soul_2 + Soul Claura",
+      "job_id": "0f4c6723-3337-4f6c-b975-21c080550388",
+      "credits": 0.12
+    },
+    {
+      "style": "illustration",
+      "shot": 14,
+      "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura",
+      "job_id": "7ac4f507-638d-4ca5-8649-10f7b14d6d3b",
+      "credits": 2
+    },
+    {
+      "style": "illustration",
+      "shot": 38,
+      "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura",
+      "job_id": "33eb8cac-ec11-4ed2-ac57-104f22f63a24",
+      "credits": 2
+    }
+  ],
+  "quotes": {
+    "lipsync_test_wan2_7_8s_1080p": 20
   },
-  {
-   "style": "photoreal",
-   "shot": 38,
-   "model": "soul_2 + Soul Claura",
-   "job_id": "0f4c6723-3337-4f6c-b975-21c080550388",
-   "credits": 0.12
+  "lipsync_test_2026-12-05": {
+    "start_frame_job": "b8f0e959-9e66-4503-add3-bb7e0e4741e1",
+    "audio_media_id": "69a0262d-0d7b-4be0-92e9-f476276fe5a3",
+    "audio_clip": "song 0:25.0-0:33.0",
+    "video_job": "e339de36-dadf-443a-b172-8babf31dd878",
+    "model": "wan2_7 8s 1080p",
+    "credits_quoted": 20
   },
-  {
-   "style": "illustration",
-   "shot": 14,
-   "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura",
-   "job_id": "7ac4f507-638d-4ca5-8649-10f7b14d6d3b",
-   "credits": 2
+  "style_decision": "photoreal live-action cinematic 2.39:1 with Element 'Claura Ardolf (gerçek)' 10a096d9 + moodboard refs (2026-12-05, after user rejected earlier tests)",
+  "keyframe_tests_v2_2026-12-05": [
+    {
+      "moment": "A acilis - pastel cayir, uzakta alay",
+      "refs": "mb13 mb01 mb02",
+      "job_id": "596b74ca-cc69-4d9b-8712-af66c75ac43b",
+      "credits": 2
+    },
+    {
+      "moment": "B dans - hus ormani, cember",
+      "refs": "mb03 mb10 mb09",
+      "job_id": "73d27e59-1648-4b12-8cd3-96c23c726d53",
+      "credits": 2
+    },
+    {
+      "moment": "C ates - kaos, gece",
+      "refs": "mb06 mb03 mb05",
+      "job_id": "6a36ea08-990f-4232-b8f0-7c891f118545",
+      "credits": 2
+    },
+    {
+      "moment": "D final - gozler, teslimiyet",
+      "refs": "mb08 + dataset 15",
+      "job_id": "3bd0dea8-f119-4713-a1f1-83b6c70dfd1d",
+      "credits": 2
+    }
+  ],
+  "mask_design_ref": {
+    "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
+    "note": "onayli maske tasarimi: dokuma keten yuz, orgulu hasir tac, agizsiz, badem goz delikleri. Tum maskeli karelerde image_reference olarak verilir."
   },
-  {
-   "style": "illustration",
-   "shot": 38,
-   "model": "nano_banana_pro requested, served as nano_banana_2 + Element Claura",
-   "job_id": "33eb8cac-ec11-4ed2-ac57-104f22f63a24",
-   "credits": 2
+  "mask_tests_2026-12-05": [
+    {
+      "moment": "acilis - dalda asili maske",
+      "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
+      "status": "iyi"
+    },
+    {
+      "moment": "~3:39 sessizlik - maskeler kameraya donuk",
+      "job_id": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+      "status": "iyi (v2)"
+    },
+    {
+      "moment": "ates/kaos - maskeli dansçilar",
+      "job_id": "6ee7cb12-cbe9-4be2-b1d3-e23aff13f0f7",
+      "status": "iyi (v2)"
+    },
+    {
+      "moment": "final - maskenin goz deliklerinden",
+      "job_id": "696aa61a-bc2f-40a4-8641-d8aacfb53a16",
+      "status": "iyi"
+    },
+    {
+      "moment": "ates v1",
+      "job_id": "db6111f8-d6c3-4aab-a65c-adfa4bb6163c",
+      "status": "red: yuz kaydi, maske farkli"
+    },
+    {
+      "moment": "sessizlik v1",
+      "job_id": "e835594c-fd52-4c49-a812-b92e4456478d",
+      "status": "red: col mekan, maskeler kameraya donuk degil"
+    }
+  ],
+  "keyframe_tests_v3_2026-12-05": [
+    {
+      "moment": "acilis - maske arka planda, fark edilmez",
+      "job_id": "01647110-3e8f-4c5a-baa9-8bdf029583d5"
+    },
+    {
+      "moment": "ates - sactan kendiliginden olusan cicek taci (oneri)",
+      "job_id": "115d966d-e7a9-4e5d-b0ce-d2a9a9426ff3"
+    },
+    {
+      "moment": "final - hayal kirikligi + teslimiyet, cilsiz",
+      "job_id": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+    },
+    {
+      "moment": "final v2 (red: duygu yetersiz)",
+      "job_id": "98f78c34-e12c-410c-baf1-db8a1e6506c1"
+    }
+  ],
+  "element_retouch_no_freckles": [
+    "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
+    "e189648e-fde0-454a-a710-dd3504b70c9d",
+    "4c5b3ca8-4180-40e8-9a7c-bcc1a029ef7d",
+    "00d388df-0a8d-413b-bf35-854cf3d36a4d",
+    "fe74272e-54aa-40c7-a356-b0ec7b4e4405",
+    "829d8f4d-cb10-4ed4-83a2-007a6fdb78a3"
+  ],
+  "keyframes_v2_final_2026-12-06": {
+    "status": "QA passed, awaiting user approval",
+    "note": "Shot number -> job ID. 05/34/41/49 are the act hero frames approved earlier. 01, 23, 28, 30, 38, 46 were regenerated after QA (38 retried twice).",
+    "frames": {
+      "01": "fed7b285-6155-439d-99c4-8a3aec5fb258",
+      "02": "2c4e723d-f8f2-4319-bb78-f543a95bb5c7",
+      "03": "836ba0bb-62c1-427b-b689-6cfa93dc7fd6",
+      "04": "981774c0-ac71-4aea-a040-57a45225db1d",
+      "05": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
+      "06": "c1f7c7fb-fa07-4736-963f-9869c4e68077",
+      "07": "0a10b5f5-afc0-400f-b340-21493c52b39c",
+      "08": "0ceefa07-6ffa-464d-80b7-b2866778356b",
+      "09": "0e11364a-f1c5-49b6-8f24-b5e3d8721c34",
+      "10": "3dfeeb04-c783-4c4f-a1cf-46798916332e",
+      "11": "d50ba852-b527-49d9-a0cd-ba5530a01354",
+      "12": "1693d78c-2db5-4975-8566-f441cf0b551e",
+      "13": "84972197-1af7-4d14-b5a4-be27afeb837d",
+      "14": "d13f0cf5-739c-4edc-b07e-f3da23cf1e8c",
+      "15": "9324c630-c950-4b6b-82a8-ef296dcfaf6b",
+      "16": "07bb0ee9-ea65-4acb-9009-9cd0059087fe",
+      "17": "8dbb4bef-fa1f-4062-9347-bd8cefba67d9",
+      "18": "70f10d61-89ed-42a8-bc21-ffe0c409a755",
+      "19": "6b01d62b-e2ad-4676-9c37-2cac530ec95c",
+      "20": "1c85dacd-2a8d-4375-bba0-814a9a40d6ea",
+      "21": "52dfc541-729b-4d4b-bd8e-b5940f662975",
+      "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
+      "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
+      "24": "e6a5820e-0e18-46bb-9e39-8ae916a472b4",
+      "25": "9c715e7d-6c14-498b-91f5-f30e169d7361",
+      "26": "619d0ef2-da07-481a-ba0e-08798ce3b156",
+      "27": "45436068-b2a4-4c39-a848-07647d42b344",
+      "28": "548e803d-3f73-422a-ba23-67572fbe830e",
+      "29": "4cecfe7b-46a0-46cc-bab0-26aaa7d47182",
+      "30": "1fd5da65-fcd1-484e-9282-1159f7178211",
+      "31": "86b8987f-2ef7-4c65-a698-8971a54d6ee9",
+      "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
+      "33": "4fadc364-6ea0-465e-84a7-52594885b882",
+      "34": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
+      "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
+      "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
+      "37": "1981cdc4-55d5-4661-ae85-07f33f838232",
+      "38": "8918da8c-a59b-49fe-b15f-dd56230ee3ea",
+      "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
+      "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
+      "41": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
+      "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
+      "43": "cd5bcaaa-70c8-41be-a282-96273dc6b345",
+      "44": "e7bf7036-c9d7-40aa-b5a6-ba3bcfe69cbb",
+      "46": "71d037a0-0829-457a-b761-48ffa5768dab",
+      "47": "e4b645c7-c266-4199-ad5b-bb5c73835540",
+      "48": "54ff3bc9-a6fb-4e6c-9625-954c2f1a3f64",
+      "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+    },
+    "rejected_in_qa": {
+      "1": {
+        "job": "67879c98-2fbc-4e9f-b754-bf1840c44076",
+        "reason": "extra pink lace dress (blue/colour belongs to Claura only)"
+      },
+      "23": {
+        "job": "6e86a80e-5329-464a-87aa-08ba12340de1",
+        "reason": "fallen dancer had black hair, could be mistaken for Claura"
+      },
+      "28": {
+        "job": "297e0076-cb13-45ba-a63f-9662d323a77c",
+        "reason": "another dancer in a blue dress"
+      },
+      "30": {
+        "job": "6bd0ba03-ab2c-47a4-87ad-c0b269a1585d",
+        "reason": "community in pink, mask did not match design"
+      },
+      "38": {
+        "job": "26ec7628-bdc5-4128-b969-3e9fb68b38a5",
+        "reason": "freckles, face drift, box-shaped masks"
+      },
+      "46": {
+        "job": "7d0ce9ac-51d5-4390-8779-b4a2ab12a51b",
+        "reason": "unmasked red-haired lead dancer in front of the fire"
+      }
+    },
+    "rejected_38_first_retry": "cde34984-23f0-4d20-b14a-2e1a3754f8a5 (face looked older, harder jaw)"
+  },
+  "hero_v3_2026-12-06": {
+    "status": "A chosen by user",
+    "act1_candidates": {
+      "A_side_walk": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+      "B_frontal_waving": "6e1cc815-20f8-4f39-a80f-229eb559b2a9",
+      "C_low_skirt_arc": "c3cf96b4-8c5c-4cc4-a832-8e536c14b743"
+    },
+    "act3_tulle_edit_of_172a1eb8": "b6c4ce44-f541-4375-99d4-df0d44993c12",
+    "act4_tulle_edit_of_3fd57330": "1299f174-43cf-4868-9a93-55251c47a72d"
+  },
+  "keyframes_v3_2026-12-06": {
+    "status": "QA passed, awaiting user approval",
+    "note": "v3: vivid moodboard look in act 1, trustworthy community, flowing tulle dress for Claura. Act 1 hero = A (00ac2c99). 34/41 are tulle edits of the earlier heroes. Unchanged from v2: 22,23,26,27,32,35,36,38,39,40,42,46,49. Feast table update (user, 2026-12-06): 06, 08, 10 rebuilt around one enormous banquet table, Claura seated at it; 26/27/38 refreshed (no black-haired extras, tulle dress, beauty note).",
+    "frames": {
+      "01": "012b0df2-1faa-46d4-b5b8-a323309be0ee",
+      "02": "731972c0-e985-45fc-923a-40d9db78237c",
+      "03": "baa615f0-6c4d-4577-8823-ec809fc5f02b",
+      "04": "6175afc8-0dc1-4c00-9836-2c58a67b15e2",
+      "05": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
+      "06": "b9efee8b-7bf7-46d2-9948-eaadf1732364",
+      "07": "b1496c04-434d-475f-95d3-539aecbcea72",
+      "08": "eb8bd391-b457-4c32-87f7-2c6165b0c938",
+      "09": "5b88d0f1-c913-4b67-bf5d-4b5e3385b08d",
+      "10": "2ed240b3-c18d-45d5-b5af-c8b3746cf7ff",
+      "11": "483d1549-c93e-46fb-ae77-f64962f2078c",
+      "12": "08a22021-0a57-4a3e-a2a6-497ba3b7a01c",
+      "13": "6b859955-c771-407d-a95d-a3546bd1424c",
+      "14": "9aa1be32-d659-489c-899c-da173993d342",
+      "15": "cd1a08d6-ccea-4976-b840-0d4f276c46e0",
+      "16": "f8a07b13-6b2a-49fc-84d3-ebc23e5f04ae",
+      "17": "11abda21-0c7a-43f8-9321-b6c0096fe1a7",
+      "18": "6e4f189d-f6f8-408b-9ada-de4e8d5feb0d",
+      "19": "264a8421-f076-4e7b-8efe-32724af1de16",
+      "20": "2814ba8f-8be3-44f2-aaec-dded226b1c7e",
+      "21": "a593231b-3560-49c5-b406-ee7332d4f66a",
+      "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
+      "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
+      "24": "3992fa5b-13c4-4477-85fc-d1c71d306d18",
+      "25": "ef9f45e9-53be-4b7c-9416-161996e94120",
+      "26": "302eb9e8-1811-4b94-b3dc-1c4795eae4b0",
+      "27": "9c43475c-5609-4dfd-a4f4-3218d0c3cf19",
+      "28": "834faf36-1f04-4122-8907-c2f5c8374c4b",
+      "29": "90b2bec1-51dc-46db-92e3-bd4738d93af8",
+      "30": "2f1a55eb-0758-4e66-a3ec-3199f522ebd3",
+      "31": "ccbfcee4-b99c-4111-9fb7-c563970444a8",
+      "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
+      "33": "05af6c7b-be89-49e8-8b08-0587dd932bf1",
+      "34": "b6c4ce44-f541-4375-99d4-df0d44993c12",
+      "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
+      "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
+      "37": "add3bb0d-a734-463f-a635-0669ce9603b7",
+      "38": "e2514588-d856-4fda-8b50-7ec0e80d957c",
+      "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
+      "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
+      "41": "1299f174-43cf-4868-9a93-55251c47a72d",
+      "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
+      "43": "076802a2-5a92-4bbf-b764-adab92301905",
+      "44": "2d265089-29b0-402a-b624-332986685c59",
+      "46": "71d037a0-0829-457a-b761-48ffa5768dab",
+      "47": "b969dc3a-66ba-4b73-ae5d-9831b1afcc12",
+      "48": "c20307fb-a00e-4c9b-9071-364d92625da0",
+      "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
+    },
+    "rejected_in_qa": {
+      "04": [
+        "6d3143d4-75e1-41f1-8e72-ae6f6afde325",
+        "face drift (angular, tanned), earring"
+      ],
+      "09": [
+        "f8742a71-134f-4bb0-a486-0ca0299e0cbf",
+        "face drift (wider, older)"
+      ],
+      "13": [
+        "ffaeb4fd-ccb5-4a0d-83aa-16af7c1fdbfd",
+        "skin spots, brownish hair"
+      ],
+      "20": [
+        "6ff97755-875c-4d7d-8634-4703fbf126cf",
+        "dark sleeve, light not clinging"
+      ],
+      "29": [
+        "b7e602d8-467f-4821-9274-d7169fb5136d",
+        "pole like a maypole behind her"
+      ],
+      "10_tears": [
+        "a0a0a891-daa5-49ae-a580-bd03a79d0a85",
+        "literal crying; lyric is a metaphor (kept as composition base)"
+      ],
+      "26_v2": [
+        "dcf28764-7793-4374-a0e9-d2a9aaccc82c",
+        "dresses did not match act 2 neighbours"
+      ],
+      "38_v2": [
+        "f26483aa-3f80-4880-b036-05d9d459b74d",
+        "grey, heavily sooty dress"
+      ],
+      "38_v3": [
+        "2584da90-9b27-48e6-981d-e03bcd4b2749",
+        "dress still grey"
+      ]
+    },
+    "alternatives": {
+      "10_down_the_table": "29bdfcf5-6f1f-453d-9595-d85dd0f29d33 (NOT used: different table layout from 10)",
+      "08_rejected": [
+        "46eb2ec7-2db3-49ae-a72b-87aa178eb0cc (chairs in front of the table)",
+        "984e8cd1-ddd1-4f49-bb2c-23c52e339864 (same framing as 10)",
+        "e910d449-ff62-4864-9583-cb3212b23f4b (black-haired extra; edited into eb8bd391)"
+      ]
+    }
+  },
+  "animated_model_sheet_2026-12-11": {
+    "status": "awaiting user choice",
+    "style": "painterly 3D animated (character-sheet workflow, painterly_3d text)",
+    "variants": {
+      "1": {
+        "job": "e0c90c17-2ee3-48a8-b25d-9979642cb889",
+        "model": "seedream_5_5",
+        "refs": "none (text only)",
+        "qa": "clean 3D-animated look, but a generic face; does not read as Claura"
+      },
+      "2": {
+        "job": "60e2fee3-202f-4b0f-bc57-ac0369e943aa",
+        "model": "seedream_5_5",
+        "refs": "face ref 0e402755",
+        "qa": "same 3D-animated look, a little closer to Claura; buttons on the front in the portrait only; faint speckle on the cheeks"
+      },
+      "3": {
+        "job": "038b2145-0ab5-4f12-8594-4cc4b6a97894",
+        "model": "nano_banana_pro (served nano_banana_2)",
+        "refs": "Element 10a096d9 + face refs 0e402755, e189648e",
+        "qa": "closest to Claura's face and beauty; painted-illustration look rather than 3D; resting expression somber instead of a faint smile"
+      }
+    },
+    "credits_spent": 5
   }
- ],
- "quotes": {
-  "lipsync_test_wan2_7_8s_1080p": 20
- },
- "lipsync_test_2026-12-05": {
-  "start_frame_job": "b8f0e959-9e66-4503-add3-bb7e0e4741e1",
-  "audio_media_id": "69a0262d-0d7b-4be0-92e9-f476276fe5a3",
-  "audio_clip": "song 0:25.0-0:33.0",
-  "video_job": "e339de36-dadf-443a-b172-8babf31dd878",
-  "model": "wan2_7 8s 1080p",
-  "credits_quoted": 20
- },
- "style_decision": "photoreal live-action cinematic 2.39:1 with Element 'Claura Ardolf (gerçek)' 10a096d9 + moodboard refs (2026-12-05, after user rejected earlier tests)",
- "keyframe_tests_v2_2026-12-05": [
-  {
-   "moment": "A acilis - pastel cayir, uzakta alay",
-   "refs": "mb13 mb01 mb02",
-   "job_id": "596b74ca-cc69-4d9b-8712-af66c75ac43b",
-   "credits": 2
-  },
-  {
-   "moment": "B dans - hus ormani, cember",
-   "refs": "mb03 mb10 mb09",
-   "job_id": "73d27e59-1648-4b12-8cd3-96c23c726d53",
-   "credits": 2
-  },
-  {
-   "moment": "C ates - kaos, gece",
-   "refs": "mb06 mb03 mb05",
-   "job_id": "6a36ea08-990f-4232-b8f0-7c891f118545",
-   "credits": 2
-  },
-  {
-   "moment": "D final - gozler, teslimiyet",
-   "refs": "mb08 + dataset 15",
-   "job_id": "3bd0dea8-f119-4713-a1f1-83b6c70dfd1d",
-   "credits": 2
-  }
- ],
- "mask_design_ref": {
-  "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
-  "note": "onayli maske tasarimi: dokuma keten yuz, orgulu hasir tac, agizsiz, badem goz delikleri. Tum maskeli karelerde image_reference olarak verilir."
- },
- "mask_tests_2026-12-05": [
-  {
-   "moment": "acilis - dalda asili maske",
-   "job_id": "a05af439-13b5-4b85-b560-d7bccba94021",
-   "status": "iyi"
-  },
-  {
-   "moment": "~3:39 sessizlik - maskeler kameraya donuk",
-   "job_id": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
-   "status": "iyi (v2)"
-  },
-  {
-   "moment": "ates/kaos - maskeli dansçilar",
-   "job_id": "6ee7cb12-cbe9-4be2-b1d3-e23aff13f0f7",
-   "status": "iyi (v2)"
-  },
-  {
-   "moment": "final - maskenin goz deliklerinden",
-   "job_id": "696aa61a-bc2f-40a4-8641-d8aacfb53a16",
-   "status": "iyi"
-  },
-  {
-   "moment": "ates v1",
-   "job_id": "db6111f8-d6c3-4aab-a65c-adfa4bb6163c",
-   "status": "red: yuz kaydi, maske farkli"
-  },
-  {
-   "moment": "sessizlik v1",
-   "job_id": "e835594c-fd52-4c49-a812-b92e4456478d",
-   "status": "red: col mekan, maskeler kameraya donuk degil"
-  }
- ],
- "keyframe_tests_v3_2026-12-05": [
-  {
-   "moment": "acilis - maske arka planda, fark edilmez",
-   "job_id": "01647110-3e8f-4c5a-baa9-8bdf029583d5"
-  },
-  {
-   "moment": "ates - sactan kendiliginden olusan cicek taci (oneri)",
-   "job_id": "115d966d-e7a9-4e5d-b0ce-d2a9a9426ff3"
-  },
-  {
-   "moment": "final - hayal kirikligi + teslimiyet, cilsiz",
-   "job_id": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
-  },
-  {
-   "moment": "final v2 (red: duygu yetersiz)",
-   "job_id": "98f78c34-e12c-410c-baf1-db8a1e6506c1"
-  }
- ],
- "element_retouch_no_freckles": [
-  "0e402755-8eb5-4a72-811e-5fc4d2a01a63",
-  "e189648e-fde0-454a-a710-dd3504b70c9d",
-  "4c5b3ca8-4180-40e8-9a7c-bcc1a029ef7d",
-  "00d388df-0a8d-413b-bf35-854cf3d36a4d",
-  "fe74272e-54aa-40c7-a356-b0ec7b4e4405",
-  "829d8f4d-cb10-4ed4-83a2-007a6fdb78a3"
- ],
- "keyframes_v2_final_2026-12-06": {
-  "status": "QA passed, awaiting user approval",
-  "note": "Shot number -> job ID. 05/34/41/49 are the act hero frames approved earlier. 01, 23, 28, 30, 38, 46 were regenerated after QA (38 retried twice).",
-  "frames": {
-   "01": "fed7b285-6155-439d-99c4-8a3aec5fb258",
-   "02": "2c4e723d-f8f2-4319-bb78-f543a95bb5c7",
-   "03": "836ba0bb-62c1-427b-b689-6cfa93dc7fd6",
-   "04": "981774c0-ac71-4aea-a040-57a45225db1d",
-   "05": "01647110-3e8f-4c5a-baa9-8bdf029583d5",
-   "06": "c1f7c7fb-fa07-4736-963f-9869c4e68077",
-   "07": "0a10b5f5-afc0-400f-b340-21493c52b39c",
-   "08": "0ceefa07-6ffa-464d-80b7-b2866778356b",
-   "09": "0e11364a-f1c5-49b6-8f24-b5e3d8721c34",
-   "10": "3dfeeb04-c783-4c4f-a1cf-46798916332e",
-   "11": "d50ba852-b527-49d9-a0cd-ba5530a01354",
-   "12": "1693d78c-2db5-4975-8566-f441cf0b551e",
-   "13": "84972197-1af7-4d14-b5a4-be27afeb837d",
-   "14": "d13f0cf5-739c-4edc-b07e-f3da23cf1e8c",
-   "15": "9324c630-c950-4b6b-82a8-ef296dcfaf6b",
-   "16": "07bb0ee9-ea65-4acb-9009-9cd0059087fe",
-   "17": "8dbb4bef-fa1f-4062-9347-bd8cefba67d9",
-   "18": "70f10d61-89ed-42a8-bc21-ffe0c409a755",
-   "19": "6b01d62b-e2ad-4676-9c37-2cac530ec95c",
-   "20": "1c85dacd-2a8d-4375-bba0-814a9a40d6ea",
-   "21": "52dfc541-729b-4d4b-bd8e-b5940f662975",
-   "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
-   "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
-   "24": "e6a5820e-0e18-46bb-9e39-8ae916a472b4",
-   "25": "9c715e7d-6c14-498b-91f5-f30e169d7361",
-   "26": "619d0ef2-da07-481a-ba0e-08798ce3b156",
-   "27": "45436068-b2a4-4c39-a848-07647d42b344",
-   "28": "548e803d-3f73-422a-ba23-67572fbe830e",
-   "29": "4cecfe7b-46a0-46cc-bab0-26aaa7d47182",
-   "30": "1fd5da65-fcd1-484e-9282-1159f7178211",
-   "31": "86b8987f-2ef7-4c65-a698-8971a54d6ee9",
-   "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
-   "33": "4fadc364-6ea0-465e-84a7-52594885b882",
-   "34": "172a1eb8-83ac-4c61-ad12-6070e717bcfa",
-   "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
-   "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
-   "37": "1981cdc4-55d5-4661-ae85-07f33f838232",
-   "38": "8918da8c-a59b-49fe-b15f-dd56230ee3ea",
-   "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
-   "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
-   "41": "3fd57330-45f7-4bac-a40b-9f8d5d567133",
-   "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
-   "43": "cd5bcaaa-70c8-41be-a282-96273dc6b345",
-   "44": "e7bf7036-c9d7-40aa-b5a6-ba3bcfe69cbb",
-   "46": "71d037a0-0829-457a-b761-48ffa5768dab",
-   "47": "e4b645c7-c266-4199-ad5b-bb5c73835540",
-   "48": "54ff3bc9-a6fb-4e6c-9625-954c2f1a3f64",
-   "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
-  },
-  "rejected_in_qa": {
-   "1": {
-    "job": "67879c98-2fbc-4e9f-b754-bf1840c44076",
-    "reason": "extra pink lace dress (blue/colour belongs to Claura only)"
-   },
-   "23": {
-    "job": "6e86a80e-5329-464a-87aa-08ba12340de1",
-    "reason": "fallen dancer had black hair, could be mistaken for Claura"
-   },
-   "28": {
-    "job": "297e0076-cb13-45ba-a63f-9662d323a77c",
-    "reason": "another dancer in a blue dress"
-   },
-   "30": {
-    "job": "6bd0ba03-ab2c-47a4-87ad-c0b269a1585d",
-    "reason": "community in pink, mask did not match design"
-   },
-   "38": {
-    "job": "26ec7628-bdc5-4128-b969-3e9fb68b38a5",
-    "reason": "freckles, face drift, box-shaped masks"
-   },
-   "46": {
-    "job": "7d0ce9ac-51d5-4390-8779-b4a2ab12a51b",
-    "reason": "unmasked red-haired lead dancer in front of the fire"
-   }
-  },
-  "rejected_38_first_retry": "cde34984-23f0-4d20-b14a-2e1a3754f8a5 (face looked older, harder jaw)"
- },
- "hero_v3_2026-12-06": {
-  "status": "A chosen by user",
-  "act1_candidates": {
-   "A_side_walk": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
-   "B_frontal_waving": "6e1cc815-20f8-4f39-a80f-229eb559b2a9",
-   "C_low_skirt_arc": "c3cf96b4-8c5c-4cc4-a832-8e536c14b743"
-  },
-  "act3_tulle_edit_of_172a1eb8": "b6c4ce44-f541-4375-99d4-df0d44993c12",
-  "act4_tulle_edit_of_3fd57330": "1299f174-43cf-4868-9a93-55251c47a72d"
- },
- "keyframes_v3_2026-12-06": {
-  "status": "QA passed, awaiting user approval",
-  "note": "v3: vivid moodboard look in act 1, trustworthy community, flowing tulle dress for Claura. Act 1 hero = A (00ac2c99). 34/41 are tulle edits of the earlier heroes. Unchanged from v2: 22,23,26,27,32,35,36,38,39,40,42,46,49. Feast table update (user, 2026-12-06): 06, 08, 10 rebuilt around one enormous banquet table, Claura seated at it; 26/27/38 refreshed (no black-haired extras, tulle dress, beauty note).",
-  "frames": {
-   "01": "012b0df2-1faa-46d4-b5b8-a323309be0ee",
-   "02": "731972c0-e985-45fc-923a-40d9db78237c",
-   "03": "baa615f0-6c4d-4577-8823-ec809fc5f02b",
-   "04": "6175afc8-0dc1-4c00-9836-2c58a67b15e2",
-   "05": "00ac2c99-0bed-44df-a990-9dbf117dbb55",
-   "06": "b9efee8b-7bf7-46d2-9948-eaadf1732364",
-   "07": "b1496c04-434d-475f-95d3-539aecbcea72",
-   "08": "eb8bd391-b457-4c32-87f7-2c6165b0c938",
-   "09": "5b88d0f1-c913-4b67-bf5d-4b5e3385b08d",
-   "10": "2ed240b3-c18d-45d5-b5af-c8b3746cf7ff",
-   "11": "483d1549-c93e-46fb-ae77-f64962f2078c",
-   "12": "08a22021-0a57-4a3e-a2a6-497ba3b7a01c",
-   "13": "6b859955-c771-407d-a95d-a3546bd1424c",
-   "14": "9aa1be32-d659-489c-899c-da173993d342",
-   "15": "cd1a08d6-ccea-4976-b840-0d4f276c46e0",
-   "16": "f8a07b13-6b2a-49fc-84d3-ebc23e5f04ae",
-   "17": "11abda21-0c7a-43f8-9321-b6c0096fe1a7",
-   "18": "6e4f189d-f6f8-408b-9ada-de4e8d5feb0d",
-   "19": "264a8421-f076-4e7b-8efe-32724af1de16",
-   "20": "2814ba8f-8be3-44f2-aaec-dded226b1c7e",
-   "21": "a593231b-3560-49c5-b406-ee7332d4f66a",
-   "22": "5bd6fc36-2237-4b74-8a04-707b289b981c",
-   "23": "0a149bc1-94fe-4cc0-9b5a-c7ebfebc7984",
-   "24": "3992fa5b-13c4-4477-85fc-d1c71d306d18",
-   "25": "ef9f45e9-53be-4b7c-9416-161996e94120",
-   "26": "302eb9e8-1811-4b94-b3dc-1c4795eae4b0",
-   "27": "9c43475c-5609-4dfd-a4f4-3218d0c3cf19",
-   "28": "834faf36-1f04-4122-8907-c2f5c8374c4b",
-   "29": "90b2bec1-51dc-46db-92e3-bd4738d93af8",
-   "30": "2f1a55eb-0758-4e66-a3ec-3199f522ebd3",
-   "31": "ccbfcee4-b99c-4111-9fb7-c563970444a8",
-   "32": "b9addd6e-5174-4d47-a5b7-60ac4b424882",
-   "33": "05af6c7b-be89-49e8-8b08-0587dd932bf1",
-   "34": "b6c4ce44-f541-4375-99d4-df0d44993c12",
-   "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
-   "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
-   "37": "add3bb0d-a734-463f-a635-0669ce9603b7",
-   "38": "e2514588-d856-4fda-8b50-7ec0e80d957c",
-   "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
-   "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
-   "41": "1299f174-43cf-4868-9a93-55251c47a72d",
-   "42": "ec806496-82b1-41b7-b074-3c8eb48c1365",
-   "43": "076802a2-5a92-4bbf-b764-adab92301905",
-   "44": "2d265089-29b0-402a-b624-332986685c59",
-   "46": "71d037a0-0829-457a-b761-48ffa5768dab",
-   "47": "b969dc3a-66ba-4b73-ae5d-9831b1afcc12",
-   "48": "c20307fb-a00e-4c9b-9071-364d92625da0",
-   "49": "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8"
-  },
-  "rejected_in_qa": {
-   "04": [
-    "6d3143d4-75e1-41f1-8e72-ae6f6afde325",
-    "face drift (angular, tanned), earring"
-   ],
-   "09": [
-    "f8742a71-134f-4bb0-a486-0ca0299e0cbf",
-    "face drift (wider, older)"
-   ],
-   "13": [
-    "ffaeb4fd-ccb5-4a0d-83aa-16af7c1fdbfd",
-    "skin spots, brownish hair"
-   ],
-   "20": [
-    "6ff97755-875c-4d7d-8634-4703fbf126cf",
-    "dark sleeve, light not clinging"
-   ],
-   "29": [
-    "b7e602d8-467f-4821-9274-d7169fb5136d",
-    "pole like a maypole behind her"
-   ],
-   "10_tears": [
-    "a0a0a891-daa5-49ae-a580-bd03a79d0a85",
-    "literal crying; lyric is a metaphor (kept as composition base)"
-   ],
-   "26_v2": [
-    "dcf28764-7793-4374-a0e9-d2a9aaccc82c",
-    "dresses did not match act 2 neighbours"
-   ],
-   "38_v2": [
-    "f26483aa-3f80-4880-b036-05d9d459b74d",
-    "grey, heavily sooty dress"
-   ],
-   "38_v3": [
-    "2584da90-9b27-48e6-981d-e03bcd4b2749",
-    "dress still grey"
-   ]
-  },
-  "alternatives": {
-   "10_down_the_table": "29bdfcf5-6f1f-453d-9595-d85dd0f29d33 (NOT used: different table layout from 10)",
-   "08_rejected": [
-    "46eb2ec7-2db3-49ae-a72b-87aa178eb0cc (chairs in front of the table)",
-    "984e8cd1-ddd1-4f49-bb2c-23c52e339864 (same framing as 10)",
-    "e910d449-ff62-4864-9583-cb3212b23f4b (black-haired extra; edited into eb8bd391)"
-   ]
-  }
- }
 }
