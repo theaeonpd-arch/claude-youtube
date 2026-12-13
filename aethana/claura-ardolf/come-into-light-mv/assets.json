@@ -261,7 +261,7 @@
       "35": "b37972ec-c911-4baf-beb6-8fb465dc235d",
       "36": "68fb5a43-27b1-453d-9f8c-653c26fb324c",
       "37": "add3bb0d-a734-463f-a635-0669ce9603b7",
-      "38": "e2514588-d856-4fda-8b50-7ec0e80d957c",
+      "38": "50f0fbbe-e010-4972-88c9-0d2b4d00af26",
       "39": "b76c7cf7-3a76-422c-b2b5-07fb182b056a",
       "40": "fce09cb1-61f5-4c5a-bb36-c0f997c6fc6d",
       "41": "870bbaa3-cd84-455b-b01c-47a670a68ec1",
@@ -429,7 +429,7 @@
     "38": {
       "new": "50f0fbbe-e010-4972-88c9-0d2b4d00af26",
       "old": "e2514588-d856-4fda-8b50-7ec0e80d957c",
-      "qa": "pending (job stuck in queue)"
+      "qa": "accepted: more mature, defined brows, closer to canonical"
     }
   }
 }
