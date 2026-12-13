@@ -357,5 +357,52 @@
     },
     "credits_spent": 9,
     "dress_lock": "ankle-length layered powder-blue tulle, pointed waist seam, rounded neckline, puffed sheer sleeves with wrist cuffs"
+  },
+  "canonical_face_2026-12-13": {
+    "decision": "user: the Claura of frame 04 (6175afc8) and portrait 0e402755 is the wanted Claura",
+    "element_update": "6175afc8 added as 2nd media of Element 10a096d9; description marks both as canonical",
+    "face_audit_v3": {
+      "match": [
+        "03",
+        "04",
+        "05",
+        "08",
+        "09",
+        "10",
+        "12",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "24",
+        "25",
+        "28",
+        "31",
+        "43"
+      ],
+      "drift_strong": {
+        "27": "younger, rounder, doll-like",
+        "38": "younger, doll-like",
+        "41": "younger, doll-like",
+        "44": "younger, doll-like",
+        "30": "softer, younger"
+      },
+      "drift_light": {
+        "35": "broad smile makes face fuller",
+        "47": "younger, paler"
+      },
+      "not_checkable": [
+        "13",
+        "29",
+        "33",
+        "34",
+        "37",
+        "48",
+        "49"
+      ]
+    },
+    "dress_length_note": "frames 03, 05, 14, 18, 28, 34 show floor-length skirts; new lock is ankle-length"
   }
 }
