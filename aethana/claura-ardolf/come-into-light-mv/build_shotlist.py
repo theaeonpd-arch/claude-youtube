@@ -37,7 +37,7 @@ HERO = {
     1: "00ac2c99-0bed-44df-a990-9dbf117dbb55",  # v3 (user pick A): vivid, tulle dress, warm community
     2: "73d27e59-1648-4b12-8cd3-96c23c726d53",  # birch-clearing dance
     3: "b6c4ce44-f541-4375-99d4-df0d44993c12",  # silence, masks to camera (tulle edit of 172a1eb8)
-    4: "1299f174-43cf-4868-9a93-55251c47a72d",  # fire, masked dancers (tulle edit of 3fd57330)
+    4: "870bbaa3-cd84-455b-b01c-47a670a68ec1",  # fire, masked dancers (tulle edit of 3fd57330)
     5: "0a93d1b8-f3fd-4d62-806e-dcebc3e613c8",  # final eyes through mask
 }
 STYLE_REFS = {1: [12, 11, 8], 2: [3, 10, 2], 3: [9, 11, 12], 4: [6, 3, 5], 5: [8]}
