@@ -321,7 +321,7 @@
     }
   },
   "animated_model_sheet_2026-12-11": {
-    "status": "awaiting user choice",
+    "status": "user prefers variant 4 (04ab7eda) dress and full-body look (2026-12-13); its portrait panel is still in a different style",
     "style": "painterly 3D animated (character-sheet workflow, painterly_3d text)",
     "variants": {
       "1": {
@@ -355,6 +355,7 @@
         "qa": "REJECTED: the edit left the portrait almost unchanged (still painted-illustration look, square neckline, serious expression); the model does not redraw one panel of a sheet in another style"
       }
     },
-    "credits_spent": 9
+    "credits_spent": 9,
+    "dress_lock": "ankle-length layered powder-blue tulle, pointed waist seam, rounded neckline, puffed sheer sleeves with wrist cuffs"
   }
 }

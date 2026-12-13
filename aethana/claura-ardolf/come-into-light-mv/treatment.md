@@ -140,6 +140,9 @@ korku maskesi yok. Onaylı tasarım: `assets.json` → `mask_design_ref`
   "breathtakingly beautiful, luminous, captivating" yazıyor. Kimlik (yüz hatları) değişmez.
 
 ## Kostüm (kullanıcı onayı, 2026-12-06)
+- **Elbise kesimi (kullanıcı onayı, 2026-12-13):** model sayfası `04ab7eda` deki gibi:
+  ince sivri bel dikişli oturan korsaj, yumuşak yuvarlak yaka, bilekte büzgülü kabarık
+  şifon kollar, katlı tül etek **bilek boyunda** (yerleri süpürmez, çıplak ayaklar görünür).
 1. Claura: tek bir tül/şifon elbise (v3), mavisi perde perde soluyor: pudra mavisi (1) → solgun
    mavi (2) → neredeyse beyaz (3) → isli, neredeyse beyaz (4) → beyaz (5).
 2. Saçındaki çiçekler kendiliğinden büyüyor: tek tomurcuk (13) → birkaç çiçek (2. perde)

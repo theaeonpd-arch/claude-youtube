@@ -56,8 +56,10 @@ GRADE = {
     5: "cold grey-white dawn after the fire, desaturated pastel, last embers, smoke",
 }
 DRESS = {
-    1: "a flowing powder-blue dress of layered sheer tulle and chiffon with a long full skirt that "
-       "billows in wide arcs as she moves, the only blue in the frame",
+    1: "a flowing powder-blue dress of layered sheer tulle and chiffon (as in the approved model sheet): "
+       "a fitted bodice with a softly pointed waist seam and a gently rounded neckline, sheer puffed chiffon "
+       "sleeves gathered at narrow wrist cuffs, and a full layered skirt that ends at the ankles, bare feet "
+       "visible, never sweeping the ground; the skirt billows in wide arcs as she moves; the only blue in the frame",
     2: "the same flowing tulle-and-chiffon dress, its blue noticeably paler and washed out",
     3: "the same flowing tulle-and-chiffon dress, now an almost-white very faint blue",
     4: "the same flowing tulle-and-chiffon dress, nearly white, torn and sooty at the hem",
