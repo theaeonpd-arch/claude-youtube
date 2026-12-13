@@ -32,3 +32,23 @@
 | 2 | b9efee8b-7bf7-46d2-9948-eaadf1732364 |
 | 3 | b1496c04-434d-475f-95d3-539aecbcea72 |
 | 4 | eb8bd391-b457-4c32-87f7-2c6165b0c938 |
+
+## Suno Visuals ile fragman (2026-12-13)
+Suno Visuals, kütüphanedeki bir şarkıdan en fazla 15 sn'lik klip üretir ve kendi görselinle
+başlatılabilir (kaynak: Music Business Worldwide, 2026-11-17). 0:29–0:44 tam 15 sn.
+
+1. Suno'da "Come into Light" kaydını aç → Visuals.
+2. Aralık: 0:29–0:44.
+3. Başlangıç görseli: `01_tables-dressed-in-white` (16:9 kırpımı yatay, 9:16 kırpımı dikey).
+4. Prompt (EN):
+
+> Cinematic live-action music video, warm vivid midsummer daylight, 35mm film look.
+> A young woman with long black wavy hair in a flowing powder-blue tulle dress walks slowly
+> along a grass path toward a long white-clothed feast table where smiling women in flower
+> crowns and pastel dresses arrange wild strawberries, small cakes and jars of wildflowers.
+> Slow tracking shot moving with her, her skirt swaying; the women glance up and welcome her
+> warmly; gentle, sweet, almost too perfect. Keep her face exactly as in the image.
+> No text, no maypole, no pole.
+
+- 2. seçenek (4 sahneli kurgu): 01–04 karelerinin her biri için ayrı Visuals klibi üret,
+  dış kurguda 3+5+5+2 sn olarak kes ve 0:29–0:44 sesinin üstüne yerleştir.
