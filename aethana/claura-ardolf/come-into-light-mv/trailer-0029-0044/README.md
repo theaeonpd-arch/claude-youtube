@@ -52,3 +52,22 @@ başlatılabilir (kaynak: Music Business Worldwide, 2026-11-17). 0:29–0:44 tam
 
 - 2. seçenek (4 sahneli kurgu): 01–04 karelerinin her biri için ayrı Visuals klibi üret,
   dış kurguda 3+5+5+2 sn olarak kes ve 0:29–0:44 sesinin üstüne yerleştir.
+
+## Fragman v2: "tatlıdan ateşe" (kullanıcı önerisi, 2026-12-13)
+Tatlı kıta sözlerinin üstüne giderek kararan görüntüler. Söz ile görüntü arasındaki
+çelişki fragmanın kancası. Final (göz karesi, "Nothing.") gösterilmez.
+
+| # | Şarkıda | Söz | Kare | Dosya | Suno Visuals hareket prompt'u (EN) |
+|---|---|---|---|---|---|
+| 1 | 0:29–0:32 | They dressed the tables all in white | 05, güneşli yol | `t1_shot05_*` | Slow tracking shot beside her as she walks toward the white feast table, tulle skirt swaying, warm sweet sunlight. |
+| 2 | 0:32–0:35 | Laid little flowers by my side | 27, gözler kapalı, saçta papatyalar | `t_shot27_*` | Very slow push-in on her serene closed-eyed face, sun flare through birch trees, petals drifting, the circle of women barely moving around her. |
+| 3 | 0:35–0:39 | Someone touched my shaking hand | 30, yanağında bir el | `t_shot30_*` | The hand gently holds her cheek; she does not move; behind her the masked women in flower crowns stand perfectly still; slow rack focus to the masks. |
+| 4 | 0:39–0:42 | Like she had always known me | 41, ateş ve gözyaşı | `t_shot41_*` | She turns slowly toward camera but keeps her gaze just past it, a tear running, masked dancers whirling around the roaring bonfire, sparks rising. |
+| 5 | 0:42–0:44 | (son nefes) | 44, papatya taç, meşaleler | `t_shot44_*` | Locked-off shot: she stands still in her wild daisy crown while torches and sparks swirl around her; hard cut to black. |
+
+Her prompt'a ekle: "Keep her face exactly as in the image. Cinematic live-action, 35mm film. No text."
+Sonuna: siyah ekranda **C L A U R A**, sonra **COME INTO LIGHT · I / VI** ve tarih (2–3 sn, şarkı
+0:44'te kesilir ya da tek bir nota uzar).
+
+Suno Visuals tek görselden tek klip ürettiği için: 5 ayrı klip üret (her biri aynı 0:29–0:44
+sesiyle olabilir, ses dış kurguda tek parça kullanılır), CapCut/Premiere'de 3+3+4+3+2 sn kes.
